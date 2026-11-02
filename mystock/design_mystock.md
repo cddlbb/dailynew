@@ -2,7 +2,7 @@
 
 | 项目 | 内容 |
 | --- | --- |
-| 文档版本 | v0.3（MA120、LOG_ENABLED 默认关、CSV 列定义对齐 FR6，待评审） |
+| 文档版本 | v0.4（FR9 多头保持天数回溯，待评审） |
 | 日期 | 2026-11-02 |
 | 依据 | `mystock/req_mystock.md`（v1.0 已确认） |
 | 计划产出 | `mystock/screen_duotou.py`（单文件脚本） |
@@ -28,7 +28,7 @@ main()
  ├─ 步骤2  pick_top300(spot)             # 沪深过滤 + 剔ST/停牌 + 成交额降序前300
  │           └─ 导出 {date}_top300.csv
  ├─ 步骤3  遍历 top300：fetch_daily_hist() # 限速 0.3s，失败重试 3 次
- ├─ 步骤4  is_duotou(hist)               # 多头排列判定
+ ├─ 步骤4  is_duotou(hist)               # 多头排列判定 + FR9 保持天数回溯
  │           └─ 导出 {date}_duotou.csv
  └─ 步骤5  汇总统计（样本/通过/不足/非运行日/失败），退出码返回
 ```
@@ -51,7 +51,7 @@ main()
 | pick_top300(spot) | 沪深过滤、剔 ST/停牌、排序取前 N | FR2 |
 | fetch_daily_hist(code) | 封装 `ak.stock_zh_a_hist()`，重试与退避 | FR3 |
 | calc_ma(closes) | 按窗口计算各均线值 | FR4 |
-| is_duotou(hist) | 多头排列判定与边界校验 | FR4、FR5 |
+| is_duotou(hist) | 多头排列判定、边界校验、FR9 保持天数回溯 | FR4、FR5、FR9 |
 | export_csv(df, path) | 统一导出格式 | FR6 |
 | main() | 流程编排、计数汇总、退出码 | 全部 |
 
@@ -69,7 +69,8 @@ main()
 | LOG_ENABLED | False | 日志开关，默认关闭（决策 8.8），控制台始终保留结束摘要 |
 | MARKET_PREFIXES | ("60", "68", "00", "30") | 仅保留沪深 A 股（决策 8.3） |
 | ADJUST | "qfq" | 前复权 |
-| HIST_BARS | 160 | 日线取数根数，= max(MA_WINDOWS)+40，须 ≥ 最长均线 + 5 缓冲 |
+| HIST_BARS | 200 | 日线取数根数，≥ max(MA_WINDOWS) + MAX_DUOTOU_LOOKBACK + 20 余量 |
+| MAX_DUOTOU_LOOKBACK | 60 | FR9 保持天数回溯上限（交易日） |
 | REQUEST_INTERVAL | 0.3 | 日线请求间隔（秒） |
 | RETRY_TIMES | 3 | 单只重试次数 |
 | OUTPUT_DIR / LOG_DIR | mystock/output、mystock/log | 产物目录 |
@@ -93,8 +94,8 @@ main()
 
 **fetch_daily_hist(code)**
 
-- 参数：`period="daily"`、`adjust=ADJUST`、`end_date=运行日`、`start_date=运行日 - 280 自然日`。
-  - 160 根 K 线约对应 234 自然日，取 280 留余量（节假日、长假）。
+- 参数：`period="daily"`、`adjust=ADJUST`、`end_date=运行日`、`start_date=运行日 - 340 自然日`。
+  - 200 根 K 线约对应 292 自然日，取 340 留余量（节假日、长假）。
 - 重试：循环 RETRY_TIMES 次，失败后退避 sleep `0.5 * 2^i` 秒；全部失败返回 `None`。
 - 每次请求（含重试前）sleep `REQUEST_INTERVAL`。
 - 校验必需列：`日期`、`收盘`。缺失时该股按请求失败处理。
@@ -127,14 +128,26 @@ ma = {w: closes.tail(w).mean() for w in MA_WINDOWS}   # 数据已在内存，直
 conds = [ma[w_short] > ma[w_long] for 相邻窗口对]      # MA5>MA10>MA20>MA60>MA120
 if REQUIRE_CLOSE_ABOVE_MA5:
     conds.append(last["收盘"] > min(MA_WINDOWS)对应的MA)
-return conds 全真, ma
+if not conds 全真:     # 日线判定失败
+    return False, ma, 0
+
+# FR9 保持天数回溯：同一套条件对历史逐日判定
+# 逐日均线 = 该日为止的尾窗口均值（截断视图 tail(i+1) 重新计算），与 FR4 同口径
+L = 1
+cap = min(MAX_DUOTOU_LOOKBACK, len(hist) - max(MA_WINDOWS))   # 回溯深度受取数窗口约束
+for i in range(1, cap):
+    day = hist.iloc[len(hist) - 1 - i]
+    if 按当日收盘、截至该日均线重复 conds 判定 全真:
+        L = i + 1
+    else:
+        break
+return True, ma, L
 ```
 
 要点：
 
 - 数据在内存中，用 `tail(w).mean()` 计算尾窗口均值，不引入 rolling 链式表达式。
-- 判定只用最新一根 K 线，历史仅参与均线计算。
-- 通过时返回当日均线值，供结果列使用。
+- 回溯重算成本低：每只股票最多 60 天 × 4~5 条均线求均值，300 只累计为内存内毫秒级操作，网络与本请求次数不变。
 
 ### 4.5 输出 export_csv()
 
@@ -144,7 +157,7 @@ return conds 全真, ma
 | 文件 | 列 |
 | --- | --- |
 | `{date}_top300.csv` | 代码、名称、最新价、涨跌幅、成交额(亿)、换手率、流通市值(亿)，共 7 列：前三列行情、金额换算亿元、市值换算亿元 |
-| `{date}_duotou.csv` | 上表 7 列全部保留，再追加 MA5、MA10、MA20、MA60、MA120、最新交易日（均线列按 MA_WINDOWS 动态生成，MA 值为前复权口径、快照价格为实际收盘口径） |
+| `{date}_duotou.csv` | 上表 7 列全部保留，再追加 MA5、MA10、MA20、MA60、MA120、最新交易日、多头天数(日)（均线列按 MA_WINDOWS 动态生成，MA 值为前复权口径、快照价格为实际收盘口径；保持天数整数 ≥1，受 MAX_DUOTOU_LOOKBACK 截断） |
 
 - 当日无多头结果：仍生成仅表头的 `{date}_duotou.csv`。
 - 同日重复运行覆盖旧文件。
@@ -229,3 +242,4 @@ Linux cron 无内建交易日历，缩水方案为周一至周五固定触发：
 | 6 | 决策 8.2/8.3 核对 | 结果无 ST 名称、无 60/68/00/30 以外前缀 | 验收 1 |
 | 7 | 非交易日运行（测试时可临时注入日历数据模拟） | 退出码 2，控制台明示，无输出文件 | FR8、验收 6 |
 | 8 | LOG_ENABLED 开关核对 | 默认 False：无 log/ 目录与日志文件，控制台仅结束摘要；改 True 后有完整日志 | FR7、决策 8.8 |
+| 9 | 保持天数抽验 | 随机抽 2 只结果股，人工核对连续多头天数与 CSV 一致；临界股（恰在 MA 交叉附近）优先抽 | FR9、验收 7 |

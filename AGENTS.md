@@ -19,8 +19,8 @@ myapp/
 
 | 文档 | 路径 | 说明 |
 | --- | --- | --- |
-| 需求文档 | `mystock/req_mystock.md` | Top300 + 多头排列筛选，v1.0 已确认（2026-11-02） |
-| 设计文档 | `mystock/design_mystock.md` | 函数划分、数据流、判定算法、容错矩阵、调度示例，v0.2 待评审 |
+| 需求文档 | `mystock/req_mystock.md` | Top300 + 多头排列筛选，v1.3 已确认（2026-11-02，含 FR8 日历预检、FR9 保持天数、CSV 列定义） |
+| 设计文档 | `mystock/design_mystock.md` | 函数划分、数据流、判定算法、容错矩阵、调度示例，v0.4 待评审 |
 
 ## 入口命令
 
