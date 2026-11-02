@@ -193,7 +193,7 @@ def main():
     logger.info("top300 落盘: %s 共%d只", top300_path, len(top300))
 
     results = []
-    n_ok = n_insufficient = n_offday = n_fail = 0
+    n_ok = n_non_duotou = n_insufficient = n_offday = n_fail = 0
     for i, (_, row) in enumerate(top300.iterrows(), 1):
         code = row["代码"]
         hist = fetch_daily_hist(code, run_date)
@@ -208,7 +208,7 @@ def main():
             elif reason == "最新K线非运行日":
                 n_offday += 1
             else:
-                n_fail += 1
+                n_non_duotou += 1
             logger.info("%s 未通过(%s)", code, reason or "非多头排列")
             continue
         n_ok += 1
@@ -229,7 +229,7 @@ def main():
     export_csv(result_df, duotou_path)
 
     sample = len(top300)
-    print(f"样本 {sample} / 通过 {n_ok} / 不足 {n_insufficient} / 非运行日 {n_offday} / 失败 {n_fail}")
+    print(f"样本 {sample} / 通过 {n_ok} / 非多头 {n_non_duotou} / 不足 {n_insufficient} / 非运行日 {n_offday}")
     print(top300_path)
     print(duotou_path)
     return 0
