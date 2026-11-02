@@ -5,20 +5,22 @@
 ```
 myapp/
 ├── AGENTS.md                  # 本文件：项目地图
-├── mystock/                   # A股盘后选股脚本
-│   ├── req_mystock.md         # 需求文档
+├── mystock/
+│   ├── req_mystock.md         # 需求文档（v1.0 已确认）
+│   ├── design_mystock.md      # 设计文档（待评审）
 │   └── (output/, log/ 运行期生成)
 ```
 
 ## 目录说明
 
-- `mystock/`：A股盘后选股。用 AkShare 取全市场快照，筛成交额 Top 300，再筛日线多头排列。技术方案见对应需求文档。
+- `mystock/`：A股盘后选股。用 AkShare 取沪深 A 股快照，筛成交额 Top 300，再筛日线多头排列。技术方案见对应设计文档。
 
 ## 文档索引
 
 | 文档 | 路径 | 说明 |
 | --- | --- | --- |
-| 需求文档 | `mystock/req_mystock.md` | Top300 + 多头排列筛选，触发方式、判定规则、输出与验收标准 |
+| 需求文档 | `mystock/req_mystock.md` | Top300 + 多头排列筛选，v1.0 已确认（2026-11-02） |
+| 设计文档 | `mystock/design_mystock.md` | 函数划分、数据流、判定算法、容错矩阵、调度示例，待评审 |
 
 ## 入口命令
 
