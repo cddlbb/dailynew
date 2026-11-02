@@ -6,8 +6,10 @@
 myapp/
 ├── AGENTS.md                  # 本文件：项目地图
 ├── mystock/
-│   ├── req_mystock.md         # 需求文档（v1.0 已确认）
-│   ├── design_mystock.md      # 设计文档（待评审）
+│   ├── req_mystock.md         # 需求文档（v1.3 已确认）
+│   ├── design_mystock.md      # 设计文档（v0.4 待评审）
+│   ├── screen_duotou.py       # 主脚本（已实现）
+│   ├── test_screen_duotou.py  # 判定逻辑自检
 │   └── (output/, log/ 运行期生成)
 ```
 
@@ -24,7 +26,8 @@ myapp/
 
 ## 入口命令
 
-- 待实现：`python mystock/screen_duotou.py`（需求确认后实现）
+- `python mystock/screen_duotou.py`（交易日收盘后运行，非交易日退出码 2）
+- 自检：`python mystock/test_screen_duotou.py`（无网络依赖）
 
 ## 运行环境需求
 
