@@ -1,0 +1,2699 @@
+{
+ "date": "2026-11-27",
+ "media": [
+  "wsj",
+  "ft",
+  "reuters",
+  "bloomberg",
+  "nikkei",
+  "asahi",
+  "yomiuri",
+  "scmp",
+  "nyt",
+  "cnn",
+  "nbc"
+ ],
+ "categories": {
+  "general": "综合头条",
+  "business": "财经头条",
+  "tech": "科技头条"
+ },
+ "sections": {
+  "general": [
+   {
+    "media": "wsj",
+    "category": "general",
+    "title": "Pennsylvania Races to Stem Measles Outbreak as Amish Wedding Season Draws Crowds",
+    "url": "https://www.wsj.com/health/pennsylvania-races-to-stem-measles-outbreak-as-amish-wedding-season-draws-crowds-75e0d190",
+    "excerpt": "After a young woman’s death shook a tightknit valley, some families are reconsidering the MMR shot—while others still choose to let the illness run its course.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "wsj",
+    "category": "general",
+    "title": "The Relentless Rise of South Florida’s Megamansion King",
+    "url": "https://www.wsj.com/real-estate/luxury-homes/todd-michael-glaser-palm-beach-miami-0f07cc9a",
+    "excerpt": "Todd Michael Glaser has made a fortune building high-end spec homes for the superrich in Miami and Palm Beach. Now, he’s making his biggest bet yet.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "wsj",
+    "category": "general",
+    "title": "They Pledged to Give Away 10% of Their Income. Now They’re AI Billionaires.",
+    "url": "https://www.wsj.com/tech/ai/giving-pledge-anthropic-charity-effective-altruism-fef947b2",
+    "excerpt": "A promise that began with 23 people has become a global movement with influence across the AI industry—especially Anthropic.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "wsj",
+    "category": "general",
+    "title": "New Zealand Election Ends in Deadlock, Turns Outsider Into Kingmaker",
+    "url": "https://www.wsj.com/politics/elections/new-zealand-election-ends-in-deadlock-turns-outsider-into-kingmaker-b1708432",
+    "excerpt": "Prime Minister Christopher Luxon needs support of newcomer Qiulae Wong’s Opportunity Party to form majority government.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "wsj",
+    "category": "general",
+    "title": "No Homes to Rent, No Way to Evict: Inside Spain’s Housing Crisis",
+    "url": "https://www.wsj.com/world/europe/spain-housing-crisis-d09dc62f",
+    "excerpt": "The dysfunctional market for homes has become a politically explosive issue at the ballot box—and a warning for everyone else.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "wsj",
+    "category": "general",
+    "title": "Iranian Drone Attack Kills Two Italians in Kuwait",
+    "url": "https://www.wsj.com/world/middle-east/iranian-drone-attack-kills-two-italians-in-kuwait-5e360a35",
+    "excerpt": "The attack hit as technicians from Rheinmetall Italia worked on an air-defense system.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "wsj",
+    "category": "general",
+    "title": "A Game-Changing Move Just Gave America the Edge Over China in AI",
+    "url": "https://www.wsj.com/tech/a-game-changing-move-just-gave-america-the-edge-over-china-in-ai-53492e2c",
+    "excerpt": "Washington closed a loophole that let Chinese companies access Nvidia chips and added overseas cops to curb smuggling.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "ft",
+    "category": "general",
+    "title": "EU deal is floor ‘not ceiling’ in Brexit reset, insists Burnham cabinet ally",
+    "url": "https://www.ft.com/content/76ca618e-82bb-4e19-ac1a-843ac48bf606?syn-25a6b1a6=1",
+    "excerpt": "Douglas Alexander to say PM will reject warnings from opposition parties and push ahead with plans to rebuild ties with Brussels ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "ft",
+    "category": "general",
+    "title": "Letter: Britain’s wealth fund and where it spends its billions",
+    "url": "https://www.ft.com/content/0615057b-3978-4226-9ba5-74744a690ac1",
+    "excerpt": "Is Britain’s state wealth fund putting its billions in the right places?” (Report, November 20) — UK policy on R&D support over the past 50 years has been to part-fund projects that can raise ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "ft",
+    "category": "general",
+    "title": "Letter: Young Americans pay twice for their pensions",
+    "url": "https://www.ft.com/content/dbacf680-7631-4119-b0d0-48969d8032bd",
+    "excerpt": "In John Burn-Murdoch’s Big Read “How pensions ate the state” ( November 20) he largely overlooks the role of US public-sector pension funds.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "ft",
+    "category": "general",
+    "title": "Letter: Beware political canvassers with nefarious intent",
+    "url": "https://www.ft.com/content/6b619c3a-dfef-4995-ae8c-d27360ba9381",
+    "excerpt": "Worse still, one can see that certain people will seek to identify 16-year-olds from the electoral register and then target them — on the pretext of canvassing them — for nefarious reasons. These ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "ft",
+    "category": "general",
+    "title": "Letter: London keeps the HQ, the regions the vulnerable jobs",
+    "url": "https://www.ft.com/content/0aa58620-8215-4d79-9069-5b15295cac79",
+    "excerpt": "From Colin Mason, Emeritus Professor of Entrepreneurship, Adam Smith Business School, University of Glasgow, Scotland, UK ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "ft",
+    "category": "general",
+    "title": "Letter: Talking to Moscow",
+    "url": "https://www.ft.com/content/0fa6a5a0-b6a4-40b6-80ab-33d3b4c6dc23",
+    "excerpt": "Simon Gass’s op-ed “Europe needs to talk to Russia” ( November 16) is timely. It is clearly important for Europe, including the UK, to establish a regular channel of communication with Russia and ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "ft",
+    "category": "general",
+    "title": "Letter: De Gaulle’s ‘empty chair’ crisis has lessons for Le Pen",
+    "url": "https://www.ft.com/content/4d48c242-7972-4e30-a5d4-49d7e38ed380",
+    "excerpt": "But any adviser of a president Marine Le Pen who might be elected next year would surely do well to take account of it and to beware making similar mistakes. And Eurosceptics this side of the channel ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "reuters",
+    "category": "general",
+    "title": "Knicks' Mike Brown not concerned with NBA Cup fate with Heat on tap",
+    "url": "https://www.reuters.com/sports/basketball/knicks-mike-brown-not-concerned-with-nba-cup-fate-with-heat-tap--flm-2026-11-27/",
+    "excerpt": "New York beat the San Antonio Spurs in the ​NBA Cup championship game last Dec. 16 but lost 11 of its next 18 games. The Knicks then went 28-11 after Jan. 21 before romping through the playoffs and ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "reuters",
+    "category": "general",
+    "title": "No. 20 LSU escapes SMU with second OT win of Acrisure Series",
+    "url": "https://www.reuters.com/sports/basketball/no-20-lsu-escapes-smu-with-second-ot-win-acrisure-series--flm-2026-11-27/",
+    "excerpt": "Skyy Clark scored the first five points of overtime to lead No. 20 LSU to a 95-86 win over SMU Thursday as part of the Acrisure Series in Palm ​Desert, Calif.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "reuters",
+    "category": "general",
+    "title": "Pitt gets past DePaul for fifth win over high-major opponent",
+    "url": "https://www.reuters.com/sports/basketball/pitt-gets-past-depaul-fifth-win-over-high-major-opponent--flm-2026-11-27/",
+    "excerpt": "A'lahn Sumler scored 18 points and hit two 3-pointers late as Pitt outlasted DePaul 71-64 in a back-and-forth battle of unbeaten teams Thursday in the Fort Myers (Fla.) Tip-Off.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "reuters",
+    "category": "general",
+    "title": "Blackhawks return home from 3-0 trip to battle Rangers",
+    "url": "https://www.reuters.com/sports/nhl/blackhawks-return-home-3-0-trip-battle-rangers--flm-2026-11-27/",
+    "excerpt": "After sweeping a three-game road trip out west, the Chicago Blackhawks will try to mount more momentum when they host the New York Rangers on Friday.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "reuters",
+    "category": "general",
+    "title": "Wild aim to brush off rare regulation loss when Avalanche arrive",
+    "url": "https://www.reuters.com/sports/nhl/wild-aim-brush-off-rare-regulation-loss-when-avalanche-arrive--flm-2026-11-27/",
+    "excerpt": "The Minnesota Wild lead the Western Conference thanks to a run of 15 consecutive games with at least one point.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "reuters",
+    "category": "general",
+    "title": "Panthers take aim at Caps, ready for reinforcements to lead 'push'",
+    "url": "https://www.reuters.com/sports/nhl/panthers-take-aim-caps-ready-reinforcements-lead-push--flm-2026-11-27/",
+    "excerpt": "The last time Washington and Florida played back on Nov. 7, the game got heated as Capitals forward Tom Wilson was ejected for his hit on Panthers forward Sandis Vilmanis, who was smashed into the ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "reuters",
+    "category": "general",
+    "title": "Senators, Lightning each look to get back to their strengths",
+    "url": "https://www.reuters.com/sports/nhl/senators-lightning-each-look-get-back-their-strengths--flm-2026-11-27/",
+    "excerpt": "Starting a stretch of four straight games against Atlantic Division competition, the Tampa Bay Lightning will face first-place Ottawa when the Senators play their second game in Florida on Friday ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "reuters",
+    "category": "general",
+    "title": "No. 11 Michigan State shoots lights-out after halftime to beat Arkansas",
+    "url": "https://www.reuters.com/sports/basketball/no-11-michigan-state-shoots-lights-out-after-halftime-beat-arkansas--flm-2026-11-27/",
+    "excerpt": "Jeremy Fears Jr. had 20 points and 10 assists to lead No. 11 Michigan State to a 70-67 win over Arkansas on Thanksgiving Day ​in Detroit.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "bloomberg",
+    "category": "general",
+    "title": "IMF Urges RBA to Be Ready to Tighten Further If Prices Worsen",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-27/imf-urges-rba-to-be-ready-to-tighten-further-if-prices-worsen",
+    "excerpt": "Australia’s monetary authorities should stand ready to raise interest rates further if price pressures are more persistent, the International Monetary Fund said, while calling on the government to ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "bloomberg",
+    "category": "general",
+    "title": "Japan Tobacco Studies Deal for Imperial Brands",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-26/japan-tobacco-studies-deal-for-imperial-brands",
+    "excerpt": "Japan Tobacco Inc. is studying a potential deal for British cigarette maker Imperial Brands Plc, according to people familiar with the matter.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "bloomberg",
+    "category": "general",
+    "title": "Treasuries Retreat as Gains in Equities Sap Demand for Havens",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-27/treasuries-retreat-as-gains-in-equities-sap-demand-for-havens",
+    "excerpt": "Treasuries fell in light trading as the market reopened after the Thanksgiving holiday, with gains in Asian equities damping demand for haven assets.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "bloomberg",
+    "category": "general",
+    "title": "Japan’s Upper House Rejects Motion Against Scandal Hit Minister",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-27/japan-s-upper-house-rejects-motion-against-scandal-hit-minister",
+    "excerpt": "Japan’s upper house failed to pass a no-confidence motion against Prime Minister Sanae Takaichi’s education minister, providing some breathing space for her as she tries to push a sales tax cut bill ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "bloomberg",
+    "category": "general",
+    "title": "IMF Sees Emerging Risks in Australia’s $3.1 Trillion of Pensions",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-27/imf-sees-emerging-risks-in-australia-s-3-1-trillion-of-pensions",
+    "excerpt": "The International Monetary Fund has flagged a series of emerging risks in Australia’s fast-growing pension system, including the challenge of keeping more assets liquid as a wave of workers enters ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "bloomberg",
+    "category": "general",
+    "title": "JPMorgan, BlackRock Bid for Slice of $543 Billion Singapore Fund",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-27/jpmorgan-blackrock-endowus-dbs-bid-543-billion-singapore-fund-cpf",
+    "excerpt": "JPMorgan Asset Management, BlackRock Inc. and Endowus Singapore Pte are the frontrunners to manage a slice of Singapore’s S$701 billion ($543 billion) public pension fund.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "bloomberg",
+    "category": "general",
+    "title": "Singapore Wealth Firm Farro Plans Hong Kong Office With 20 Hires",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-27/singapore-wealth-firm-farro-plans-hong-kong-office-with-20-hires",
+    "excerpt": "Singapore-based multi-family office Farro Capital is expanding to Hong Kong, with a plan to hire 20 staff and manage an additional $1 billion in the city within 18 months.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "bloomberg",
+    "category": "general",
+    "title": "Modi Critics Face Growing Constraints on Travel, Speech in India",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-27/modi-critics-face-growing-constraints-on-travel-speech-in-india",
+    "excerpt": "When activist Saurav Das tried to board a flight from New Delhi to London this week, Indian authorities stopped him from leaving the country. Days earlier, a Norwegian journalist critical of Prime ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "bloomberg",
+    "category": "general",
+    "title": "China Hedge Fund Star Builds Operating System Kernel for AI",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-27/china-hedge-fund-star-builds-operating-system-kernel-for-ai",
+    "excerpt": "An artificial intelligence startup founded by one of China’s most successful hedge fund managers is preparing to release its first product – the core of an operating system designed for AI agents ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "bloomberg",
+    "category": "general",
+    "title": "Debate Heats Up Over Funds for Japan’s New Defense Spending Plan",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-27/battle-heats-up-over-funds-for-japan-s-new-defense-spending-plan",
+    "excerpt": "As a struggle over funding for defense spending plays out in Japan, Finance Minister Satsuki Katayama said on Friday that outlays should be determined by actual needs rather than a preset figure.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "nikkei",
+    "category": "general",
+    "title": "New Zealand ruling coalition misses majority as election results announced",
+    "url": "https://asia.nikkei.com/politics/new-zealand-ruling-coalition-misses-majority-as-election-results-announced",
+    "excerpt": "AUCKLAND -- New Zealand's ruling right bloc led by the National Party fell one seat short of majority in the 130-seat parliament, election results announced Friday show. The coalition will now need ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "nikkei",
+    "category": "general",
+    "title": "Indonesia pays high price to keep fuel cheap under Prabowo's blanket subsidy",
+    "url": "https://asia.nikkei.com/spotlight/policy-asia/indonesia-pays-high-price-to-keep-fuel-cheap-under-prabowo-s-blanket-subsidy",
+    "excerpt": "BOGOR, Indonesia -- Every time business consultant Putra pulls his SUV into a Jakarta gas station, he fills up with a fuel that is heavily subsidized under the orders of Indonesian President Prabowo ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nikkei",
+    "category": "general",
+    "title": "Trump-Xi summits unlikely to solve China's rare-earth licensing maze",
+    "url": "https://asia.nikkei.com/opinion/trump-xi-summits-unlikely-to-solve-china-s-rare-earth-licensing-maze",
+    "excerpt": "Administrative complexity will raise trade tensions with US and its allies ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nikkei",
+    "category": "general",
+    "title": "Taiwan weathers wave of cyberattacks ahead of Saturday's elections",
+    "url": "https://asia.nikkei.com/spotlight/cybersecurity/taiwan-weathers-wave-of-cyberattacks-ahead-of-saturday-s-elections",
+    "excerpt": "A barrage of cyberattacks has targeted officials and politicians in the run-up to Taiwan's local elections on Saturday, with security officials wary of Chinese attempts to probe the island democracy ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "asahi",
+    "category": "general",
+    "title": "SOCCER/ FIFA presidential candidate Kohzo Tashima was comfortable wearing FIFA’s logo. Not so much now",
+    "url": "https://www.asahi.com/ajw/articles/17081641",
+    "excerpt": "Kohzo Tashima of Japan, a long-shot candidate along with Frenchman Philippe Diallo to be the next FIFA president, says the image of soccer’s world governing body has been battered with Gianni ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "asahi",
+    "category": "general",
+    "title": "Sea otters return to Osaka aquarium after nine-year gap",
+    "url": "https://www.asahi.com/ajw/articles/17082432",
+    "excerpt": "OSAKA–The Osaka Aquarium Kaiyukan here in Minato Ward announced on Nov. 25 that visitors can see four sea otters starting Dec. 7, ending a nine-year stretch without an exhibit dedicated to the animals ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "asahi",
+    "category": "general",
+    "title": "Thailand, Myanmar agree to monitor border rivers amid pollution fears",
+    "url": "https://www.asahi.com/ajw/articles/17081651",
+    "excerpt": "BANGKOK―Thailand and Myanmar have agreed to ‌establish six water-quality monitoring stations to investigate heavy-metal contamination in ⁠rivers along their shared border, Thai ⁠officials said on ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "asahi",
+    "category": "general",
+    "title": "3 prefectures stop distributing SDF booklet to schoolchildren",
+    "url": "https://www.asahi.com/ajw/articles/17081455",
+    "excerpt": "Three prefectures stopped distributing a booklet to schoolchildren that introduces the Self-Defense Forces and security-related issues, a move that runs counter to the Defense Ministry’s plan to ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "asahi",
+    "category": "general",
+    "title": "Anxious wife pleads for release of reporter held in Russia prison",
+    "url": "https://www.asahi.com/ajw/articles/17081548",
+    "excerpt": "The wife of Yuki Imai, a reporter for The Hokkaido Shimbun detained by Russian authorities, sent a statement to media organizations on Nov. 26 pleading for help in securing his immediate release.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "asahi",
+    "category": "general",
+    "title": "Hong Kong marks deadly fire anniversary with flowers, prayers and tears following government warning",
+    "url": "https://www.asahi.com/ajw/articles/17082745",
+    "excerpt": "Hong Kong residents on Thursday remembered the victims of the city’s deadliest fire in decades by offering flowers and prayers days after the government warned them to be cautious about commemorative ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "asahi",
+    "category": "general",
+    "title": "Hiroshima governor warns nuclear deterrence makes world less safe",
+    "url": "https://www.asahi.com/ajw/articles/17081231",
+    "excerpt": "HIROSHIMA—Hiroshima Governor Mika Yokota, who will attend the first review conference of the Treaty on the Prohibition of Nuclear Weapons, warned that reliance on nuclear deterrence makes the world ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "asahi",
+    "category": "general",
+    "title": "Ministry’s first sexual bullying survey logs 8,158 cases at schools",
+    "url": "https://www.asahi.com/ajw/articles/17082719",
+    "excerpt": "Japan’s education ministry identified 8,158 cases of sexual bullying at schools in fiscal 2025 in its first survey of the problem, including cases involving explicit deepfakes made with generative ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "asahi",
+    "category": "general",
+    "title": "VOX POPULI: NPO, volunteers band together for Minamata disease exhibit",
+    "url": "https://www.asahi.com/ajw/articles/17080291",
+    "excerpt": "The floor-to-ceiling glass windows of Hikarie Hall in Tokyo’s Shibuya district overlook Shibuya scramble crossing and a cluster of giant digital billboards.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "asahi",
+    "category": "general",
+    "title": "Taiwan comedian shoots off punch lines to combat China’s anger at his jokes",
+    "url": "https://www.asahi.com/ajw/articles/17081667",
+    "excerpt": "TAIPEI―Even a stand-up comedian now comes with a security detail to watch the exits and scan the crowd as he fires off jokes in democratic ‌Taiwan, claimed by China as its own territory despite never ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "yomiuri",
+    "category": "general",
+    "title": "Trump Says Putin Can Come to G20 If He Wants",
+    "url": "https://japannews.yomiuri.co.jp/news-services/reuters/20261127-361093/",
+    "excerpt": "US President Donald Trump told reporters on Thursday he did not know if Russian President Vladimir Putin would attend next month’s G20 meeting in Florida, but if it were up to him and he wanted to ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "yomiuri",
+    "category": "general",
+    "title": "U.S., Iran in Limbo — a State of Neither Peace Nor War",
+    "url": "https://japannews.yomiuri.co.jp/editorial/insights-world/20261127-360919/",
+    "excerpt": "History tells both good stories and bad. “For history has a book, a pad, a page.” This passage is from a poem by a 20th-century Iranian poet quoted by Iranian historian Homa Katouzian in the preface ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "yomiuri",
+    "category": "general",
+    "title": "Strange Beaked, Toothless ‘Hell Chicken’ Was First Fruit-Eating Dinosaur",
+    "url": "https://japannews.yomiuri.co.jp/news-services/reuters/20261127-360690/",
+    "excerpt": "While dinosaurs ate a lot of different things, including each other, fruit long seemed to have been absent from their menu. But scientists now have found fossils of a turkey-sized and toothless ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "yomiuri",
+    "category": "general",
+    "title": "Summit for Promotion of Nishikigoi Ornamental Carp Held in Niigata",
+    "url": "https://japannews.yomiuri.co.jp/features/japan-focus/20261127-361038/",
+    "excerpt": "About 180 people participated in a summit in Niigata City that was devoted to promoting the charm and culture of the nishikigoi ornamental carp, a breed that originates from Niigata Prefecture.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "yomiuri",
+    "category": "general",
+    "title": "Young Business Leaders Seek More Resilient Supply Chains; Japan-ASEAN Summit Participants Submit Proposal to Minister",
+    "url": "https://japannews.yomiuri.co.jp/politics/politics-government/20261126-360949/",
+    "excerpt": "Young business leaders from Japan and the Association of Southeast Asian Nations presented a set of policy proposals calling for tougher supply chain resilience in key industries, at the ASEAN-Japan ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "yomiuri",
+    "category": "general",
+    "title": "Rakuten Securities: Growing Anxiety over Unprecedented Information Leaks",
+    "url": "https://japannews.yomiuri.co.jp/editorial/yomiuri-editorial/20261126-360922/",
+    "excerpt": "Rakuten Securities, Inc., a major online brokerage firm, has suffered an unprecedented, massive leak of information. Customer anxiety continues to grow. In responding, Rakuten Securities must, above ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "yomiuri",
+    "category": "general",
+    "title": "Review: Japanese Game ‘Onimusha: Way of the Sword’ Razes Hell in Action-Packed Series Revival",
+    "url": "https://japannews.yomiuri.co.jp/society/general-news/20261126-359940/",
+    "excerpt": "An army of evil creatures have escaped the deepest pit of Buddhist hell to rampage through Kyoto in the early Edo period (1603-1867). The legendary vagabond Miyamoto Musashi, press-ganged into the ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "yomiuri",
+    "category": "general",
+    "title": "Turned Down Organ Transplants At University Of Tokyo Hospital Fall To A Third Of Peak",
+    "url": "https://japannews.yomiuri.co.jp/society/general-news/20261126-360937/",
+    "excerpt": "The University of Tokyo Hospital turned down 11 organ transplant surgeries in 2025, cutting the number of forgone procedures to about one-third of its 2023 peak, according to an analysis by a ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "yomiuri",
+    "category": "general",
+    "title": "Upper Limit for Eligibility for Japan’s Planned Benefit Program May Be Set at Average Annual Income",
+    "url": "https://japannews.yomiuri.co.jp/politics/politics-government/20261126-360955/",
+    "excerpt": "The government is considering establishing the upper limit on earnings to be eligible for a new benefit program aimed low- and middle-income earners at around the national average annual income, ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "yomiuri",
+    "category": "general",
+    "title": "Japan Opposition Bloc Files Censure Motion against Education Minister",
+    "url": "https://japannews.yomiuri.co.jp/news-services/jiji-press/20261126-360870/",
+    "excerpt": "Japanese opposition parties on Thursday jointly submitted a censure motion to the Senate, the upper chamber of parliament, against education minister Yoshihiro Seki over having government officials ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "yomiuri",
+    "category": "general",
+    "title": "Ábrego García, a Salvadoran Mistakenly Deported by US, Goes to Spain but Hopes to Return after Trump",
+    "url": "https://japannews.yomiuri.co.jp/news-services/ap/20261126-360868/",
+    "excerpt": "Kilmar Ábrego García, a Salvadoran national who fought his mistaken deportation from the United States, arrived in Spain on Wednesday after what his lawyer described as a temporary departure, with ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "scmp",
+    "category": "general",
+    "title": "Smaller Hong Kong companies urged to upgrade themselves to handle new US tariffs",
+    "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3375957/smaller-hong-kong-companies-urged-upgrade-themselves-handle-new-us-tariffs",
+    "excerpt": "Experts say tariffs will push more SMEs in city to restructure their businesses, and could reduce profit margins, increase compliance costs.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "scmp",
+    "category": "general",
+    "title": "Trump says he urged Putin to pull back ‘all military aggression’ in Europe",
+    "url": "https://www.scmp.com/news/world/europe/article/3375978/trump-says-he-urged-putin-pull-back-all-military-aggression-europe?module=top_story&pgtype=section",
+    "excerpt": "US President Donald Trump said Thursday he had asked Vladimir Putin to “pull back all military aggression” against Europe, in a fresh shift in tone towards the Russian leader he called his friend just ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "scmp",
+    "category": "general",
+    "title": "Will Taiwan’s referendum bring back nuclear power as chips and AI strain the grid?",
+    "url": "https://www.scmp.com/news/china/politics/article/3375975/will-taiwans-referendum-bring-back-nuclear-power-chips-and-ai-strain-grid?module=top_story&pgtype=homepage",
+    "excerpt": "If passed, Saturday’s vote to scrap the ‘nuclear-free homeland’ pledge could allow the island’s ruling DPP to change course.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "scmp",
+    "category": "general",
+    "title": "UK man convicted of knife rampage on London-bound train",
+    "url": "https://www.scmp.com/news/world/europe/article/3375965/uk-man-convicted-knife-rampage-london-bound-train?module=latest&pgtype=homepage",
+    "excerpt": "A man who went on the rampage armed with a knife on a London-bound train was on Thursday found guilty of the attempted murder of 14 people. A jury found Anthony Williams, 33, guilty of all 10 counts ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "scmp",
+    "category": "general",
+    "title": "Privacy watchdog urges firms to boost defences as cyber breaches hit over 1m people",
+    "url": "https://www.scmp.com/news/hong-kong/society/article/3375941/hong-kong-privacy-watchdog-urges-businesses-ramp-investment-data-security",
+    "excerpt": "Privacy Commissioner Ada Chung says hackers are increasingly using AI to launch attacks in recent breaches, which come amid global surge.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "scmp",
+    "category": "general",
+    "title": "Crafting a resilience blueprint amid polycrisis at Asian Insurance Forum 2026",
+    "url": "https://www.scmp.com/presented/news/hong-kong/topics/asian-insurance-forum-2026/article/3375690/crafting-resilience-blueprint-amid-polycrisis-asian-insurance-forum-2026",
+    "excerpt": "Global regulators and insurance leaders gathered in Hong Kong to examine how the industry can respond to interconnected risks, strengthen financial resilience and support economic development ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "nyt",
+    "category": "general",
+    "title": "Chiefs vs. Bills live score updates: NFL Thanksgiving game latest as Buffalo ties it up in 4th quarter",
+    "url": "https://www.nytimes.com/athletic/live-blogs/chiefs-vs-bills-live-score-updates-nfl-thanksgiving-result/aFRcHisy7sku/",
+    "excerpt": "Follow our live coverage as the Chiefs and Bills play in what could be a preview of the AFC Championship game.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nyt",
+    "category": "general",
+    "title": "Live Updates: Thanksgiving Storm Floods Streets and Knocks Out Power on East Coast",
+    "url": "https://www.nytimes.com/live/2026/11/26/nyregion/thanksgiving-weather-storm",
+    "excerpt": "Torrential rain and flooding are forecast for parts of the Southeast, Mid-Atlantic and New England. In New York, weather warnings forced the annual Thanksgiving parade to be postponed for the first ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nyt",
+    "category": "general",
+    "title": "A Beloved Deli, a Stolen Van and the Neighborhood That Got It Back",
+    "url": "https://www.nytimes.com/2026/11/26/us/deli-owner-van-stolen-philadelphia.html",
+    "excerpt": "At one throwback of a shop in Philadelphia, an owner gave thanks to the regulars who refused to stand by after a recent theft.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nyt",
+    "category": "general",
+    "title": "‘The Body’ Came Back From the Dead and Became a Hit",
+    "url": "https://www.nytimes.com/2026/11/26/arts/television/quinn-shephard-interview-the-body-netflix.html",
+    "excerpt": "Quinn Shephard discusses the origins of her teen horror drama and how making it changed her relationship with faith.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nyt",
+    "category": "general",
+    "title": "Like an Asset With an Expected Return",
+    "url": "https://www.nytimes.com/2026/11/26/crosswords/daily-puzzle-2026-11-27.html",
+    "excerpt": "17A. Complementing our Mexican dish is a pop idol with her own Latin American roots: The [“Genie in a Bottle” singer, 1999] is Christina AGUILERA, the megawatt star known for her expansive vocal range ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "nyt",
+    "category": "general",
+    "title": "Joe Milton, Eagles stun Cowboys with biggest comeback on Thanksgiving in NFL history",
+    "url": "https://www.nytimes.com/athletic/7814876/2026/11/26/eagles-vs-cowboys-result-thanksgiving-game-takeaways/",
+    "excerpt": "The Cowboys' playoff hopes took a huge dip as they blew a 21-point second-half lead and a chance to get to .500.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "nyt",
+    "category": "general",
+    "title": "New Yorkers and Tourists Try to Salvage a Parade Day Postponed by Rain",
+    "url": "https://www.nytimes.com/2026/11/26/nyregion/macys-thanksgiving-day-parade-empty-streets.html",
+    "excerpt": "Wind and rain grounded the beloved balloons that typically dominate the Thanksgiving skies, leaving the streets along the parade route mostly deserted on Thursday.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nyt",
+    "category": "general",
+    "title": "Pregnant Inmate Escapes in New Mexico Prison Transport Vehicle",
+    "url": "https://www.nytimes.com/2026/11/26/us/pregnant-inmate-escapes-new-mexico.html",
+    "excerpt": "The inmate, Rebecca Taylor, 26, took control of the S.U.V. in a Whataburger parking lot as she was being returned to prison from a prenatal appointment, the authorities said.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nyt",
+    "category": "general",
+    "title": "For Failed Wisconsin Governor Candidate, Thanksgiving Is Back on the Menu",
+    "url": "https://www.nytimes.com/2026/11/26/us/politics/thanksgiving-wisconsin-governor-francesca-hong.html",
+    "excerpt": "Francesca Hong, who took heat over a social media post condemning the holiday during her run for the Democratic nomination, now has regrets — and is laughing it all off.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nyt",
+    "category": "general",
+    "title": "Caleb Williams works his magic, leads Bears over Lions in Thanksgiving instant classic",
+    "url": "https://www.nytimes.com/athletic/7814862/2026/11/26/bears-vs-lions-result-thanksgiving-game-takeaways/",
+    "excerpt": "The Bears rallied from an 11-point fourth quarter deficit and won on Williams' TD pass to Rome Odunze with three seconds left.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "cnn",
+    "category": "general",
+    "title": "Artists are quitting Instagram and Facebook over fears AI will steal their work",
+    "url": "https://www.cnn.com/2026/11/26/tech/artists-meta-ai-slop-instagram-facebook",
+    "excerpt": "A wave of AI-generated artwork is taking business away from creators and is especially prevalent on Meta-owned Instagram and Facebook.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "cnn",
+    "category": "general",
+    "title": "Widespread power outages upend Thanksgiving preparations",
+    "url": "https://www.cnn.com/2026/11/26/us/video/widespread-power-outages-upend-thanksgiving-preparations-hnk-digvid",
+    "excerpt": "Thanksgiving may have just gotten a bit more stressful for more than 850,000 Americans as a storm sweeps across the Midwest and East Coast causing power outages.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "cnn",
+    "category": "general",
+    "title": "Two Italians killed in alleged Iranian drone attack on Kuwait; Tehran denies involvement",
+    "url": "https://www.cnn.com/2026/11/26/middleeast/italians-killed-iranian-attack-kuwait-intl",
+    "excerpt": "Two Italian nationals were killed on Thursday during an Iranian attack on the Gulf nation of Kuwait, according to Italy’s Foreign Minister Antonio Tajani.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "cnn",
+    "category": "general",
+    "title": "Israel intensifies assassinations in Gaza as US urges Netanyahu to proceed with ceasefire plan",
+    "url": "https://www.cnn.com/2026/11/26/middleeast/israel-gaza-assassinations-intl",
+    "excerpt": "Israel has intensified its campaign of targeted assassinations in Gaza, striking and killing Hamas commanders and political leaders, as the Trump administration urges Prime Minister Benjamin Netanyahu ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "cnn",
+    "category": "general",
+    "title": "A decade after their unlikely friendship delighted the nation, America’s favorite Thanksgiving duo enters their next chapter",
+    "url": "https://www.cnn.com/2026/11/26/us/viral-thanksgiving-text-tradition-lifetime",
+    "excerpt": "It started back in 2016, when an invitation to Wanda Dench’s family Thanksgiving dinner, intended for one of her grandchildren, ended up on Jamal Hinton’s phone.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "cnn",
+    "category": "general",
+    "title": "‘An American Tail’ came out 40 years ago. Fans say the film resonates even more today",
+    "url": "https://www.cnn.com/2026/11/26/entertainment/an-american-tail-movie-immigrants",
+    "excerpt": "Luz stared at the TV screen in her living room, her eyes welling with tears as she watched a couple singing “Somewhere Out There.” ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "cnn",
+    "category": "general",
+    "title": "Trump’s midterms debacle hasn’t dimmed his designs on Cuba. Or those of ‘President’ Rubio",
+    "url": "https://www.cnn.com/2026/11/26/americas/trump-cuba-midterms-rubio-analysis-intl-latam",
+    "excerpt": "The historic drubbing US President Donald Trump received in the US midterm elections apparently has not dimmed the enthusiasm he feels for one of his most high-risk foreign policy goals: “Taking Cuba, ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "cnn",
+    "category": "general",
+    "title": "He built a shrine to China’s national liquor, with one catch: He’s allergic",
+    "url": "https://www.cnn.com/2026/11/26/style/moutai-baijiu-liquor-collectors",
+    "excerpt": "As overseas collectors and auction houses develop a taste for Moutai, businessman Shi Yunding has one unusual obstacle.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nbc",
+    "category": "general",
+    "title": "Live updates: Thanksgiving storms disrupt travel and leave hundreds of thousands without power",
+    "url": "https://www.nbcnews.com/weather/winter-weather/live-blog/live-updates-thanksgiving-travel-weather-storms-forecast-rcna611376",
+    "excerpt": "Follow live coverage of travel delays, power outages and extreme weather on Thanksgiving as storms hit the U.S.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nbc",
+    "category": "general",
+    "title": "Nov. 26: East Coast storm knocks out power, West Coast floods",
+    "url": "https://www.nbcnews.com/nightly-news-netcast/video/nbc-nightly-news-full-episode-nov-26-274249285587",
+    "excerpt": "Monster East Coast storm leaves hundreds of thousands without power; Dangerous surf pummels West Coast as king tides slam communities; Performers and marching bands scramble after Macy’s Thanksgiving ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "nbc",
+    "category": "general",
+    "title": "Two Italians killed in attack on Kuwait site, Iran denies involvement",
+    "url": "https://www.nbcnews.com/world/middle-east/two-italians-killed-attack-kuwait-site-iran-denies-involvement-rcna611491",
+    "excerpt": "The two were technicians working for Rheinmetall Italia, the Italian unit of German defense group Rheinmetall RHMG.DE, and were at an air defense surveillance station in Kuwait.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nbc",
+    "category": "general",
+    "title": "Why more American tech startups are ditching Silicon Valley for China’s Shenzhen",
+    "url": "https://www.nbcnews.com/world/asia/silicon-valley-shenzhen-american-startups-are-moving-chinas-tech-capit-rcna610832",
+    "excerpt": "Entrepreneurs cite the proximity of part suppliers, engineers and manufacturers, which allows them to design and refine products at a high speed.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nbc",
+    "category": "general",
+    "title": "Israel kills nine in Gaza, including Hamas-appointed deputy education minister, officials say",
+    "url": "https://www.nbcnews.com/world/gaza/israel-kills-nine-gaza-hamas-appointed-deputy-education-minister-offic-rcna611420",
+    "excerpt": "Israel has continued to carry out attacks that it says target Hamas but which have also killed many civilians despite a one-year-old ceasefire.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "nbc",
+    "category": "general",
+    "title": "Trump heads to Arizona next week to speak at a semiconductor manufacturing plant",
+    "url": "https://www.nbcnews.com/politics/donald-trump/trump-arizona-semiconductor-manufacturing-plant-rcna611441",
+    "excerpt": "The visit comes as artificial intelligence has taken center stage in national politics, with Trump intervening to reinstate Jensen Huang as CEO of Nvidia.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nbc",
+    "category": "general",
+    "title": "Why Thanksgiving Day may be a key moment in many 2028 presidential campaigns",
+    "url": "https://www.nbcnews.com/politics/2028-election/thanksgiving-day-may-key-moment-many-2028-presidential-campaigns-rcna610198",
+    "excerpt": "Candidates always say they need to talk things over with their families over the holidays before launching a presidential run. Well, the time is now.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "wsj",
+    "category": "general",
+    "title": "Zohran Mamdani Has a Nvidia Revelation",
+    "url": "https://www.wsj.com/opinion/zohran-mamdani-has-a-nvidia-revelation-1e048235",
+    "excerpt": "New York’s mayor discovers that city pensions depend on stock-market returns.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "wsj",
+    "category": "general",
+    "title": "Russia Escalates Attacks on Europe",
+    "url": "https://www.wsj.com/opinion/russia-europe-attacks-shadow-war-iiss-report-fcee9238",
+    "excerpt": "A new report warns ‘a mass-casualty incident is increasingly possible.’ ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "wsj",
+    "category": "general",
+    "title": "‘Meet Me in St. Louis’ Review: Conjuring A Bygone World",
+    "url": "https://www.wsj.com/arts-culture/books/meet-me-in-st-louis-review-conjuring-a-bygone-world-0c8ab1dc",
+    "excerpt": "Sally Benson depicts the run-up to the 1904 St. Louis World’s Fair, an era when street cars ran and home life was still valorized.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "wsj",
+    "category": "general",
+    "title": "Does Nvidia Really Need Its Brilliant Nutjob?",
+    "url": "https://www.wsj.com/opinion/does-nvidia-really-need-its-brilliant-nutjob-33b21d47",
+    "excerpt": "President Trump brought back Jensen Huang before investors could fully assess his value to the company.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "wsj",
+    "category": "general",
+    "title": "As Another Wartime Winter Sets In, Kyiv Residents Weigh Finally Leaving",
+    "url": "https://www.wsj.com/world/as-another-wartime-winter-sets-in-kyiv-residents-weigh-finally-leaving-c76357dc",
+    "excerpt": "Russia is pummeling Ukraine’s power lines and generating plants, making everyday life a survival mission.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "wsj",
+    "category": "general",
+    "title": "Why So Many College Students Are Majoring in Sports Business",
+    "url": "https://www.wsj.com/lifestyle/careers/why-so-many-college-students-are-majoring-in-sports-business-adc82aa1",
+    "excerpt": "From athlete-branding deals to women’s leagues, booming demand for specialized sports-industry skills is reshaping business majors across the U.S.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "ft",
+    "category": "general",
+    "title": "Italy’s PM rebukes Ukraine for attacks on Russian ships in Mediterranean",
+    "url": "https://www.ft.com/content/7461793f-6983-45ea-8ba2-8b1824df9379?syn-25a6b1a6=1",
+    "excerpt": "Italy’s Prime Minister Giorgia Meloni has publicly rebuked Kyiv for sinking a Russian warship at a Libyan naval base this week, as she confronts growing domestic political resistance to Rome’s aid to ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "ft",
+    "category": "general",
+    "title": "What's a fund manager to do?",
+    "url": "https://www.ft.com/content/ff2a3ebf-d9be-45f6-95e0-00cc67e7c49e?syn-25a6b1a6=1",
+    "excerpt": "You can email Robert Armstrong and Katie Martin at unhedged@ft.com For a free 30-day trial to their Unhedged newsletter go to: https://www.ft.com/unhedgedoffer View our accessibility guide.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "ft",
+    "category": "general",
+    "title": "Sweden’s PM to stay in power without far-right ministers",
+    "url": "https://www.ft.com/content/12e2cbc3-df17-4a10-94f6-ad121d8b5eeb?syn-25a6b1a6=1",
+    "excerpt": "Sweden has now gone 74 days without a government, one of its longest political deadlocks in recent memory, though still shorter than the impasse of 2018-19. Its political system, long organised around ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "ft",
+    "category": "general",
+    "title": "Andrew Bailey says unreleased AI models have raised encryption concerns",
+    "url": "https://www.ft.com/content/450920b9-82b8-4a66-960b-5740aa7f94ae?syn-25a6b1a6=1",
+    "excerpt": "Andrew Bailey said he was aware that companies developing the latest AI models were “expressing concerns that these models have got even more powerful” and this was causing “quite a bit of caution” on ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "reuters",
+    "category": "general",
+    "title": "Heartbroken mother returns to site of Hong Kong fire one year later",
+    "url": "https://www.reuters.com/video/watch/idRW157326112026RP1/",
+    "excerpt": "Sherly Ng returned to Wang Fuk Court on Thursday (November 26), one year after the 2025 killed her daughter and husband in Hong Kong's deadliest fire in decades. She knelt in tears in front of the ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "reuters",
+    "category": "general",
+    "title": "After slow start, Oklahoma races past Purdue 70-63",
+    "url": "https://www.reuters.com/sports/basketball/after-slow-start-oklahoma-races-past-purdue-70-63--flm-2026-11-26/",
+    "excerpt": "Pop Isaacs scored 17 points to lift Oklahoma to a 70-63 win over Purdue at the Fort Myers Tip-Off on Thursday in Fort Myers, ​Fla.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "reuters",
+    "category": "general",
+    "title": "US malls make a comeback as shoppers seek more than deals",
+    "url": "https://www.reuters.com/video/watch/idRW155826112026RP1/",
+    "excerpt": "You know, we've seen a huge resurgence, especially among Gen Z, in sort of interest in malls because of sort of the social aspect of it. It's not just, you know, going ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "reuters",
+    "category": "general",
+    "title": "Trump says he asked Putin to 'pull back' military aggression throughout Europe",
+    "url": "https://www.reuters.com/world/europe/trump-says-hed-like-see-putin-pull-back-military-aggression-europe-2026-11-26/",
+    "excerpt": "US President Donald Trump said on Thursday he told Russian leader Vladimir Putin last week he would like to see Russia pull ​back on military aggression against territories throughout Europe in the ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "reuters",
+    "category": "general",
+    "title": "Stars, Blues battle for position in crowded Central Division",
+    "url": "https://www.reuters.com/sports/nhl/stars-blues-battle-position-crowded-central-division--flm-2026-11-26/",
+    "excerpt": "The Dallas Stars went into Thanksgiving break in second place in the ultra-competitive Central Division, one point ahead of both Colorado and Nashville.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "reuters",
+    "category": "general",
+    "title": "Japan's JERA enters talks with Anthropic, Meta to build data centres, Nikkei reports",
+    "url": "https://www.reuters.com/world/asia-pacific/japans-jera-enters-talks-with-anthropic-meta-build-data-centres-nikkei-reports-2026-11-26/",
+    "excerpt": "Japan's largest ​power generator, ‌JERA, has entered ​into ​talks with Anthropic , ⁠Meta , ​and ​other US tech giants ​to ​build data centers ‌near ⁠power plants in the ​Tokyo ​area, ⁠Nikkei reported ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "reuters",
+    "category": "general",
+    "title": "QBE Insurance books upbeat nine-month premium, retains annual outlook",
+    "url": "https://www.reuters.com/legal/litigation/qbe-insurance-books-upbeat-nine-month-premium-retains-annual-outlook-2026-11-26/",
+    "excerpt": "QBE Insurance Group posted a rise in nine-month premium on Friday, ​as Australia's largest insurer by market ‌value benefited from strong performances across various portfolios in the Northern ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "reuters",
+    "category": "general",
+    "title": "US officials divided over Chinese spying allegations following Jensen Huang's return",
+    "url": "https://www.reuters.com/world/us/us-officials-divided-over-chinese-spying-allegations-following-jensen-huangs-2026-11-26/",
+    "excerpt": "Days after President Donald Trump declared Nvidia CEO Jensen Huang was not a security threat to the United States, a central question remains unanswered: was the woman Huang ​was having an affair with ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "bloomberg",
+    "category": "general",
+    "title": "AI Rout Makes Kioxia Japan’s Cheapest Blue Chip, Backing Bulls",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-26/ai-rout-makes-kioxia-japan-s-cheapest-blue-chip-backing-bulls",
+    "excerpt": "The brutal selloff in Kioxia Holdings Corp. on worries over the AI boom’s sustainability has made it the cheapest Japanese blue chip, reinforcing bullish analyst calls.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "bloomberg",
+    "category": "general",
+    "title": "El Niño Raises Summer Bushfire Risk Near Major Australian Cities",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-26/el-nino-raises-summer-bushfire-risk-near-major-australian-cities",
+    "excerpt": "Major Australian cities including Melbourne are forecast to see an increased risk of bushfires over the coming months, with a wet spring and hot summer partly caused by El Niño set to stoke dangerous ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "bloomberg",
+    "category": "general",
+    "title": "Bawag’s €1.6 Billion PTSB Deal Rejected by Irish High Court",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-26/irish-high-court-refuses-to-approve-bawag-s-ptsb-deal",
+    "excerpt": "The Irish High Court declined to approve Bawag Group AG’s takeover of Irish lender Permanent TSB Group Holdings Plc, saying that the Austrian bank must also seek approval of minority shareholders.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "bloomberg",
+    "category": "general",
+    "title": "China’s Drones Are Reshaping Asia’s Militaries",
+    "url": "https://www.bloomberg.com/opinion/articles/2026-11-26/china-s-drones-are-reshaping-asia-s-militaries",
+    "excerpt": "They cannot afford to miss the global shift toward drone warfare, particularly after Ukraine demonstrated the importance of cheap unmanned systems and rapid adaptation. And yet some of the most ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "bloomberg",
+    "category": "general",
+    "title": "Major US Trading Partners Respond to Trump’s New Tariffs",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-11-26/major-us-trading-partners-respond-to-trump-s-new-tariffs",
+    "excerpt": "Major US trading partners responded with disappointment and protests after the Trump administration rolled out a fresh round of tariffs on goods from economies it accuses of contributing to excess ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nikkei",
+    "category": "general",
+    "title": "North Korea suspends missile shipments to Russia, Ukraine says",
+    "url": "https://asia.nikkei.com/politics/ukraine-war/north-korea-suspends-missile-shipments-to-russia-ukraine-says",
+    "excerpt": "Ukraine's GUR military intelligence agency said North Korean Foreign Minister Choe Son Hui announced the temporary suspension of cooperation last month, in response to an assertion by one of Russia's ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nikkei",
+    "category": "general",
+    "title": "36% minimum wage hike tests Bangladesh garment sector's low-cost model",
+    "url": "https://asia.nikkei.com/spotlight/work/36-minimum-wage-hike-tests-bangladesh-garment-sector-s-low-cost-model",
+    "excerpt": "DHAKA -- Bangladesh's move to raise the minimum monthly wage for garment workers by 36% after several weeks of protests marks a significant adjustment for an industry that is a major employer and ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "asahi",
+    "category": "general",
+    "title": "LDP’s Seki faces censure vote in Upper House over fundraisers",
+    "url": "https://www.asahi.com/ajw/articles/17082151",
+    "excerpt": "The Upper House on Nov. 27 will vote on a censure motion against education minister Yoshihiro Seki, who has come under fire for arranging meetings between bureaucrats and corporate representatives at ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "asahi",
+    "category": "general",
+    "title": "What to know about Taiwan’s local elections and why they matter to China",
+    "url": "https://www.asahi.com/ajw/articles/17081654",
+    "excerpt": "TAIPEI—Taiwan will choose mayors, council members and other local leaders across its 22 cities and counties Saturday, in elections focused largely on local issues but also drawing attention from China ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "yomiuri",
+    "category": "general",
+    "title": "Almost 2,000 Migrants Arrive on Spain’s Canary Islands in a Single Day, Breaking a Record",
+    "url": "https://japannews.yomiuri.co.jp/news-services/ap/20261126-360865/",
+    "excerpt": "Spanish authorities said nearly 2,000 migrants arrived on Spain’s Canary Islands on Tuesday, a record high for migrants reaching the archipelago on a single day.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "scmp",
+    "category": "general",
+    "title": "Hong Kong signals route to ride-hailing licences for private car owners",
+    "url": "https://www.scmp.com/news/hong-kong/transport/article/3375943/hong-kong-clears-route-ride-hailing-licences-private-car-owners",
+    "excerpt": "Hong Kong private car owners can apply for one of 10,000 ride-hailing vehicle permits under the quota system opening early next year, with priority given to those who have passed a combined driving ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "scmp",
+    "category": "general",
+    "title": "Why Ryusuke Hamaguchi’s Oscar-tipped All of a Sudden is a profound lesson in care",
+    "url": "https://www.scmp.com/lifestyle/entertainment/article/3375541/why-ryusuke-hamaguchis-oscar-tipped-all-sudden-profound-lesson-care?module=top_story&pgtype=section",
+    "excerpt": "Director Hamaguchi and star Virginie Efira talk about embracing a French elderly care philosophy to adapt a seemingly unfilmable book.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "scmp",
+    "category": "general",
+    "title": "Who is Blade Runner 2099 star Hunter Schafer’s sister, Tory Schafer, who joined her on the red carpet?",
+    "url": "https://www.scmp.com/magazines/style/people/celebrities/article/3375872/who-blade-runner-2099-star-hunter-schafers-sister-tory-schafer-who-joined-her-red-carpet?pgtype=live",
+    "excerpt": "Following Ryan Gosling’s 2017 film comes Amazon Prime Video’s series starring Hunter Schafer and Michelle Yeoh, which premieres this week.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "scmp",
+    "category": "general",
+    "title": "5 fall beauty drops to know, from Lisa’s red-hot nails to Florence Pugh for Max Mara",
+    "url": "https://www.scmp.com/magazines/style/beauty/trends/article/3375832/5-fall-beauty-drops-know-lisas-red-hot-nails-florence-pugh-max-mara?pgtype=live",
+    "excerpt": "Max Mara’s fragrance launch, Augustinus Bader’s overnight cream, Lisa’s chic manicure, Hermès’ lipstick line and Charlotte Tilbury’s velvety powder.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "scmp",
+    "category": "general",
+    "title": "Russian court jails Colombian fighter for 20 years over Ukraine war role",
+    "url": "https://www.scmp.com/news/world/europe/article/3375944/russian-court-jails-colombian-fighter-20-years-over-ukraine-war-role",
+    "excerpt": "The Russian Prosecutor General’s Office said the court “has handed down a verdict in the criminal case against 33-year-old Colombian national Cristian Morales Mendoza”, addi ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "scmp",
+    "category": "general",
+    "title": "Singapore rebuts US tariffs logic on pensions scheme, as Southeast Asia hits back",
+    "url": "https://www.scmp.com/week-asia/politics/article/3375874/singapore-challenges-us-tariff-logic-free-trade-pact-faces-20-levy",
+    "excerpt": "Washington’s Section 301 probe blames Singapore’s industrial model for excess capacity, dangling a 10 per cent tariff path if it cuts a deal.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "scmp",
+    "category": "general",
+    "title": "Tai Po fire: remembering the victims",
+    "url": "https://www.scmp.com/news/hong-kong/society/article/3375926/tai-po-fire-remembering-victims",
+    "excerpt": "The South China Morning Post has created a full-page infographic to remember the 168 people killed in the blaze one year ago.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "scmp",
+    "category": "general",
+    "title": "China’s tech ambitions to stay on track despite Shanghai party chief’s ouster: analysts",
+    "url": "https://www.scmp.com/tech/big-tech/article/3375938/chinas-tech-ambitions-stay-track-despite-shanghai-party-chiefs-ouster-analysts",
+    "excerpt": "Projects tied to ousted Shanghai Communist Party chief may face reviews, but country’s broader AI and chip push expected to remain intact.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "scmp",
+    "category": "general",
+    "title": "More than 50% of Americans believe China is winning. So does the rest of the world",
+    "url": "https://www.scmp.com/news/china/science/article/3375869/more-50-americans-believe-china-winning-so-does-rest-world",
+    "excerpt": "A study of US public opinion data suggests that American respondents no longer assume their country will retain its edge.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nyt",
+    "category": "general",
+    "title": "After Cyberattacks and Bomb Threats Hit Europe, Survivalism Goes Mainstream",
+    "url": "https://www.nytimes.com/2026/11/26/world/europe/europe-preppers-survivalists-cyberattacks-threats.html",
+    "excerpt": "More governments in Europe are telling citizens to prepare for emergencies. After unexpected disruptions, many are listening.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nyt",
+    "category": "general",
+    "title": "Eagles vs. Cowboys score and live updates: Dallas leads on Williams, Turpin TDs in second NFL Thanksgiving game",
+    "url": "https://www.nytimes.com/athletic/live-blogs/eagles-vs-cowboys-live-score-updates-nfl-thanksgiving-result/NQ1S3TgFOMcf/",
+    "excerpt": "Follow our live coverage as the Cowboys host the Eagles in a divisional rivalry matchup on Thanksgiving day.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nyt",
+    "category": "general",
+    "title": "Aaron Rodgers clears waivers following Steelers release, becomes free agent",
+    "url": "https://www.nytimes.com/athletic/7814651/2026/11/26/aaron-rodgers-clears-waivers-free-agent-nfl-steelers/",
+    "excerpt": "The Steelers will be on the hook for the remainder of Rodgers' one-year contract that included $22 million guaranteed.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nyt",
+    "category": "general",
+    "title": "Doug Ford Says He’d Use a Gun to Protect His Family",
+    "url": "https://www.nytimes.com/2026/11/26/world/canada/doug-ford-gun-home-invasion-toronto.html",
+    "excerpt": "Recent home invasions have stirred unease in Toronto. On Thursday, the premier of Ontario said he would fire a gun in self-defense ‘in a heartbeat.’ ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "cnn",
+    "category": "general",
+    "title": "Spain at a political crossroads as it heads into early election",
+    "url": "https://www.cnn.com/2026/11/26/world/video/spain-election-analysis-gerbaudo-intv-ow-112612pseg1-cnni-world-fast",
+    "excerpt": "CNN’s Isa Soares speaks to political science researcher Paolo Gerbaudo in Madrid about the high-stakes election Sunday.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "cnn",
+    "category": "general",
+    "title": "Yemen on the brink of humanitarian collapse",
+    "url": "https://www.cnn.com/2026/11/26/world/video/yemen-humanitarian-crisis-soares-egeland-intv-ow-112612pseg2-cnni-world-fast",
+    "excerpt": "CNN's Isa Soares discusses Yemen's humanitarian crisis with Norwegian Refugee Council's Jan Egeland.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "cnn",
+    "category": "general",
+    "title": "Director of band that was set to play in Macy’s Parade says slew of donations will allow them to perform Saturday",
+    "url": "https://www.cnn.com/2026/11/26/us/video/cnc-macys-thanksgiving-parade-moved-due-to-weather",
+    "excerpt": "Bennett High School in Eastern Tennessee, speaks with CNN’s Boris Sanchez after the postponement of the Macy’s Thanksgiving Day Parade left him scrambling to figure out how the band would be able to ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "cnn",
+    "category": "general",
+    "title": "I spent a month trying to improve my mobility. Here’s what worked",
+    "url": "https://www.cnn.com/cnn-underscored/health-fitness/30-day-mobility-challenge",
+    "excerpt": "I spent a month stretching and strengthening my joints to improve mobility. Here’s what worked to reduce pain and improve agility.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nbc",
+    "category": "general",
+    "title": "Attack on Saudi Aramco’s Jazan refinery kills worker, halts some operations",
+    "url": "https://www.nbcnews.com/world/saudi-arabia/attack-saudi-aramcos-jazan-refinery-kills-worker-halts-operations-rcna611484",
+    "excerpt": "The strike was the Houthis’ latest blow against key Saudi facilities, a day after the group claimed attacks on Ras Tanura, the kingdom’s largest refinery and a major crude export hub.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nbc",
+    "category": "general",
+    "title": "High tide from the Jersey Shore swamp streets downtown",
+    "url": "https://www.nbcnews.com/video/shorts/high-tide-from-the-jersey-shore-swamp-streets-downtown-274239045827",
+    "excerpt": "High tide from the Jersey Shore swamp streets downtown ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nbc",
+    "category": "general",
+    "title": "The Macy’s Thanksgiving parade is postponed. What happens to its expansive roster of performers?",
+    "url": "https://www.nbcnews.com/news/us-news/macys-thanksgiving-parade-postponed-roster-performers-weekend-rcna611480",
+    "excerpt": "A Texas band is just one of the parade’s expansive list of performers that are now changing plans, checking flight schedules and looking to extend hotel stays for the weekend.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nbc",
+    "category": "general",
+    "title": "Spain’s far right hasn’t governed since Franco. Immigration fears could change that",
+    "url": "https://www.nbcnews.com/world/europe/spain-immigration-fears-help-far-right-vox-party-govern-first-time-fra-rcna611456",
+    "excerpt": "Like Marine Le Pen’s National Rally that is aiming to take power in France’s election next year, Spain’s Vox has transformed from a group with fringe appeal to garnering broader support.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   }
+  ],
+  "business": [
+   {
+    "media": "wsj",
+    "category": "business",
+    "title": "China’s Industrial Profit Surged Despite Headwinds",
+    "url": "https://www.wsj.com/economy/chinas-industrial-profit-surged-despite-headwinds-0296ec7c",
+    "excerpt": "China’s industrial profit surged in October despite mounting domestic headwinds, as robust global demand for its tech products continued to turbocharge exports.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "wsj",
+    "category": "business",
+    "title": "Asian Markets Mostly Higher as Sentiment Stabilizes",
+    "url": "https://www.wsj.com/finance/asian-markets-mostly-higher-as-sentiment-stabilizes-8f998c4d",
+    "excerpt": "Asian markets tracked gains in U.S. stock futures as sentiment around artificial intelligence stabilized.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "wsj",
+    "category": "business",
+    "title": "The Savvy Showmanship That Helps Jensen Huang Always Come Out on Top",
+    "url": "https://www.wsj.com/business/jensen-huang-nvidia-ping-pong-rise-and-fall-bfd13000",
+    "excerpt": "As a longtime friend of the Nvidia CEO puts it, “Jensen will always pull a rabbit out of a hat.” ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "wsj",
+    "category": "business",
+    "title": "The AI Boom Looks Alive and Well in Asia",
+    "url": "https://www.wsj.com/tech/ai/the-ai-boom-looks-alive-and-well-in-asia-59841697",
+    "excerpt": "Stocks are having a wild ride thanks to the Nvidia affair, but AI-linked exports and investment are still driving growth—for now.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "wsj",
+    "category": "business",
+    "title": "Oil Mixed as Markets Track Mideast Developments, U.S. Inventories",
+    "url": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-markets-track-mideast-developments-u-s-inventories-6daf3fb1",
+    "excerpt": "Oil prices were mixed in early Asian trade. Rising attacks on energy infrastructure across the Middle East have raised concerns of further supply disruptions, ANZ said.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "wsj",
+    "category": "business",
+    "title": "Asian Currencies Consolidate Amid Cautious Mood",
+    "url": "https://www.wsj.com/finance/currencies/australia-dollars-weakness-to-extend-into-2027-0354864b?mod=newsviewer_click",
+    "excerpt": "Asian currencies mostly consolidated against the dollar. “Asia FX enters today on a cautious footing, even as Asian equity markets broadly strengthened following the recent technology-led selloff,” ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "ft",
+    "category": "business",
+    "title": "Lula names banker as Brazil finance minister in attempt to calm markets",
+    "url": "https://www.ft.com/content/94f93408-476b-479c-be0e-d7f7942f9491?syn-25a6b1a6=1",
+    "excerpt": "Luiz Inácio Lula da Silva has named a prominent banker as Brazil’s next finance minister in an attempt to calm markets rattled by the state of the public accounts in Latin America’s biggest economy.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "ft",
+    "category": "business",
+    "title": "India’s electricity demand to rise fivefold in 25 years, says Suzlon’s Girish Tanti",
+    "url": "https://www.ft.com/content/a342f53c-c323-4fa1-bdc2-16d504c1dd10?syn-25a6b1a6=1",
+    "excerpt": "India has achieved one target — having a 50 per cent share of electricity-generating capacity from non-fossil fuels — five years ahead of schedule. Its bigger goal, though, is deriving 500GW of ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "ft",
+    "category": "business",
+    "title": "Letter: The economics of recruitment have changed — for the worse",
+    "url": "https://www.ft.com/content/730d7ec1-605c-408d-98e3-e1b603c048eb",
+    "excerpt": "When employment becomes more expensive and financially unpredictable, businesses become more cautious about recruiting. Vacancies go unfilled, expansion plans are postponed and opportunities disappear ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "ft",
+    "category": "business",
+    "title": "SAP explores at least 10,000 job cuts",
+    "url": "https://www.ft.com/content/ef05b4ab-7944-44ae-ad00-15475f8c1ec9?syn-25a6b1a6=1",
+    "excerpt": "SAP executives are discussing cutting at least 10,000 jobs as Europe’s largest software company restructures its business in response to the acceleration of AI.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "ft",
+    "category": "business",
+    "title": "Trump doubles down on his tariff agenda",
+    "url": "https://www.ft.com/content/17a849f1-7e64-4f56-b756-ccf12662ebff?syn-25a6b1a6=1",
+    "excerpt": "They are the Trump administration’s latest effort to rebuild the tariff wall that was torn down when the US Supreme Court in February rejected the emergency legal basis for Trump’s so-called ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "reuters",
+    "category": "business",
+    "title": "Trump: 'Market feels very good' about Huang's return as Nvidia CEO",
+    "url": "https://www.reuters.com/video/watch/idRW164127112026RP1/",
+    "excerpt": "US President Donald Trump said on Thursday (November 26) that the market has viewed Jensen Huang's reinstatement as Nvidia's CEO positively.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "reuters",
+    "category": "business",
+    "title": "Facing first rough patch, Oilers seek remedy against Kraken",
+    "url": "https://www.reuters.com/sports/nhl/facing-first-rough-patch-oilers-seek-remedy-against-kraken--flm-2026-11-27/",
+    "excerpt": "After opening the season 17-3-3, the Edmonton Oilers have hit their first difficult stretch, going winless in four straight games (0-3-1).",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "reuters",
+    "category": "business",
+    "title": "Searching for Vietnam's stolen pets at wet markets and slaughterhouses",
+    "url": "https://www.reuters.com/video/watch/idRW078024112026RP1/",
+    "excerpt": "At a roadside market on Hanoi's outskirts, vendors sell dozens of cages crammed with animals — cats, dogs, rabbits, fighting roosters — destined for anything from sale as pets to slaughter for meat.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "reuters",
+    "category": "business",
+    "title": "Dollar lingers near 22-month peak as AI worries simmer",
+    "url": "https://www.reuters.com/world/africa/dollar-lingers-near-22-month-peak-ai-worries-simmer-2026-11-27/",
+    "excerpt": "The US dollar hovered below a 22-month peak in holiday-thinned trading on Friday, with traders looking to equity markets for clues on ​direction as doubts about the AI trade triggers heightened ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "reuters",
+    "category": "business",
+    "title": "Airline Norse Atlantic flags bankruptcy risk as flights suspended",
+    "url": "https://www.reuters.com/business/aerospace-defense/airline-norse-atlantic-suspends-flights-warns-possible-bankruptcy-2026-11-26/",
+    "excerpt": "Norwegian airline Norse Atlantic suspended its flights on Thursday and said ​its board intends to file for bankruptcy if a ‌short-term financing solution is not secured urgently.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "reuters",
+    "category": "business",
+    "title": "StanChart's crypto unit Zodia Custody hit by security breach, some client data exposed",
+    "url": "https://www.reuters.com/business/finance/stancharts-crypto-unit-zodia-custody-suffers-security-breach-client-data-exposed-2026-11-26/",
+    "excerpt": "Standard Chartered’s newly acquired ​cryptocurrency unit Zodia ‌Custody was hit earlier this week by a ​security breach earlier ​that exposed some client ⁠and employee information, ​Zodia’s chief ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "reuters",
+    "category": "business",
+    "title": "Brazil's Embraer criticizes new US tariffs, warns of air travel inflation",
+    "url": "https://www.reuters.com/business/aerospace-defense/brazils-embraer-ceo-says-us-aircraft-tariff-will-hurt-airlines-2026-11-26/",
+    "excerpt": "Brazilian planemaker Embraer was caught off guard by the ​proposed US tariffs, its chief ‌executive said on Thursday, although he added that the measures would have ​no impact on the company ​this ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "reuters",
+    "category": "business",
+    "title": "Kazakhstan boosts AI cooperation with Russia, which is hungry for advanced US chips",
+    "url": "https://www.reuters.com/business/finance/kazakhstan-boosts-ai-cooperation-with-russia-which-is-hungry-advanced-us-chips-2026-11-26/",
+    "excerpt": "Kazakhstan's President Kassym-Jomart Tokayev advanced his country's AI ambitions at Russia's main AI conference on Thursday, telling President Vladimir ​Putin that Russian companies Sberbank and ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "reuters",
+    "category": "business",
+    "title": "Co-leader of Germany's AfD criticises planned talks with Russian envoy",
+    "url": "https://www.reuters.com/business/energy/co-leader-germanys-afd-criticises-planned-talks-with-russian-envoy-2026-11-26/",
+    "excerpt": "Alternative for Germany co-leader Alice Weidel has criticised an AfD lawmaker's plans to meet a Kremlin ​envoy, dealing a blow to Moscow's efforts to woo the opposition far-right party as Russia tries ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "reuters",
+    "category": "business",
+    "title": "Oil equipment firm SBO sees growing 2027 sales as precision orders jump",
+    "url": "https://www.reuters.com/business/energy/oil-equipment-supplier-sbos-q3-profit-falls-middle-east-disruptions-continue-2026-11-26/",
+    "excerpt": "Oil and gas equipment provider SBO on Thursday reported ​rising quarterly orders thanks to strong precision technology demand, promising growing ‌2027 sales and putting the shares on track for their ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "reuters",
+    "category": "business",
+    "title": "Australian Parliament passes government plan to reserve 20% of LNG for domestic market",
+    "url": "https://www.reuters.com/business/energy/australian-parliament-passes-government-plan-reserve-20-lng-domestic-market-2026-11-26/",
+    "excerpt": "Australia's Parliament on Friday passed the centre-left Labor government's gas reservation scheme, ​which will require liquefied natural gas ‌exporters to set aside up to 20% of their production for ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "reuters",
+    "category": "business",
+    "title": "Australia delays final vote on gas reservation law for LNG exporters to February",
+    "url": "https://www.reuters.com/business/energy/australia-set-pass-law-lng-exporters-reserve-more-gas-domestic-use-2026-11-26/",
+    "excerpt": "Australia is set to pass a law on Thursday requiring producers of liquefied natural gas to reserve up to a fifth ​of output for domestic use, in an effort to cut prices and round ‌out supplies ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "reuters",
+    "category": "business",
+    "title": "Chubu Electric penalises 13 people over Hamaoka seismic data misconduct",
+    "url": "https://www.reuters.com/business/energy/chubu-electric-penalises-13-people-over-hamaoka-seismic-data-misconduct-2026-11-26/",
+    "excerpt": "Chubu Electric Power said on Thursday it has penalised 13 people, including former Chairman ​Satoru Katsuno, over the falsification of seismic data at ‌its Hamaoka nuclear power plant in Shizuoka ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "reuters",
+    "category": "business",
+    "title": "Japan's grid monitor to disburse first loans to power projects in March",
+    "url": "https://www.reuters.com/business/energy/japans-grid-monitor-disburse-first-loans-power-projects-march-2026-11-26/",
+    "excerpt": "Japan's grid monitor expects to disburse its first loans in late March following the planned launch ​in December of a financing scheme for large-scale ‌power plants and power grids under the amended ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "bloomberg",
+    "category": "business",
+    "title": "Bankers Pay Up for Hong Kong Apartments as Rents Hit New Highs",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-26/bankers-pay-up-for-hong-kong-apartments-as-rents-hit-new-highs",
+    "excerpt": "Hong Kong’s booming rental real estate market is spurring gains in previously underappreciated neighborhoods, as bankers pay up for apartments in one of the world’s most expensive places to live.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "bloomberg",
+    "category": "business",
+    "title": "Euro Set for Biggest Drop in Two Decades Against Yuan This Year",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-26/euro-set-for-biggest-drop-in-two-decades-against-yuan-this-year",
+    "excerpt": "The euro is set for its biggest annual slide against the yuan in two decades, with European officials calling on China to let its currency strengthen further to curb surging imports.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "bloomberg",
+    "category": "business",
+    "title": "Stocks Rise With Nasdaq Futures, Treasuries Fall: Markets Wrap",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-26/asian-stock-futures-signal-gains-oil-climbs-again-markets-wrap",
+    "excerpt": "Asian stocks may look to build on a tech rally that powered gains in US stock futures on Thursday, with signs of a revival in risk appetite lifting assets including copper and Bitcoin. Oil climbed ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "bloomberg",
+    "category": "business",
+    "title": "Copper Rebounds From 11-Month Low on Return of Risk Appetite",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-27/copper-rebounds-from-11-month-low-on-return-of-risk-appetite",
+    "excerpt": "Copper extended its rebound from an 11-month low alongside technology stocks in Asia, as risk appetite returned across markets after weeks of volatility fueled by concerns over the artificial ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "bloomberg",
+    "category": "business",
+    "title": "Couche-Tard Sees Zabka Model Expanding Beyond Poland, Romania",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-26/couche-tard-sees-zabka-model-expanding-beyond-poland-romania",
+    "excerpt": "Alimentation Couche-Tard Inc. envisions taking Zabka Group SA’s convenience-store model into more European markets as the Canadian retailer prepares to complete its biggest-ever acquisition.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "Bosch rises in India as tough regulations require more complex auto parts",
+    "url": "https://asia.nikkei.com/business/automobiles/bosch-rises-in-india-as-tough-regulations-require-more-complex-auto-parts",
+    "excerpt": "TOKYO/BENGALURU -- German auto parts giant Bosch is riding India's auto investment boom as it captures growing demand from tighter environmental regulations and for complex components from diverse ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "Cathay reinforces position in Asian hub fight as parent Swire cashes in",
+    "url": "https://asia.nikkei.com/business/transportation/cathay-reinforces-position-in-asian-hub-fight-as-parent-swire-cashes-in",
+    "excerpt": "HONG KONG/TOKYO -- Cathay Pacific Airways is flying high and investing to buttress Hong Kong's position as a regional aviation hub, while its largest stakeholder and de facto parent reaps a windfall.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "Humanoids beware! Japan prefers smarter factory machines",
+    "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/humanoids-beware!-japan-prefers-smarter-factory-machines",
+    "excerpt": "As Tesla begins early-stage mass production of its third-generation Optimus humanoid robot and China treats attendees to robot dancers and waiters at the APEC gathering of world leaders in Shenzhen, ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "Japan's JERA aims to build Anthropic, Meta data centers near power plants",
+    "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-s-jera-aims-to-build-anthropic-meta-data-centers-near-power-plants",
+    "excerpt": "TOKYO -- JERA has entered talks with Anthropic, Meta and other U.S. tech giants to build data centers next to power plants around the Tokyo area, the chief of Japan's largest electricity producer told ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "Core inflation in Tokyo hits 16-month high, bolsters case for rate hike",
+    "url": "https://asia.nikkei.com/economy/core-inflation-in-tokyo-hits-16-month-high-bolsters-case-for-rate-hike",
+    "excerpt": "The core consumer price index, which includes prices of fuel but not fresh food, in Tokyo rose 2.9% in November from a year earlier, data showed on Friday, compared with the median market forecast of ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "Marlboro maker Altria explores Imperial bid, possibly with Japan Tobacco",
+    "url": "https://asia.nikkei.com/business/business-deals/marlboro-maker-altria-explores-imperial-bid-possibly-with-japan-tobacco",
+    "excerpt": "(Reuters) -- U.S. tobacco group Altria said on Thursday it was considering a possible all-cash bid for Imperial Brands and was discussing a deal involving part of the British tobacco group's business ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "AI firms with poor safeguards face inspections under Japan draft law",
+    "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-firms-with-poor-safeguards-face-inspections-under-japan-draft-law",
+    "excerpt": "TOKYO -- Artificial intelligence companies in Japan with inadequate safety measures could be subject to on-site inspections, according to details of proposed legislation.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "Nissan poised to import cars from China to Japan for first time",
+    "url": "https://asia.nikkei.com/business/automobiles/nissan-poised-to-import-cars-from-china-to-japan-for-first-time",
+    "excerpt": "TOKYO -- Nissan Motor is preparing to sell in Japan plug-in hybrids made by a joint venture in China, taking advantage of fast development and low production costs there, Nikkei has learned.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "小島武仁が解説する「タブー」に向き合う経済学 『モラル経済学』を読むべき理由",
+    "url": "https://bookplus.nikkei.com/atcl/column/091600133/111700039/",
+    "excerpt": "ロスの名を世界に知らしめたのは「マーケットデザイン」という、市場の仕組みを工学のように設計・修理するという新しい経済学の分野である。経済学者は長らく、市場を観察し分析する「科学者」であろうとしてきた。これに対してロスは、科学としての経済学自体を発展させながらも、望ましい結果を生むように市場のルールそのものを作り替える「エンジニア」であることを恐れなかった。",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "関芳弘文部科学相の問責決議案、4票差で否決 与党などが反対",
+    "url": "https://www.nikkei.com/article/DGXZQOUA270RH0X21C26A1000000/",
+    "excerpt": "参院は27日の本会議で、関芳弘文部科学相への問責決議を反対多数で否決した。関氏が政治資金パーティーに官僚を呼んで企業に説明させた問題を受け、野党8党派が26日に提出していた。関氏は国会答弁で2024年3月と6月のパーティーで経済産業省や厚生労働省の職員を呼んだと認めている。さらに24年の3件のパーティーでも公正取引委員会や内閣府などの職員を呼んでいたと記者団に明らかにした。参院の与党議席は1 ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "経済成長へ専門組織、同友会提言 名目GDPは40年度1170兆円目標",
+    "url": "https://www.nikkei.com/article/DGXZQOUA260GB0W6A121C2000000/",
+    "excerpt": "経済同友会は26日、経済成長を実現する方策について提言をまとめた。年内にも、同友会内に人手不足やエネルギー問題などの対応策を議論するタスクフォースを新設すべきだとの内容を盛り込んだ。タスクフォースは同友会で会員の経営者が政策テーマを議論する委員会を中心に構成する。政府や企業との調整を進め具体的な解決策を提示する役割を想定する。2040年度に名目国内総生産（GDP）を1170兆円とする目標も掲 ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "都区部物価2.9%上昇、加速はエネルギー主導 11月コアコアは伸び鈍化",
+    "url": "https://www.nikkei.com/article/DGXZQOFL2718HTX21C26A1000000/",
+    "excerpt": "11月の東京都区部の消費者物価指数（CPI）は、生鮮食品を除く総合（コア）が前年同月比2.9%上昇し、10月（2.6%上昇）から伸びが加速した。電気・ガス料金への補助金など政策効果の剝落で、エネルギー価格が上昇した影響が大きい。一方、生鮮食品とエネルギーを除く総合（コアコア）は2.5%上昇と、10月（2.6%上昇）から2カ月連続で鈍化した。エネルギーを除いたインフレ圧力が一段と強まったとは言いに ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "未婚率抑制へ新潟・出雲崎は住宅充実 富山県はアプリとリアルで支援",
+    "url": "https://www.nikkei.com/article/DGXZQOCC163KF0W6A111C2000000/",
+    "excerpt": "北信越でも各自治体が結婚を支援する取り組みを進めている。新潟県出雲崎町は住まいなどの支援を充実させ、結婚や子育てに伴う経済的負担を軽減している。富山県はアプリとイベント開催という2つの方法で婚活を支援している。新潟県出雲崎町は30歳未婚率が2020年の67.7%から25年は65.1%に低下した。住まいへの補助を充実させることで結婚・子育てを後押ししたい考えで、住宅取得やリフォーム工事の経費を一 ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "GDPの世界順位は追い風参考",
+    "url": "https://www.nikkei.com/article/DGXZQOUF173PR0X11C26A1000000/",
+    "excerpt": "国際通貨基金（IMF）によると、2027年に日本の国内総生産（GDP）は世界6位に転落する見通しだ。ドイツに抜かれて4位になったのが23年。今度は英国とインドに追い抜かれる。日本は長らく米国、中国に次ぐ3位を維持してきたが、この数年で一気に順位を下げる形となった。これを基に日本経済の凋落（ちょうらく）を指摘する声が増えているが、本当にそうなのか。世界順位は各国のGDPをドル換算した額で決まる ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "DyDo株が続落 2〜10月純利益12倍でも減収を嫌気",
+    "url": "https://www.nikkei.com/article/DGXZQOFL270W60X21C26A1000000/",
+    "excerpt": "（10時55分、プライム、コード2590）DyDoが続落している。前日比122円（3.98%）安の2938円を付けた。26日、2026年2〜10月期の連結決算を発表し、純利益が前年同期比12.1倍の56億円だった。大幅な増益となったものの、売上高の減少や ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "デジタル市場規制で国際シンポ",
+    "url": "https://www.nikkei.com/article/DGXZQOUA048JZ0U6A101C2000000/",
+    "excerpt": "公正取引委員会競争政策研究センター、日本経済新聞社などは12月18日（金）、「デジタル市場規制の展開と評価―競争、消費者及び規制をめぐる法と経済学―」と題する国際シンポジウムを東京・港の赤坂インターシティコンファレンスで開催します。国 ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "上海株前引け 続伸、利益拡大の半導体と非鉄に買い",
+    "url": "https://www.nikkei.com/article/DGXZQOFL272ZQ0X21C26A1000000/",
+    "excerpt": "【NQN香港=戸田敬久】27日午前の中国・上海株式相場は続伸した。上海総合指数の午前の終値は前日比9.8764ポイント（0.28%）高の3486.7580だった。朝方に発表された10月の中国工業企業利益の増益 ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "外為12時 円相場、横ばい圏 159円台前半 商い乏しく",
+    "url": "https://www.nikkei.com/article/DGXZQOFL271G20X21C26A1000000/",
+    "excerpt": "27日午前の東京外国為替市場で、円相場は横ばい圏で推移している。12時時点は1ドル=159円18〜19銭と前日17時時点と比べて2銭の円安・ドル高だった。米利上げ観測が散発的な円売り・ドル買いを促した。26日は米市場が感謝祭の祝日で休場だったほか、27日も米株式と米債券市場は短縮取引となることから市場参加者が少ない。流動性が低いなか、円相場は小幅ながら上昇に転じる場面もあった。米国では、景気 ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "asahi",
+    "category": "business",
+    "title": "South Korea’s central bank raises key interest rate to fight inflation",
+    "url": "https://www.asahi.com/ajw/articles/17081652",
+    "excerpt": "SEOUL—South Korea’s central bank on Thursday raised its benchmark interest rate for the third time since July, aiming to tighten money supply in the face of inflationary pressure driven by the war in ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "asahi",
+    "category": "business",
+    "title": "習氏はなぜ3者会談に応じたのか 「時間稼ぎ」狙う中国のしたたかさ",
+    "url": "https://www.asahi.com/articles/ASVCT20RGVCTUPQJ006M.html",
+    "excerpt": "「国内的には、来年の中国共産党大会を控えて、習近平（シーチンピン）氏が指導者であり続けることへの納得感を増すのに有効だと考えたのでしょう。いま国内では、経済問題などで習氏への不満が渦巻いています。それがわかっているから、4期目に向けて自分の権威を高める方策の一環として、3者会談を使おうとした面もあると思います」 ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "asahi",
+    "category": "business",
+    "title": "和歌山市、強みの繊維を「推し」に 関連業者支え、地域活性化目指す",
+    "url": "https://www.asahi.com/articles/ASVCV3T0PVCVPXLB00NM.html",
+    "excerpt": "和歌山県が策定した「繊維分野における地域産業クラスター計画」で、丸編みニット生地の生産が盛んな和歌山市などが、核となる区域に位置づけられた。市は、県や関係自治体と連携し、繊維関連業者への設備投資や人材育成、販路開拓を支え、食や観光とも組み合わせて地域活性化を図る。 同計画は10月、地方の経済活性化をめざす国の「地域未来戦略」に基づき、作られた。和歌山市の丸編みニットや橋本市のパイル生地など、地域に ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "yomiuri",
+    "category": "business",
+    "title": "Tax System and Local Finances: Ingenuity Needed to Correct ‘Imbalance’ in Tax Revenues",
+    "url": "https://japannews.yomiuri.co.jp/editorial/yomiuri-editorial/20261126-360927/",
+    "excerpt": "A conflict between Tokyo — which enjoys fiscal abundance — and other prefectures is intensifying over the issue of an “imbalance in tax revenues.” ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "yomiuri",
+    "category": "business",
+    "title": "九州経済圏10月の輸出総額は前年比14・3％増1兆2591億円…自動車が大きく伸び7か月連続プラス",
+    "url": "https://www.yomiuri.co.jp/local/kyushu/news/20261127-GYS1T00029/",
+    "excerpt": "【読売新聞】 門司税関は、九州経済圏（九州・山口・沖縄）の１０月の貿易統計（速報）を発表した。輸出総額は前年同月比１４・３％増の１兆２５９１億円で、７か月連続のプラスだった。最大の輸出品の自動車が大きく伸びたのが要因だ。 自動車は２ ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "yomiuri",
+    "category": "business",
+    "title": "「AIを新たな価値創造の原動力に」大会アピールを採択…九州経済同友会、経営者ら280人が議論",
+    "url": "https://www.yomiuri.co.jp/local/kyushu/news/20261127-GYS1T00039/",
+    "excerpt": "【読売新聞】 九州経済同友会は２６日、長崎県佐世保市で今年度の大会を開いた。九州・沖縄の経営者ら約２８０人が出席してＡＩ（人工知能）の活用をテーマに議論し、「ＡＩを新たな価値創造の原動力に」とする大会アピールを採択した。 大会では、 ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "yomiuri",
+    "category": "business",
+    "title": "フーシ攻撃、金融街標的 サウジ超高層ビル被害…国際イベント延期 経済に悪影響",
+    "url": "https://www.yomiuri.co.jp/world/20261127-GYT1T00015/",
+    "excerpt": "「読者会員」「読者会員（家族）」登録をしていただくと閲覧できます。（登録・利用料無料） 新規登録（新聞購読者は無料）登録済みの方はログインして閲覧 「読者会員」登録とは 読売新聞をご購読の方が、お名前やメールアドレスなどの必要項目を入力すると、読売新聞オンラインの読者会員に登録でき、読売新聞オンラインのフルサービスを受けられます。 登録後、読売新聞販売店（YC）がご購読の確認をさせていただき、確認 ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "yomiuri",
+    "category": "business",
+    "title": "インバウンドの誘客は「重要」、県観光事業者の7割以上が回答…今年も前年同期比34％増・増え続ける外国人宿泊者は地域経済の柱に",
+    "url": "https://www.yomiuri.co.jp/local/kansai/news/20261126-GYO1T00093/",
+    "excerpt": "【読売新聞】徳島県が観光事業者を対象にした経営状況調査によると、訪日外国人旅行者（インバウンド）の誘客について、７割以上が「重要」と判断していることがわかった。県内の外国人宿泊者は増え続けており、地域経済の柱の一つになりつつある状況 ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "scmp",
+    "category": "business",
+    "title": "Spain’s Pablo Hernandez de Cos to succeed Lagarde as European Central Bank chief",
+    "url": "https://www.scmp.com/news/world/europe/article/3375963/spains-pablo-hernandez-de-cos-succeed-lagarde-european-central-bank-chief",
+    "excerpt": "His nomination comes at a time of tension on European bond markets and before a series of high-stakes elections in Europe next year.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "scmp",
+    "category": "business",
+    "title": "Why southern China’s Huaqiangbei electronics hub is attracting more foreign visitors",
+    "url": "https://www.scmp.com/economy/china-economy/article/3375918/why-southern-chinas-huaqiangbei-electronics-hub-attracting-more-foreign-visitors",
+    "excerpt": "Daily numbers are up about 50 per cent this year, with even more flooding the area last week, when Shenzhen hosted a summit of Asia-Pacific leaders.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "scmp",
+    "category": "business",
+    "title": "CIExpo 2026 reinforces Hong Kong's role as a global construction innovation hub",
+    "url": "https://www.scmp.com/presented/news/hong-kong/topics/ciexpo-showcases-hk-tech-hub/article/3375835/ciexpo-2026-reinforces-hong-kongs-role-global-construction-innovation-hub",
+    "excerpt": "As Hong Kong accelerates its pipeline of major infrastructure and housing projects, the Construction Innovation Expo 2026 put the spotlight on cutting-edge technologies transforming the construction ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "scmp",
+    "category": "business",
+    "title": "Let’s keep doing lunch: Hong Kong exchange leans towards keeping noon break, sources say",
+    "url": "https://www.scmp.com/business/markets/article/3375915/lets-keep-doing-lunch-hong-kong-exchange-leans-towards-keeping-noon-break-sources-say",
+    "excerpt": "HKEX sees no turnover upside in ending the mid-day break, but adjusting opening and closing times is up for discussion, multiple sources say.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "scmp",
+    "category": "business",
+    "title": "China’s property debt crisis deepens as second wave of restructurings looms",
+    "url": "https://www.scmp.com/business/markets/article/3375947/chinas-property-debt-crisis-deepens-second-wave-restructurings-looms",
+    "excerpt": "Chinese developers are at risk of defaulting again as a wave of bond payments comes due and sales continue to slump, analysts say.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "scmp",
+    "category": "business",
+    "title": "Skiing in China was once a luxury. Local manufacturers are slashing costs",
+    "url": "https://www.scmp.com/economy/china-economy/article/3375908/skiing-china-was-once-luxury-local-manufacturers-are-slashing-costs?pgtype=live",
+    "excerpt": "Chinese firms are challenging foreign suppliers with cheaper equipment and machinery amid an expanding winter sports economy.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "scmp",
+    "category": "business",
+    "title": "Modi questions corporate India on jobs and wages. Will business leaders do more?",
+    "url": "https://www.scmp.com/week-asia/economics/article/3375959/modi-questions-corporate-india-jobs-and-wages-will-business-leaders-do-more?module=top_story&pgtype=homepage",
+    "excerpt": "Despite New Delhi giving businesses tax breaks, the Indian prime minister asks whether jobs and wages have increased as a result.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "scmp",
+    "category": "business",
+    "title": "Hong Kong Maritime Week 2026 showcases the SAR’s status as maritime capital city",
+    "url": "https://www.scmp.com/presented/business/article/3375865/hong-kong-maritime-week-2026-showcases-sars-status-maritime-capital-city",
+    "excerpt": "On the following day of HKMW 2026, the Hong Kong Maritime and Port Development Board (HKMPDB) Flagship Summit highlighted Hong Kong’s growing role in global maritime trade through its innate capacity ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "scmp",
+    "category": "business",
+    "title": "Falling knife or bottom-fishing? Gold investors seek answers from Fed and PBOC",
+    "url": "https://www.scmp.com/business/commodities/article/3375873/falling-knife-or-bottom-fishing-gold-investors-seek-answers-fed-and-pboc",
+    "excerpt": "Analysts forecast more downside risks for the metal ahead of a looming rate rise by the Fed, with UBS cutting its year-end target by 6 per cent.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "scmp",
+    "category": "business",
+    "title": "Could EU delisting of Chinese firm pave way for wider sanctions relief?",
+    "url": "https://www.scmp.com/economy/policy/article/3375920/could-eu-delisting-chinese-firm-pave-way-wider-sanctions-relief",
+    "excerpt": "Beijing welcomes lifting of sanctions on home textiles maker and urges further delistings as it reviews relief requests from European firms.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nyt",
+    "category": "business",
+    "title": "The 50+ Best Walmart Black Friday Deals",
+    "url": "https://www.nytimes.com/wirecutter/money/walmart-black-friday-deals-2026-1126/",
+    "excerpt": "The Graco Extend2Fit Convertible Car Seat has a lot going for it, including pretty easy installation and thoughtful features, and it’s also a great value. But, most importantly, this seat excels at ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "nyt",
+    "category": "business",
+    "title": "FIFA subject of cyberattack, has ‘personal and business information’ stolen",
+    "url": "https://www.nytimes.com/athletic/7813984/2026/11/26/fifa-hack-cyberattack/",
+    "excerpt": "FIFA has confirmed it has been the victim of a cyberattack after a group managed to gain access to its data by impersonating staff. World soccer’s governing body has said the online attack resulted in ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nyt",
+    "category": "business",
+    "title": "Dan Carney Has Died. He Co-Founded Pizza Hut and Then Made It Ubiquitous.",
+    "url": "https://www.nytimes.com/2026/11/26/business/dan-carney-dead.html",
+    "excerpt": "The franchise with the iconic red roof began small, in a tiny brick hut in Kansas. Little more than a decade later, it was the world’s biggest pizza chain. He was 95.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nyt",
+    "category": "business",
+    "title": "Europe Assembles a New Team to Steer Its Economy",
+    "url": "https://www.nytimes.com/2026/11/26/business/ecb-pablo-hernandez-de-cos.html",
+    "excerpt": "The early exit of Christine Lagarde as president of the European Central Bank, and two looming vacancies on the board, will make way for new leadership at the institution.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nyt",
+    "category": "business",
+    "title": "‘Avengers’ and ‘Dune’ Have Hollywood Dreaming of a December Windfall",
+    "url": "https://www.nytimes.com/2026/11/26/business/media/avengers-infinity-vision-dune.html",
+    "excerpt": "Part Three” are expected to open to at least $350 million in ticket sales. Some forecasts approach $500 million.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nyt",
+    "category": "business",
+    "title": "Who Picked This Gift? My A.I. Holiday Shopper.",
+    "url": "https://www.nytimes.com/2026/11/26/business/holiday-shopping-ai-agents.html",
+    "excerpt": "From virtual agents on A.I. platforms to store helpers like Walmart’s Sparky, consumers are using the technology to save money and time.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nyt",
+    "category": "business",
+    "title": "Why the Georgia Tech Couple Became Another Viral TV Moment",
+    "url": "https://www.nytimes.com/2026/11/26/arts/television/georgia-tech-couple-fan-camera-ethics.html",
+    "excerpt": "A young couple’s argument captured by an ESPN college football broadcast was the latest social media frenzy set off by a roving camera during a live event.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "cnn",
+    "category": "business",
+    "title": "Huge plume of black smoke seen from space after Houthis claim strike on Saudi’s biggest oil refinery",
+    "url": "https://www.cnn.com/2026/11/26/middleeast/houthi-saudi-oil-refinery-strike-satellite-imagery-intl",
+    "excerpt": "Satellite imagery taken Wednesday showed a huge plume of black smoke rising from Saudi Arabia’s coastal Ras Tanura peninsula after Yemen’s Iran-backed Houthi rebels claimed to have attacked the ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "cnn",
+    "category": "business",
+    "title": "Artists are quitting Instagram and Facebook over fears AI will steal their work",
+    "url": "https://www.cnn.com/2026/11/26/tech/artists-meta-ai-slop-instagram-facebook?Date=20261126&Profile=CNN,CNN+International",
+    "excerpt": "A wave of AI-generated artwork is taking business away from creators and is especially prevalent on Meta-owned Instagram and Facebook.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "cnn",
+    "category": "business",
+    "title": "At the gym with the CEO who made us wait 13 years for GTA VI",
+    "url": "https://www.cnn.com/2026/11/26/business/strauss-zelnick-gta-vi-the-program",
+    "excerpt": "Strauss Zelnick’s quest for perfection offers a window into Take-Two’s unusual strategy for Grand Theft Auto VI.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nbc",
+    "category": "business",
+    "title": "FIFA hit by cyberattack as hackers access ‘personal and business information’",
+    "url": "https://www.nbcnews.com/sports/soccer/fifa-hit-cyberattack-hackers-access-personal-business-information-rcna611426",
+    "excerpt": "Last week, a group calling itself the Handsome Boy Hacking Club posted a screenshot on X of what it claimed were FIFA files.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nbc",
+    "category": "business",
+    "title": "Top Russian aerospace commander arrested on corruption charges",
+    "url": "https://www.nbcnews.com/world/russia/russia-arrests-deputy-aerospace-forces-commander-ukraine-war-crimea-rcna611421",
+    "excerpt": "Col. Gen. Yuri Grekhov was responsible for ensuring the adequate provision of aircraft, missile defense systems and other weaponry.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nbc",
+    "category": "business",
+    "title": "What the success of ‘GTA VI’ means for the gaming industry’s future",
+    "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/success-gta-vi-means-gaming-industrys-future-rcna611209",
+    "excerpt": "Rockstar Games’ blockbuster launch has fueled hopes of renewed investment in gaming, but industry veterans are wary about whether its success could be replicated.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": true
+   },
+   {
+    "media": "wsj",
+    "category": "business",
+    "title": "Europe Has Picked a New Central Bank Chief. He’s in for a Bumpy Ride.",
+    "url": "https://www.wsj.com/world/europe/europe-has-picked-a-new-central-bank-chief-hes-in-for-a-bumpy-ride-7d6f7fea",
+    "excerpt": "Pablo Hernández de Cos is set to take over at the ECB from Christine Lagarde next year.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "reuters",
+    "category": "business",
+    "title": "Trump's new tariffs aim to prise global trade from China's grip",
+    "url": "https://www.reuters.com/world/china/trumps-new-tariffs-aim-prise-global-trade-chinas-grip-2026-11-26/",
+    "excerpt": "The United States' latest tariff hikes are set to inflame trade tension with Beijing, making it the key target of Washington's bid ​to reorder global trade by punishing the factory of the world ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "reuters",
+    "category": "business",
+    "title": "Musk pledges two SpaceX shares for every US child in $18 billion AI charm offensive",
+    "url": "https://www.reuters.com/business/media-telecom/musk-says-every-child-us-will-get-two-spacex-shares-2026-11-26/",
+    "excerpt": "SpaceX CEO Elon Musk said on Wednesday in a post ​on X that every child in the ‌US would receive two shares, one from the company and one from him personally.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "reuters",
+    "category": "business",
+    "title": "Police use tear gas to disperse fresh Bangladesh garment worker protests",
+    "url": "https://www.reuters.com/business/world-at-work/police-use-tear-gas-disperse-fresh-bangladesh-garment-worker-protests-2026-11-26/",
+    "excerpt": "Bangladesh police said they fired tear gas shells and used sound grenades to disperse protesting garment workers who tried ​to block a major highway on Thursday to press ‌their demand for better wages ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "reuters",
+    "category": "business",
+    "title": "German formin urges compliance with existing deals after Trump's new tariffs",
+    "url": "https://www.reuters.com/business/german-formin-urges-compliance-with-existing-deals-after-trumps-new-tariffs-2026-11-26/",
+    "excerpt": "Trade barriers, including tariffs, hamper growth for both ​sides, German Foreign Minister ‌Johann Wadephul said on Thursday, urging compliance with existing agreements ​after the United States' ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "reuters",
+    "category": "business",
+    "title": "Petronas targets first-half 2030 startup for Suriname gas project",
+    "url": "https://www.reuters.com/business/energy/petronas-targets-first-half-2030-startup-suriname-gas-project-2026-11-26/",
+    "excerpt": "Malaysian ​state-controlled energy producer Petronas ‌still expects first gas from its offshore Block 52 project ​in Suriname in ​2030 and is targeting startup ⁠in the first half ​of that year, Chief ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "bloomberg",
+    "category": "business",
+    "title": "ICE Maintains Flagship Gilt Futures Design After Market Feedback",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-26/ice-maintains-flagship-gilt-futures-design-after-market-feedback",
+    "excerpt": "Intercontinental Exchange Inc. is maintaining the design of its flagship futures contract for UK government bonds following market feedback, in a move that may surprise investors who had been ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "bloomberg",
+    "category": "business",
+    "title": "Why Trump’s Trade War May Benefit Canada in the Long Run",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-26/why-trump-s-trade-war-may-benefit-canada-in-the-long-run",
+    "excerpt": "What many Canadians see as a once-unthinkable betrayal could be a historic opportunity for Prime Minister Mark Carney to change the nation’s future.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "bloomberg",
+    "category": "business",
+    "title": "Alberta Raises Projected Surplus to $6 Billion as Oil Surges",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-26/alberta-raises-projected-surplus-to-6-billion-as-oil-surges",
+    "excerpt": "Alberta raised its projected surplus for the current fiscal year to C$8.5 billion ($6 billion) as the lingering war in Iran keeps oil prices elevated.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "bloomberg",
+    "category": "business",
+    "title": "Milei’s Overhaul of Argentina’s Central Bank Wins Final Approval in Congress",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-26/milei-s-overhaul-of-argentina-s-central-bank-wins-final-approval-in-congress",
+    "excerpt": "President Javier Milei’s overhauled charter for Argentina’s central bank won final congressional approval on Thursday, a symbolic victory for the libertarian economist who campaigned on abolishing the ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "bloomberg",
+    "category": "business",
+    "title": "Market structure – what ETF liquidity really looks like across APAC",
+    "url": "https://www.bloomberg.com/professional/insights/markets/market-structure-what-etf-liquidity-really-looks-like-across-apac/",
+    "excerpt": "Asia-Pacific's exchange-traded fund market is growing fast, but headline asset figures reveal little about how easily those funds can actually be traded.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "Nvidia, Kioxia team on AI server memory as alternative to South Korean chips",
+    "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-kioxia-team-on-ai-server-memory-as-alternative-to-south-korean-chips",
+    "excerpt": "TOKYO -- Japanese chipmaker Kioxia Holdings is working with Nvidia on memory for AI servers, taking aim at a market dominated by South Korean suppliers.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "Suzuki turns to rare metal-free batteries amid China supply risks",
+    "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/suzuki-turns-to-rare-metal-free-batteries-amid-china-supply-risks",
+    "excerpt": "TOKYO -- Suzuki Motor will produce batteries without rare metals as the Japanese automaker struggles to secure affordable batteries for its kei minicars. The move comes amid concerns over dependence ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "Humanoid robots meet factory reality on Toyota's home turf",
+    "url": "https://asia.nikkei.com/business/automobiles/humanoid-robots-meet-factory-reality-on-toyota-s-home-turf",
+    "excerpt": "TOKONAME, Japan -- Automotive and robotics companies are facing a reality check in central Japan's Aichi prefecture, home to Toyota Motor, as they seek to turn a combination of humanoids and physical ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "上海市トップ失脚「習近平氏の強さと弱さ映す」呉軍華氏",
+    "url": "https://www.nikkei.com/article/DGXZQODK257OT0V21C26A1000000/",
+    "excerpt": "中国共産党は24日、上海市トップの陳吉寧・党委員会書記を「重大な規律・法律違反」の疑いで調査していると発表しました。事実上の失脚です。陳氏は党の指導部である中央政治局のメンバーで、習近平（シー・ジンピン）総書記（国家主席）の後継候補の1人とも目されていました。習指導部に何が起きているのでしょうか。日本総合研究所フェローの呉軍華氏はラジオNIKKEIのポッドキャスト番組「中国経済の真相」に出演し ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "エリーパワーとスズキ、定置用リチウムイオン電池の開発・量産に向けた「蓄電池に係る供給確保計画」が経済産業省より認定",
+    "url": "https://www.nikkei.com/article/DGXZRSP715808_W6A121C2000000/",
+    "excerpt": "【プレスリリース】発表日:2026年11月26日エリーパワーとスズキ、定置用リチウムイオン電池の開発・量産に向けた「蓄電池に係る供給確保計画」が経済産業省より認定エリーパワー株式会社（本社 : 東京都品川区、代表取締役会長兼CEO : 吉田博一、以下「エリーパワー」）とスズキ株式会社（本社 : 静岡県浜松市、代表取締役社長 : 鈴木俊宏、以下「スズキ」）が共同で申請した、定置用リチウムイオ ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "LINEヤフーと秋田市が連携 DXで住民サービス向上・経済活性化",
+    "url": "https://www.nikkei.com/article/DGXZQOCC203K30Q6A121C2000000/",
+    "excerpt": "LINEヤフーと秋田市は26日、地域デジタルトランスフォーメーション（DX）基盤の構築に向けた包括連携協定を結んだ。対話アプリ「LINE」のミニアプリを通じて住民の利便性を高め、地元経済の活性化もめざす。協定に基づき、住民生活関連の行政手続きや民間サービスの基盤にLINEを活用。各種予約や手続きができるモデルをつくる。利用者のアプリダウンロードやアカウント登録の負担を減らし、サービス提供者を拡 ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "今夜のNEXT 堅調な米経済、2028年に変調？",
+    "url": "https://www.nikkei.com/article/DGXZQOCD264L00W6A121C2000000/",
+    "excerpt": "米中間選挙で民主党が歴史的な大勝を果たしてからまもなく1カ月。足元では強さを見せる米経済ですが、人工知能（AI）やデータセンター投資への逆風など先行きに不透明感も漂います。今夜のBSテレ東「NIKKEI NEWS NEXT」（午後9時〜、https://www.bs-tvtokyo.co.jp/nikkeinext/）は、みずほ証券の小林俊介チーフエコノミ ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "いでよ日本の産業導く「価格の主役」 半導体材料などの強みで再浮揚",
+    "url": "https://www.nikkei.com/article/DGXZQOUB1657Y0W6A111C2000000/",
+    "excerpt": "日本経済新聞は中外物価新報の創刊以来、物価や個別の価格の動きに重ねて、経済や社会生活の体温を伝えています。12月の150周年に向け「物価の記憶」を掲載してきました。今回が最終回です。中東発の原油高に伴うインフレにあえぐ日本。資源を海外に頼るなかで国際市況の「外圧」に物価が激しく揺れる。産業史を振り返れば世界に先駆けてコモディティー（商品）先物取引を生んだ日本だが、価格決定力を再生するにはいま何が ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "ECBの10月議事要旨 追加利上げ「時期の問題」、12月視野",
+    "url": "https://www.nikkei.com/article/DGXZQOGR26AP10W6A121C2000000/",
+    "excerpt": "【ブリュッセル=五艘志織】欧州中央銀行（ECB）は26日、政策金利を据え置いた10月理事会の議事要旨を公開した。会合では次回12月に向けて利上げの選択肢を残しつつ、物価安定への決意を示すことが重要だとの認識を共有していた。10月28〜29日に開いた会合では政策金利の中銀預金金利を2.5%で据え置いたが、議事要旨では多くのメンバーが今回（10月）の利上げでも支持する意向だったことが明らかになった ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "scmp",
+    "category": "business",
+    "title": "China slams US tariff proposals, but analysts say trade talks remain on track",
+    "url": "https://www.scmp.com/economy/china-economy/article/3375960/china-slams-us-tariff-proposals-analysts-say-trade-talks-remain-track?module=top_story&pgtype=homepage",
+    "excerpt": "Still, the ‘tricky’ tariff structure targeting China could undermine the trade truce unless the two sides agree a compromise, analyst warns.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "scmp",
+    "category": "business",
+    "title": "China’s appetite for Russian farm goods grows despite thaw in US trade ties",
+    "url": "https://www.scmp.com/economy/policy/article/3375878/chinas-appetite-russian-farm-goods-grows-despite-thaw-us-trade-ties",
+    "excerpt": "Russia’s agricultural exports to China are hitting records, but analysts say they cannot replace key US supplies.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "scmp",
+    "category": "business",
+    "title": "Pig ears for Putin, Trump’s ‘flawless’ roads: how Shenzhen left its mark on both leaders",
+    "url": "https://www.scmp.com/economy/global-economy/article/3375939/pig-ears-putin-trumps-flawless-roads-how-shenzhen-left-its-mark-both-leaders",
+    "excerpt": "Hotel staff recall Russian president’s love of local cuisine while Trump has since praised the city’s infrastructure.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "scmp",
+    "category": "business",
+    "title": "Deadly factory fire in Indonesia renews lack of safety enforcement fears",
+    "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3375934/deadly-factory-fire-indonesia-renews-lack-safety-enforcement-fears",
+    "excerpt": "A series of fires at Indonesian workplaces in recent years has prompted calls for stricter compliance with safety standards and tougher laws.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "cnn",
+    "category": "business",
+    "title": "Artists are quitting Instagram and Facebook over fears AI will steal their work",
+    "url": "https://www.cnn.com/2026/11/26/tech/artists-meta-ai-slop-instagram-facebook",
+    "excerpt": "A wave of AI-generated artwork is taking business away from creators and is especially prevalent on Meta-owned Instagram and Facebook.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "cnn",
+    "category": "business",
+    "title": "He built a shrine to China’s national liquor, with one catch: He’s allergic",
+    "url": "https://www.cnn.com/2026/11/26/style/moutai-baijiu-liquor-collectors",
+    "excerpt": "As overseas collectors and auction houses develop a taste for Moutai, businessman Shi Yunding has one unusual obstacle.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "nbc",
+    "category": "business",
+    "title": "Thousands protest in Irbil as Baghdad moves to seize Kurdish oil and border control",
+    "url": "https://www.nbcnews.com/world/middle-east/thousands-protest-irbil-baghdad-moves-seize-kurdish-oil-border-control-rcna611489",
+    "excerpt": "The decision marked a new escalation in a long-running power struggle between the central government and Kurdish authorities and spurred rival Kurdish parties to come together in opposition to Baghdad ...",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "cnbc",
+    "category": "business",
+    "title": "Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs",
+    "url": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html",
+    "excerpt": "ETF Action founding partner Mike Akins and GraniteShares CEO Will Rhind react to Nvidia's sharp losses and latest comeback.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "cnbc",
+    "category": "business",
+    "title": "Semiconductor chips are the new oil. Here's why",
+    "url": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html",
+    "excerpt": "Semiconductor exports overtook oil and gas for the first time in 2026, as the AI boom fueled chip demand.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "cnbc",
+    "category": "business",
+    "title": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
+    "url": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html",
+    "excerpt": "Xpeng Co-President Brian Gu shared his humanoid robot predictions with CNBC in an interview Thursday.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "cnbc",
+    "category": "business",
+    "title": "Beware higher correlation but nab high U.S. credit yields, fund managers say",
+    "url": "https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html",
+    "excerpt": "The AI boom could trigger a recession, but data centers remain an attractive investment opportunity, a hedge fund manager said.",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   }
+  ],
+  "tech": [
+   {
+    "media": "simonw",
+    "category": "tech",
+    "title": "Quoting Jack Despain Zhou",
+    "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
+    "excerpt": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email i",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "simonw",
+    "category": "tech",
+    "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
+    "url": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
+    "excerpt": "sqlite3_rsync: Database Remote-Copy Tool For SQLite This additional SQLite tool has been around for a while now - it was added as \"experimental\" in SQLite 3.47.0 in October 2024 and enhanced in SQLite",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "simonw",
+    "category": "tech",
+    "title": "The New York Times warns photographers not to update Photoshop over AI features",
+    "url": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
+    "excerpt": "My comment on The New York Times warns photographers not to update Photoshop over AI features — Hacker News. I had a NYT photographer take my picture at my home earlier this year (for a story about Mo",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "ghtrend",
+    "category": "tech",
+    "title": "elementalsouls/Claude-BugHunter",
+    "url": "https://github.com/elementalsouls/Claude-BugHunter",
+    "excerpt": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identi",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "ghtrend",
+    "category": "tech",
+    "title": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "excerpt": "An agentic skills framework & software development methodology that works. Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of compo",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "ghtrend",
+    "category": "tech",
+    "title": "HKUDS/CLI-Anything",
+    "url": "https://github.com/HKUDS/CLI-Anything",
+    "excerpt": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/ https://clianything.cc/ CLI-Anything: Making ALL Software Agent-Native Today's Software Serves Humans👨‍💻. Tomorrow'",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "ghtrend",
+    "category": "tech",
+    "title": "jingyaogong/minimind",
+    "url": "https://github.com/jingyaogong/minimind",
+    "excerpt": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. https://jingyaogong.github.io/minimind \"大道至简\" 中文 | English 此开源项目旨在完全从 0 开始，仅用 3 块钱成本与 2 小时训练时间，即可训练出规模约为 64M 的超小语言模型 MiniMind。 Min",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "ghtrend",
+    "category": "tech",
+    "title": "cursor/plugins",
+    "url": "https://github.com/cursor/plugins",
+    "excerpt": "Cursor plugin specification and official plugins Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the reposit",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "ghtrend",
+    "category": "tech",
+    "title": "firecrawl/firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "excerpt": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API. https://firecrawl.dev 🔥 Firecrawl Knowledge infrastructure to make your agents smar",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "ghtrend",
+    "category": "tech",
+    "title": "nginx/nginx",
+    "url": "https://github.com/nginx/nginx",
+    "excerpt": "The official NGINX Open Source repository. https://nginx.org/ NGINX (pronounced \"engine x\" or \"en-jin-eks\") is the world's most popular Web Server, high performance Load Balancer, Reverse Proxy, API G",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "ghtrend",
+    "category": "tech",
+    "title": "openvinotoolkit/openvino",
+    "url": "https://github.com/openvinotoolkit/openvino",
+    "excerpt": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference https://docs.openvino.ai Open-source software toolkit for optimizing and deploying deep learning models. Documentation • B",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "ghtrend",
+    "category": "tech",
+    "title": "cathrynlavery/diagram-design",
+    "url": "https://github.com/cathrynlavery/diagram-design",
+    "excerpt": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. https://diagramdesign.d",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "ghtrend",
+    "category": "tech",
+    "title": "mvanhorn/last30days-skill",
+    "url": "https://github.com/mvanhorn/last30days-skill",
+    "excerpt": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary /last30days English | Français | Deutsch | Español | Português (Br",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "ghtrend",
+    "category": "tech",
+    "title": "google-labs-code/stitch-skills",
+    "url": "https://github.com/google-labs-code/stitch-skills",
+    "excerpt": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude C",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "ghtrend",
+    "category": "tech",
+    "title": "mjmirza/app-store-compliance",
+    "url": "https://github.com/mjmirza/app-store-compliance",
+    "excerpt": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlin",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "ghtrend",
+    "category": "tech",
+    "title": "Tracer-Cloud/opensre",
+    "url": "https://github.com/Tracer-Cloud/opensre",
+    "excerpt": "The open-source agent for CI/CD reliability. https://opensre.com OpenSRE: The open-source agent for CI/CD reliability Your CI tells you it broke, but not why or how to fix it. OpenSRE is a CLI agent t",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "ghtrend",
+    "category": "tech",
+    "title": "toeverything/AFFiNE",
+    "url": "https://github.com/toeverything/AFFiNE",
+    "excerpt": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and r",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "ghtrend",
+    "category": "tech",
+    "title": "XiaoYouChR/Ghost-Downloader-3",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+    "excerpt": "The only downloader you need. 下载器的集大成者。 https://gd.xychr.com/ 简体中文 | English Note Swiftproxy – Premium Global Residential Proxy Network Swiftproxy provides 90M+ real residential IPs across 220+ locati",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "ghtrend",
+    "category": "tech",
+    "title": "zhouxiaoka/autoclip",
+    "url": "https://github.com/zhouxiaoka/autoclip",
+    "excerpt": "AutoClip｜一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。Open-source AI video clipping & content repurposing. https://zhouxiaoka.github.io/autoclip_in",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   },
+   {
+    "media": "semia",
+    "category": "tech",
+    "title": "Evaluating Recent Model Releases on GDPx",
+    "url": "https://newsletter.semianalysis.com/p/evaluating-recent-model-releases",
+    "excerpt": "GPT-6.2 Astra takes the crown but bad at software engineering, Gemini 4 Neon is an impressive improvement from Google but still overrated, Fable 5.2 is smart but expensive, and new Chinese models as w",
+    "publish_date": "2026-11-26",
+    "also": [],
+    "is_new": false
+   }
+  ]
+ }
+}

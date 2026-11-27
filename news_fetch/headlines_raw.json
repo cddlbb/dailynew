@@ -1,0 +1,1574 @@
+{
+ "date": "2026-11-09",
+ "media": [
+  {
+   "key": "wsj",
+   "name": "华尔街日报 WSJ"
+  },
+  {
+   "key": "ft",
+   "name": "金融时报 FT"
+  },
+  {
+   "key": "reuters",
+   "name": "路透社 Reuters"
+  },
+  {
+   "key": "bloomberg",
+   "name": "彭博社 Bloomberg"
+  },
+  {
+   "key": "nikkei",
+   "name": "日本经济新闻 Nikkei"
+  },
+  {
+   "key": "asahi",
+   "name": "朝日新闻 Asahi"
+  },
+  {
+   "key": "yomiuri",
+   "name": "读卖新闻 Yomiuri"
+  },
+  {
+   "key": "scmp",
+   "name": "南华早报 SCMP"
+  },
+  {
+   "key": "nyt",
+   "name": "纽约时报 NYT"
+  },
+  {
+   "key": "cnn",
+   "name": "CNN"
+  },
+  {
+   "key": "nbc",
+   "name": "NBC"
+  }
+ ],
+ "categories": {
+  "general": "综合头条",
+  "business": "财经头条"
+ },
+ "sections": {
+  "general": [
+   {
+    "media": "wsj",
+    "category": "general",
+    "title": "Business - WSJ.com",
+    "url": "https://www.wsj.com/business",
+    "excerpt": "* Tech\n* Markets & Finance\n* Opinion\n* Free Expression\n* Arts\n* Lifestyle\n* Real Estate\n* Personal Finance\n* Health\n* Style\n* Sports\nAdvertisement\n\nBusiness\n\n1. Business\n\nHow a Talent War Spelled Doom for the T\n\n...\n\nHealth & Wellness\n\nCold Plunges, Fitness Pop-Ups: The Students Pushing Clean Living on Campus\n\nGone are the days of instant ramen and all-nighters.\n\n...\n\nBerkshire Hathaway’s Quarterly Profit Falls After Investment Gains Shrink\n\nThe conglomerate posted a 28% decline in quarterly net",
+    "publish_date": "2026-11-08",
+    "also": [
+     {
+      "media": "wsj",
+      "url": "https://www.wsj.com/us-news",
+      "title": "U.S. News - WSJ.com"
+     }
+    ]
+   },
+   {
+    "media": "wsj",
+    "category": "general",
+    "title": "Israel - Latest News and Updates",
+    "url": "https://www.wsj.com/topics/place/israel",
+    "excerpt": "## \n\nIsrael - Latest News and Updates\nIsrael Won't Withdraw From Lebanon . Israel's defence minister said they will not withdraw from land it has seized in Lebanon. exchanged strikes. Iran and\n\n##\n\n...\n\nIsrael - Latest News and Updates\n12 hours ago — Isra\n\n...\n\nIsrael - Latest News and Updates\nIsrael Rejects Next Phase of Trump's Gaza Peace Plan . Israel Steps Up Attacks on Hezbollah, Clouding Talks With Lebanon\n\n## \n\nIsrael - Latest News and Updates\n\n...\n\na war zone. Violence Is Surging A deadl",
+    "publish_date": null,
+    "also": [
+     {
+      "media": "scmp",
+      "url": "https://www.scmp.com/topics/collections/asia",
+      "title": "Asia: Latest News and Updates"
+     }
+    ]
+   },
+   {
+    "media": "wsj",
+    "category": "general",
+    "title": "Top Prosecutor Overseeing Conspiracy Probe of Trump Foes Resigns - WSJ",
+    "url": "https://www.wsj.com/politics/policy/top-prosecutor-overseeing-conspiracy-probe-of-trump-foes-resigns-c9bb4d94",
+    "excerpt": "https://www.wsj.com/politics/policy/top-prosecutor-overseeing-conspiracy-probe-of-trump-foes-resigns-c9bb4d94\n1. Politics\n2. Policy\n\nTop Prosecutor Overseeing Conspiracy Probe of Trump Foes Resigns\n\nJustice Department’s national-security division chief also steps down in latest departures after the midterms\n\nBy\nSadie Gurman\nListen\n(2 min)\nJason Reding Quiñones, the U.S. attorney for the Southern District of Florida Brendan McDermid/ Reuters\nThe Miami U.S. attorney who oversaw a wide-ranging inve",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "wsj",
+    "category": "general",
+    "title": "Trump Outran His Leash With the Iran War - WSJ",
+    "url": "https://www.wsj.com/opinion/trump-outran-his-leash-with-the-iran-war-40c96a15",
+    "excerpt": "Of course, it was the Iran war —though I don’t think people, including Vice President JD Vance , are fully putting their finger on why.\nFairly close to 100% of the electorate, whether they love or hate Donald Trump , understand him not as somebody to follow into a military campaign of his own impulsive choosing, unprovoked by any\n\n...\n\nopinion This Time, Trump Defeats Himself in a Rout\n\nopinion Trump Faces a Perilous Choice in Iran\n\nTrump Says Data Centers Must Provide Their Own Electricity\n\nTru",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "wsj",
+    "category": "general",
+    "title": "Policy - Latest News, Investigations and Analysis - WSJ.com",
+    "url": "https://www.wsj.com/politics/policy",
+    "excerpt": "* Tech\n* Markets & Finance\n* Opinion\n* Free Expression\n* Arts\n* Lifestyle\n* Real Estate\n* Personal Finance\n* Health\n* Style\n* Sports\nAdvertisement\n1. Politics\n\nPolicy\n\nLatest News\n\nTrump Signs Proclamation He Says Will Protect Oval Office From Major Changes\n\nThe president signed a proclamation that he said would designate the White House’s Oval Office and Cabinet Room as landmarks.\nBy\nMarianne LeVine\nand\n\n...\n\nMidterm Rout Closes Trump’s Window on the Supreme Court\n\nAging conservative justices n",
+    "publish_date": null,
+    "also": []
+   },
+   {
+    "media": "wsj",
+    "category": "general",
+    "title": "These Maps Show the Gangs and Guerrillas Ruling More Than 200 Million People - WSJ",
+    "url": "https://www.wsj.com/world/africa/these-maps-show-the-gangs-and-guerrillas-ruling-more-than-200-million-people-40ad723f",
+    "excerpt": "These Maps Show the Gangs and Guerrillas Ruling More Than 200 Million People\nListen\n(2 min)\nThe Wall Street Journal\nSections My Account\n* \n* Home\n* World\n* Business\n* U.S.\n\n...\n\n* WSJ Pro Central Banking\n\n...\n\nConflict Intensity Index\nLower risk\nHigher risk\nConflict Intensity Index\nLower risk\nHigher risk\nSource: Verisk Maplecroft\nBy\nJames T. Areddy\nand\nEmma Brown\nViolent gangs vying to control cocaine exports have destabilized once-peaceful Ecuador . In northern Africa’s Sahel region, religious ",
+    "publish_date": "2026-11-09",
+    "also": []
+   },
+   {
+    "media": "wsj",
+    "category": "general",
+    "title": "Trump’s Clashing Advisers Press Him to Make Iran War Decision - WSJ",
+    "url": "https://www.wsj.com/world/middle-east/trumps-clashing-advisers-press-him-to-make-iran-war-decision-758c1e55",
+    "excerpt": "Skip to...\nSelect\n* What To Read Next\nTrump’s Clashing Advisers Press Him to Make Iran War Decision\n844\nListen\n(2 min)\nThe Wall Street Journal\nSubscribe Sign In\nSubscribe Sign In\n\n...\n\nhttps://www.wsj.com/world/middle-east/trumps-clashing-advisers-press-him-to-make-iran-war-decision-758c1e55\n1. World\n2. Middle East\n\nTrump’s Clashing Advisers Press Him to Make Iran War Decision\n\nVice President JD Vance and Gulf allies are advising Trump to end the war, but other advisers are making the case for r",
+    "publish_date": "2026-11-07",
+    "also": []
+   },
+   {
+    "media": "ft",
+    "category": "general",
+    "title": "Company Announcements – Latest Company Information – FT.com",
+    "url": "https://markets.ft.com/data/announce",
+    "excerpt": "* Company Announcements\n* Director Dealings\n* World Markets\n\nCompany Announcements\n\nLatest announcements\n\nApply Cancel Filter announcements by\n\nCompany ● Index\nView announcements for companies within.\n\n...\n\nCompanies: Index: Headline contains: Release contains: Date range: Sources: Countries: Languages: Reset filters\n* 08 Nov 2026 | Cabaletta Bio, Inc. CABA:NSQ | Cabaletta Bio Presents New Rese-cel Phase 1/2 Clinical Data at ACR Convergence 2026 Featuring Immunomodulator-Free Durability and Favo",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "ft",
+    "category": "general",
+    "title": "Vietnam Enterprise Investments Ltd, VP3:STU directors and dealings - FT.com",
+    "url": "https://markets.ft.com/data/equities/tearsheet/directors",
+    "excerpt": "Our extensive director dealings data, financial analysis, and forecasts are now only available to FT.com subscribers.\n\n...\n\ne published each week. Here are the most read:\n1. US believes Nvidia’s Huang had romantic relationship with alleged Chinese spy\nNov 07 2026\n2. Live US midterm elections results tracker 2026\nNov 04 2026\n3. Nvidia’s Jensen Huang admits to affair after allegations of relationship with Chinese spy\nNov 09 2026\nSee stories that matter, from every angle. Subscribe to the FT now\nSu",
+    "publish_date": "2026-11-07",
+    "also": []
+   },
+   {
+    "media": "ft",
+    "category": "general",
+    "title": "Europe alarmed by US plans for security deal with Russia",
+    "url": "https://www.ft.com/content/1731d88c-fba2-4060-84dc-7dfddd7bfbca",
+    "excerpt": "* Europe alarmed by US plans for security deal with Russia on whatsapp (opens in a new window)\n* Save\nHenry Foy in Brussels and Max Seddon in Berlin\nPublished yesterday\n390 Print this page\n\n...\n\nEuropean capitals have voiced alarm at the Trump administration’s claim to be working on a new “framework” for European security with Russia as part of a future peace deal in Ukraine.\nDonald Trump met Kirill Dmitriev, a senior Russian official and one of President Vladimir Putin’s envoys to the talks, at",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "ft",
+    "category": "general",
+    "title": "Subscribe to read",
+    "url": "https://www.ft.com/content/f1b98a61-4103-447c-bb9a-3dccc0819f61",
+    "excerpt": "* Home\n* World\nSections\n* World Home\n* Middle East war\n* Global Economy\n* UK\n* US\n* China\n* Africa\n* Asia Pacific\n* Emerging Markets\n* Europe\n* War in Ukraine\n* Americas\n* Middle East & North Africa\n\n...\n\n* Israel’s president gives Gadi Eisenkot first chance at forming a government\n* Mississippi election marks political earthquake in the Deep South\n* US\nSections\n* US Home\n* US Economy\n* US Companies\n\n...\n\nPremium Digital\n\nComplete cove\n\n...\n\nCheck whether you already have free access via your un",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "reuters",
+    "category": "general",
+    "title": "Two top Justice Department officials resign as post-election exodus accelerates | Reuters",
+    "url": "https://www.reuters.com/legal/government/two-top-justice-department-officials-resign-post-election-exodus-accelerates-2026-11-06",
+    "excerpt": "* Midterm of firsts\n\nTwo top Justice Department officials resign as post-election exodus accelerates\n\nBy Dan Rosenzweig-Ziff\nNovember 6, 2026 12:09 PM EST Updated 25 mins ago\n\n...\n\nexodus of senior figures from the department following the midterm elections , ‌in which President Donald Trump's Republicans lost control of Congress.\nThe departures of John Eisenberg, who headed the DOJ's National Security Division, and Jason Reding Quiñones , who pursued probes into past criminal investigations of ",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "reuters",
+    "category": "general",
+    "title": "US prosecutor who oversaw probes into past Trump investigations resigns | Reuters",
+    "url": "https://www.reuters.com/world/us/us-attorney-whose-office-oversaw-trumps-election-conspiracy-probe-resigns-2026-11-06",
+    "excerpt": "US prosecutor who oversaw probes into past Trump investigations resigns\n\nBy Dan Rosenzweig-Ziff\nNovember 6, 2026 9:49 AM EST Updated 19 mins ago\n\n...\n\nREUTERS/Brendan McDermid Purchase Licensing Rights , opens new tab\nWASHINGTON, Nov 6 (Reuters) - Jason Reding Quiñones, who oversaw probes into past criminal investigations ​of US President Donald Trump as the top ‌federal prosecutor in Miami, has resigned, Attorney General Todd Blanche said on Friday.\nAs US attorney fo\n\n...\n\nWorld category Zelens",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "reuters",
+    "category": "general",
+    "title": "EU climate plan falls short without dedicated funding, lawmaker says | Reuters",
+    "url": "https://www.reuters.com/sustainability/cop/eu-climate-plan-falls-short-without-dedicated-funding-lawmaker-says-2026-11-06",
+    "excerpt": "Report Ad\nExclusive news, data and analytics for financial market professionals Learn more about Refinitiv\n\nEU climate plan falls short without dedicated funding, lawmaker says\n\nBy Cian Muenster\nNovember 6, 2026 10:00 AM EST Updated 14 mins ago\nDrone view of the European Commission headquarters in Brussels\n\n...\n\ndedicated EU financing, ​a senior European Parliament lawmaker warned on Friday, ‌echoing concerns from analysts and environmental groups.",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "reuters",
+    "category": "general",
+    "title": "US urges China to meet rare earths, agriculture commitments ahead of Trump-Xi meetings | Reuters",
+    "url": "https://www.reuters.com/world/asia-pacific/us-urged-beijing-implement-commitments-busan-trade-deal-treasury-says-2026-11-06",
+    "excerpt": "REUTERS/Tyrone Siu Purchase Licensing Rights , opens new tab\n* Summary\n* Bessent, Greer hold call with Chinese Vice premier He ahead of expected Trump-Xi meetings\n\n...\n\nWASHINGTON, Nov 6 (Reuters) - The Trump administration has warned ‌a top Chinese official that Beijing must immediately implement its commitments under a nearly year-old trade agreement, particularly on delivery of rare earths and other critical\n\n...\n\ning Rights\nBhargav Acharya\nThomson Reuters\nBased in Toronto, Bhargav reports on",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "reuters",
+    "category": "general",
+    "title": "World News | Latest Top Stories | Reuters",
+    "url": "https://www.reuters.com/world",
+    "excerpt": "Report Ad\nExclusive news, data and analytics for financial market professionals Learn more about Refinitiv\n\nWorld\n\n* 20 mins ago\nCan the US Democrats' 'Blue Wave' election sweep buoy Ukraine?\nOne potential beneficiary of the US Democratic Party's sweeping wins in congressional elections sits thousands of miles away: Ukrainian President Volodymyr Zelenskiy, whose government has fought Russia's invasion with dwindling US support since ​January 2025.\n\n...\n\nthe Ukrainian capital",
+    "publish_date": null,
+    "also": []
+   },
+   {
+    "media": "reuters",
+    "category": "general",
+    "title": "Trump administration scraps meeting of high-profile tech panel | Reuters",
+    "url": "https://www.reuters.com/world/us/trump-administration-scraps-meeting-panel-that-includes-metas-zuckerberg-nvidias-2026-11-06",
+    "excerpt": "* Midterm of firsts\n\nTrump administration scraps meeting of high-profile tech panel\n\nBy Courtney Rozen\nNovember 6, 2026 9:29 AM EST Updated 7 hours ago\nUS President Donald Trump hosts a luncheon for tech leaders at the White House\nItem 1 of 2 US President Donald Trump speaks with Meta CEO Mark Zuckerberg at the White House driveway following a\n\n...\n\nindustry and the U.S. government. She reported on DOGE and the federal workforce during the first year of U.S. President Donald Trump’s second term.",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "reuters",
+    "category": "general",
+    "title": "In Republican collapse, Colorado military town elects Democrat for the first time | Reuters",
+    "url": "https://www.reuters.com/world/us/republican-collapse-colorado-military-town-elects-democrat-first-time-2026-11-06",
+    "excerpt": "* Midterm of firsts\n\nIn Republican collapse, Colorado military town elects Democrat for the first time\n\nBy Andrew Hay and Brad Brooks\nNovember 6, 2026 12:56 PM EST Updated 6 mins ago\n\n...\n\nconference in Colorado Springs, Colorado, US, November 5, 2026. REUTERS/Andrew Hay Purchase Licensing Rights , opens new tab\n* Summary\n* Army vet Killin becomes first Democrat to win district created in 1970\n\n...\n\nAsia Pacific category · November 6, 2026 · 12:53 PM EST · 10 mins ago\nUS Treasury Secretary Scott",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "reuters",
+    "category": "general",
+    "title": "Top US House Democrat on trade issues committed to reversing 'unjustified' tariffs | Reuters",
+    "url": "https://www.reuters.com/legal/government/top-us-house-democrat-trade-issues-committed-reversing-unjustified-tariffs-2026-11-06",
+    "excerpt": "* Midterm of firsts\n\nTop US House Democrat on trade issues committed to reversing 'unjustified' tariffs\n\nBy Reuters\nNovember 6, 2026 12:41 PM EST Updated 2 hours ago\nNews conference in Washington\nU.S.\n\n...\n\nWASHINGTON, Nov 6 (Reuters) - US Representative Richard Neal, the Democrat who is expected to regain the chairmanship of the tax- and trade-focused ​House Ways and Means Committee, said on Friday that he ‌is committed to reversing President Donald Trump's \"unjustified\" tariffs and \"backroom d",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "bloomberg",
+    "category": "general",
+    "title": "Watch By The Way: Headlines You May Have Missed - Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-11-08/by-the-way-headlines-you-may-have-missed-video",
+    "excerpt": "Support](https://www.bloomberg.com/professional/support/?utm_source=bloomberg-menu&utm_medium=bcom)\n\n* ### Bloomberg\n\n...\n\n[Bloomberg This Weekend](https://www.bloomberg.com/btv/series/bloomberg-this-weekend) • Nov 8th, 2026\n\nBy The Way: Headlines You May Have Missed\n\nChoosing who to give Christmas presents to, a Christmas themed cruise, students making a deposit for college and then not attending, and the SATs and AP tests tackle AI cheating: Join Lisa Mateo, David Gura and Christina Ruffini fo",
+    "publish_date": "2026-11-08",
+    "also": [
+     {
+      "media": "bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-07/by-the-way-headlines-you-may-have-missed-video",
+      "title": "Watch By The Way: Headlines You May Have Missed - Bloomberg"
+     }
+    ]
+   },
+   {
+    "media": "bloomberg",
+    "category": "general",
+    "title": "Trump Touts Plan for US Air Show, Seeks to Turn Page on Midterm - Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-07/trump-touts-plan-for-us-air-show-seeks-to-turn-page-on-midterm",
+    "excerpt": "information, news and insight around the world\n\nFor Cus\n\n...\n\nTrump Touts Plan for US Air Show, Seeks to Turn Page on Midterm\n\nUS President Donald Trump at the White House in Washington, DC on Nov. 6.\n\n...\n\nConfidential tip? Send a tip to our reporters\nSite feedback: Take our Survey\nBy Kate Sullivan\nNovember 7, 2026 at 12:09 AM UTC\nSave\nTranslate\n\nTakeaways by Bloomberg AI Subscribe\n\nPresident Donald Trump sought to shrug off his Republican Party’s disastrous midterm defeat during a visit to Flo",
+    "publish_date": "2026-11-07",
+    "also": []
+   },
+   {
+    "media": "bloomberg",
+    "category": "general",
+    "title": "US and Iran Edge Closer to Deal With Nuclear Issue Back in Play - Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-06/us-and-iran-edge-closer-to-deal-with-nuclear-issue-back-in-play",
+    "excerpt": "212 1000\nPolitics\n\nUS, Iran Edge Closer to Deal With Nuclear Issue Back in Play\n\nUS President Donald Trump recently spoke by phone with Qatar’s leader about efforts to de-escalate tensions.\n\n...\n\nContact us: Provide news feedback or report an error\nConfidential tip? Send a tip to our reporters\nSite feedback: Take our Survey\nBy Fiona MacDonald\nNovember 6, 2026 at 12:21 PM UTC\nUpdated on November 6, 2026 at 5:30 PM UTC\nSave\n\nTakeaways by Bloomberg AI\n\nThe US and Iran are moving closer to a potenti",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "bloomberg",
+    "category": "general",
+    "title": "Gold Set for Biggest Weekly Gain Since August After US Midterms - Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-06/gold-set-for-biggest-weekly-gain-since-august-after-us-midterms",
+    "excerpt": "EMEA +44 20 7330 7500\nAsia Pacific +65 6\n\n...\n\nSite feedback: Take our Survey\nBy Jack Ryan and Preeti Soni\nNovember 6, 2026 at 12:09 AM UTC\nUpdated on November 6, 2026 at 9:26 PM UTC\nSave\n\nTakeaways by Bloomberg AI\n\nGold fell after a hot US nonfarm payrolls print added fuel to speculations that the Federal Reserve will seek to raise interest rates to contain inflation.\nBullion slipped as much as 1.5% toward $4,020 an ounce after the report . Traders also weighed diplomatic efforts to end the Mid",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "bloomberg",
+    "category": "general",
+    "title": "Wall Street Sees Risks to AI Boom After the Democratic Sweep - Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-04/wall-street-sees-risks-to-ai-boom-after-the-democratic-sweep",
+    "excerpt": "EMEA +44 20 7330 7500\nAsia Pacific +65 6212 1000\nTechnology\n\nWall Street Sees Risks to AI Boom After the Democratic Sweep\n\nGift this article\nContact us: Provide news feedback or report an error\nConfidential tip? Send a tip to our reporters\nSite feedback: Take our Survey\nBy Emily Forgash and Matthew Griffin\nNovember 4, 2026 at 4:27 PM UTC\nSave\n\nTakeaways by Bloomberg AI\n\nWhile stocks rallied as the Democratic sweep of Congress promises to exert a significant restraint on President Donald Trump, o",
+    "publish_date": "2026-11-04",
+    "also": []
+   },
+   {
+    "media": "bloomberg",
+    "category": "general",
+    "title": "Oil Swings as Traders Parse Iran War De-Escalation Prospects - Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-06/oil-declines-on-signs-of-moves-toward-gulf-war-de-escalation",
+    "excerpt": "Oil Swings as Traders Parse Iran War De-Escalation Prospects\n\nGift this article\nAdd us on Google\nContact us: Provide news feedback or report an error\nConfidential tip? Send a tip to our reporters\nSite feedback: Take our Survey\nBy Charles Gorrivan and Lorelei Smillie\nNovember 6, 2026 at 8:38 AM UTC\nUpdated on November 6, 2026 at 8:49 PM UTC\nSave\nTranslate\n\nTakeaways by Bloomberg AI Subscribe\n\nOil swung in a choppy session, as traders weighed progress on de-escalation in the Iran war.\nGlobal bench",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "bloomberg",
+    "category": "general",
+    "title": "Korean Chip Stocks Sink 10% in Pre-Market as AI Fears Deepen - Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-05/korean-chip-stocks-sink-10-in-pre-market-as-ai-fears-deepen",
+    "excerpt": "Site feedback: Take our Survey\nBy Youkyung Lee\nNovember 5, 2026 at 11:35 PM UTC\nUpdated on November 6, 2026 at 7:09 AM UTC\nSave\nTranslate\n\nTakeaways by Bloomberg AI Subscribe\n\nSouth Korean stocks dropped as the chip rout deepened, briefly falling below a key milestone in the latest bearish turn for a market closely tied to the global AI boom.\nSelling pressure was so intense that Samsung Electronics Co. and SK Hynix Inc. were placed on a two-minute cooling period at the open, with no real-time tr",
+    "publish_date": "2026-11-05",
+    "also": []
+   },
+   {
+    "media": "nikkei",
+    "category": "general",
+    "title": "総合商社業界 : ニュース : 日経会社情報DIGITAL : 日経電子版",
+    "url": "https://www.nikkei.com/nkd/industry/news/",
+    "excerpt": "* 企業一覧\n* 銘柄一覧\n\n業界に属する企業のニュース\n\n* 最新\n* コラム・解説\n* 社宅や社員寮、家賃高騰で人材獲得の売りに 最新事情がわかる7選 5:00\n* ロシア事業、日本企業65社が継続 撤退には巨額損失伴う事例も ［有料会員限定］ 11/7\n* 米中間選挙、民主党が上下両院で多数派奪還 今村卓さんらとThink! 11/6\n* 伊藤忠商事、コンサルのシグマクシスに追加出資 52億円で持ち分法化 11/6\n* ウクライナ発ドローン新興ユーフォース、27年にも日本に製造拠点開設 ［有料会員限定］ 11/6\n* 北海道電力や三井物産、苫小牧周辺のアンモニア拠点事業化へ新会社 11/6\n* 財界賞に関経連会長の松本正義氏 11/6\n* ◇シグマクシス（6088）自己株式処分 11/6\n* 日本遺産「旧JR九州本社ビル」、60億円投じホテルに再生 30年開業 ［有料会員限定］ 11/6\n* 石田退三 私の履歴書（6）服部商店傾く ［有料会員限定］ 11/5\n* 石\n\n...\n\n* 千代田化工、27年３月期の純利益上振れ 中東プラント復旧で 11/4\n* ヤナセ創業者の梁瀬長太郎",
+    "publish_date": "2026-11-09",
+    "also": []
+   },
+   {
+    "media": "nikkei",
+    "category": "general",
+    "title": "【ENEOSホールディングス】 [5020]ニュース・最新情報 | 日経電子版",
+    "url": "https://www.nikkei.com/nkd/company/news/",
+    "excerpt": "* 速報\n* 人事\n* おくやみ\n* プレスリリース\n5020 : 鉱業・エネルギー開発\nプライム（優先）\n* プライム（優先）\n* 名証プレミア\n日経平均採用 JPX日経400採用\n【石油元売り最大手】ＪＸホールディングスと東燃ゼネラル石油が統合。\n\nＥＮＥＯＳホールディングス\n\nフォローする\n\nMyニュース\n\n有料会員の方のみご利用になれます。 気になる企業をフォローすれば、 「Myニュース」でまとめよみができます。\nもっと詳しく ログイン\n \n* 世界の市況\n* 銘柄フォルダ\n* 検索・履歴\n* ランキング\n* もっと見る\n閉じる\n現在ご利用頂けません。\n現在値(9:26)： 1,232.5 円\n前日比： ＋58.5 (＋4.98％)\n※当該企業と関連のない記事が含まれている場合があります。\n* 最新\n* 人事\n* コラム・解説\n* G7外相会合など 今週の予定11月8〜14日 11/8\n* JERA、ENEOS系と新会社 建て替えの袖ケ浦火力を共同運営 11/6\n* プルデンシャルHD、改善諮問委員会を設置 金銭詐取防止へ外部知見 ［有料会員限定］ 11/4\n* 新閣僚10人の",
+    "publish_date": "2026-11-09",
+    "also": []
+   },
+   {
+    "media": "nikkei",
+    "category": "general",
+    "title": "【アスタリスク】株価・日経最新ニュース[6522] | 日本経済新聞",
+    "url": "https://www.nikkei.com/nkd/company/",
+    "excerpt": "* 速報\n* 人事\n* おくやみ\n* プレスリリース\n6522 : 情報機器・通信機器\nグロース\n【バーコードリーダー開発】スマホを使って専用機を代替。\n\nアスタリスク\n\nフォローする\n\nMyニュース\n\n有料会員の方のみご利用になれます。 気になる企業をフォローすれば、 「Myニュース」でまとめよみができます。\nもっと詳しく ログイン\n \n* 世界の市況\n* 銘柄フォルダ\n* 検索・履歴\n* ランキング\n* もっと見る\n閉じる\n現在ご利用頂けません。\n現在値(10:04)： 654 円\n前日比： ＋28 (＋4.47％)\n* 始値 (9:06) 653 円\n* 高値 (9:13) 663 円\n* 安値 (9:24) 644 円\n* 売買高 80,700 株\n* 予想PER （解説） -- 倍\n* 予想配当利回り （解説） 0.00 ％\n2026/11/9\n* 銘柄フォルダに追加\n\n...\n\n* 新興株２日 グロース250が大幅に３日続落 世界的な金利上昇で割高感 9/2\n* 新興株前引け グロース250が続伸 テラドローンがストップ高 8/26\n* 買い物かご置くだけのセルフレジ、スー",
+    "publish_date": "2026-11-09",
+    "also": []
+   },
+   {
+    "media": "nikkei",
+    "category": "general",
+    "title": "「半導体」台湾や米国、日本企業の最新ニュース - 日本経済新聞",
+    "url": "https://www.nikkei.com/sections/22080201",
+    "excerpt": "* シリコンアイランドとは\n\n11月7日\n\nTSMC、次世代半導体メモリー生産を検討 米報道\n\n* 半導体 アジアBiz AI 電機 中国・台湾\n* 11月7日\n米ネットメディアのジ・インフォメーションは7日、半導体世界大手の台湾積体電路製造（TSMC）が次世代メモリー「3D DRAM」の生産を検討していると報じた。米エヌビディアの要請を受け、計画の策定に着手したという。事情を直接知る関係者2人の話として伝えた。 生産開始の時期や設備の確保方法などは明らかになっていない。 DRAMは短期記憶を担うメモリー半導体で、演算に使うデータを一時的に保存する。3D\n TSMC、次世代半導体メモリー生産を検討 米報道\n\n11月6日\n\nTSMC、半導体回路設計のAI活用に基盤提供 生産性3倍以上に\n\n* 半導体 アジアBiz AI 電機 中国・台湾\n* 11月6日\n台湾積体電路製造（TSMC）は6日、協力企業の技術者向けイベントを東京都内で開いた。顧客が人工知能（AI）を活用し半導体を設計するための基盤を提供すると発表した。一部の設計作業では生産性を3倍以上に高められるという。\n\n...\n\n米下院、",
+    "publish_date": null,
+    "also": []
+   },
+   {
+    "media": "nikkei",
+    "category": "general",
+    "title": "立命館総長に高山茂氏　27年1月から任期4年、大学の学長兼任 - 日本経済新聞",
+    "url": "http://www.nikkei.com/article/DGXZQOUF081970Y6A101C2000000/",
+    "excerpt": "メインコンテンツへスキップ\n/\nビューアーを閉じる 前の画像へ 次の画像へ\nビューアーを閉じる\n\n立命館総長に高山茂氏 27年1月から任期4年、大学の学長兼任\n\n教育\n2026年11月8日 17:10\n記事を印刷する メールで共有する noteで共有する X（旧Twitter）で共有する Facebookで共有する この記事を共有する\n* 記事を印刷する\n* メールで送る\n* リンクをコピーする\n\n...\n\n学校法人立命館（京都市）は8日、任期満了に伴う総長選挙で、次期総長予定者に立命館大理工学部の高山茂教授（65）を選んだと発表した。任期は来年1月1日から4年間。総長は大学の学長を兼任する。\n高山氏は現在、学校法人の理事・副総長で、専門は計測工学や確率統計学。総長選挙は理事や教職員、学生・生徒、卒業生らから選出された選挙人で実施した。〔共同〕\n関西セクショントップページはこちら\n\n...\n\n企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください。\n詳しくはこちら\n\n関連トピック\n\nトピックをフォローすると、新着情報のチェックやまとめ読みがしやすく",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "nikkei",
+    "category": "general",
+    "title": "高市首相、対中外交「国益守る対話進める」　台湾有事答弁から1年 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUA0696X0W6A101C2000000/",
+    "excerpt": "企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください。\n詳しくはこちら\n高市早苗首相は6日、中国との外交関係について「国益を守るための対話を進めて建設的かつ安定的な関係を構築していく」と語った。戦略的互恵関係を推進していく考えを示した。「中国は重要な隣国であり、課題があるなかでも長年の積み重ねがある」とも強調した。\n首相官邸で記者団の質問に答えた。首相が台湾有事に関して国会で「日本の存立危機事態になり得る」と答弁してから7日で1年となる。中国側は答弁の撤回を求め、日中関係は改善の兆しが見えていない。\n【関連記事】\n* ・ 中国外務省、高市首相の台湾有事答弁の「是正」要求 撤回は言及せず\n* ・ 首相の台湾有事答弁1年、日\n\n...\n\n企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください。\n詳しくはこちら\n日中対立\n\n日中対立\n\n高市早苗首相の台湾有事に関する答弁を契機にした日中の対立が尾を引いています。習近平（シー・ジンピン）政権下の日中対立を追います。\n* 中国市場、企業は残るも引くもリスク 「経熱」生ま",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "nikkei",
+    "category": "general",
+    "title": "「ゴジラ」ゆかりの海底地形、地質遺産に認定　海保調査で発見 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUD066UF0W6A101C2000000/",
+    "excerpt": "メインコンテンツへスキップ\n/\nビューアーを閉じる 前の画像へ 次の画像へ\nビューアーを閉じる\n\n「ゴジラ」ゆかりの海底地形、地質遺産に認定 海保調査で発見\n\n社会・調査\n2026年11月7日 9:33\n夕刊掲載\n紙面掲載記事\n日本経済新聞朝刊・夕刊に掲載された記事です。有料会員の方は過去30日分の紙面を閲覧いただけます。\n有料会員に登録する ログイン\n\n...\n\n企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください。\n詳しくはこちら\n「地質遺産100選」に認定された海底地形「ゴジラメガムリオン」の全体図=海上保安庁提供・時事\n海上保安庁の大陸棚調査で2001年に発見された沖ノ鳥島南東の海底地形「ゴジラメガムリオン」が、地質学的に重要な地点として国際地質科学連合（IUGS）の「地質遺産100選」に認定された。同庁が6日発表した。\nメガムリオンは、海底拡大に伴う断層活動によってマントル物質が海底面に露出して形成されたドーム状の地形。ゴジラメガムリオンはフィリピン海プレート上にあり、長さ約125キロ、幅約55キロと通常の10倍の大きさがある。\n現在発",
+    "publish_date": "2026-11-07",
+    "also": []
+   },
+   {
+    "media": "nikkei",
+    "category": "general",
+    "title": "サッカー女子WEリーグ、千葉・広島が勝つ - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOKC081D90Y6A101C2000000/",
+    "excerpt": "メインコンテンツへスキップ\n/\nビューアーを閉じる 前の画像へ 次の画像へ\nビューアーを閉じる\n\nサッカー女子WEリーグ、千葉・広島が勝つ\n\n女子サッカー\n2026年11月8日 17:32\n記事を印刷する メールで共有する noteで共有する X（旧Twitter）で共有する Facebookで共有する この記事を共有する\n* 記事を印刷する\n* メールで送る\n* リンクをコピーする\n\n...\n\nサッカー女子のWEリーグ第8節第2日は8日、フクダ電子アリーナなどで2試合が行われ、千葉が大宮を2-0で下して勝ち点を16に伸ばし、首位に2差とした。広島はちふれ埼玉に3-2で競り勝ち、同12。〔共同〕\n「日経電子版 スポーツ」のX(旧Twitter)アカウントをチェック\nアプリで開く\nすべての記事が読み放題 有料会員が初回1カ月無料\n有料会員に登録する 無料会員に登録する ログインする\n\n...\n\n希望の方は、リンク先をご覧ください。\n詳しくはこちら\n女子サッカー\n\n女子サッカー\n\n女子サッカーのリーグ戦や日本代表「なでしこJAPAN」の試合結果や戦評、選手の移籍動向などをお伝えします。選手",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "asahi",
+    "category": "general",
+    "title": "11月9日 ニュースの要点：朝日新聞",
+    "url": "https://www.asahi.com/pickup-news-summary/20261109/",
+    "excerpt": "11月 9\n\nニュースの要点 きょうの3本\n\n5:00配信\n* 印刷する\n* メールでシェアする\n* Facebookでシェアする\n* Xでシェアする\n* はてなブックマークでシェアする\n* ・愛知で29年ぶり震度5強\n* ・火災保険の「水災補償」離れ\n* ・教員免許 最短1年で取得へ\n[PR]\n\n愛知で29年ぶり震度5強\n\n震源は静岡県西部 各地でけが人も\n\nここがポイント\n8日未明、愛知県知多市で震度5強を観測し、各地で窓が割れるなどの被害が出ました。気象庁は南海トラフ巨大地震とはメカニズムなどが異なり「関係ないとは言い切れないが、過度に恐れる必要はない」としています。\n詳しく読む 参考になった 37\n画像\n\n火災保険の「水災補償」離れ\n\n値上げ続く保険料、加入率も減少\n\nここがポイント\n\n...\n\n適に 今日の3本を通知でお知らせ\n* 印刷する\n* メールでシェアする\n* Facebookでシェアする\n* Xでシェアする\n* はてなブックマークでシェアする\n\n注目ニュースが１分でわかる\n\nニュースの要点へ\n* 11月9日 (月) + 愛知で29年ぶり震度5強 + 火災保険の「水災",
+    "publish_date": "2026-11-08",
+    "also": [
+     {
+      "media": "asahi",
+      "url": "https://www.asahi.com/pickup-news-summary/20261108/",
+      "title": "11月8日 ニュースの要点：朝日新聞"
+     }
+    ]
+   },
+   {
+    "media": "asahi",
+    "category": "general",
+    "title": "静岡県内では3人がけが　深夜の緊急地震速報に釣り人「パニックに」 [静岡県]：朝日新聞",
+    "url": "https://www.asahi.com/articles/photo/AS20261108000903.html",
+    "excerpt": "メインメニューをとばして、このページの本文エリアへ\n* 朝日新聞\n* \n\n静岡県内では3人がけが 深夜の緊急地震速報に釣り人「パニックに」\n\n* 写真・図版\n1 / 2\n前の写真\n次の写真\n地震の影響による倒木で通行止めになった静岡県道の大輪天竜線=2026年11月8日、浜松市天竜区東雲名、浜松市提供\nこの写真の記事を見る\n* 写真・図版\n* 写真・図版\n無断転載・複製を禁じます\n関連ニュース\n* 愛知県知多市で震度5強、震源は静岡県西部 愛知で5強は29年ぶり 写真・図版\n* 愛知で２９年ぶり震度５強 骨折などけが人複数、一部運転見合わせも 写真・図版\n* ゲイ公表、バレー男子の高橋塁選手 葛藤や思い語るインタビュー全文 写真・図版\n* 赤ちゃんポストにいた僕が「僕」を知った 母のこと「人生のピース」 写真・図版\n* 「夫婦なら当然だ」週2日、夫からの求めに応じた妻 20年後の衝撃 写真・図版\n* 坂本龍一が問うたJASRACの独占体制 半世紀続いた牙城は崩れた 写真・図版\n\n注目ニュースが１分でわかる\n\nニュースの要点へ\n* 11月8日 (日) + トランプ氏 首席補佐官を交代 +",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "asahi",
+    "category": "general",
+    "title": "量子AIは核抑止にどう影響するのか　「人間の判断に強い圧力も」 [AIの時代]：朝日新聞",
+    "url": "https://www.asahi.com/articles/ASVC6153SVC6UHBI007M.html",
+    "excerpt": "パキスタン ・ラホールを拠点とする、外交・軍事研究の専門家、マヒーン・バット氏は9月、量子技術と 人工知能 （AI）の組み合わせが 核抑止 に及ぼしうる影響についての論考を発表しました。バット氏は「量子AIの実現までには時間がかかるが、今から法的な枠組み作りに取り組むべきだ」と語ります。\n* 「核の自動化」AIで現実味？ 旧ソ連「デッドハンド」より予測困難\n――量子AIとは何でしょうか。\n量子AIは、実際には二つの技術を組み合わせたものです。従来のコンピューターは、0か1の値をとるビットを使って情報を処理します。 量子コンピューター は、重ね合わせや干渉といった 量子力学 の性質を利用し、特定の種類の問題を従来のコンピューターより効率よく解ける可能性があります。AIは、パターンの認識や予測、意思決定\n\n...\n\n* AIで攻撃スピードが加速 元陸将が語る「革命的に変わった」戦争 写真・図版\n* AIで気にすべきことは他にもある ニューヨークタイムズ・コラム 写真・図版\n\n注目ニュースが１分でわかる\n\nニュースの要点へ\n* 11月9日 (月) + 愛知で29年ぶり震度5強 + 火災保険の",
+    "publish_date": "2026-11-09",
+    "also": []
+   },
+   {
+    "media": "asahi",
+    "category": "general",
+    "title": "「ハッシーを知っていますか」　混迷の世界で憲法前文に立ち返る意味：朝日新聞",
+    "url": "https://www.asahi.com/articles/ASVC10D2GVC1UTFK002M.html",
+    "excerpt": "だが、その新憲法の制定を日本に求めた米国が国際協調から遠ざかる今こそ、前文に立ち返るべきではないか――。\n独協大学 名誉教授の古関彰一さん（83）に話を聞いた。米国主導の占領下で日本国憲法がどのように生まれたかに関する研究の第一人者だ。\n取材に応じる古関彰一・独協大学名誉教授=2026年4月、東京都内\n私の繰り言に、古関さんはこう答えた。\n「ハッシーを知っていますか。前文を書いた人です」\n\n...\n\n* 憲法制定めぐり「驚くべき報告」 対GHQ交渉記す「入江手帳」発見 写真・図版\n\n注目ニュースが１分でわかる\n\nニュースの要点へ\n* 11月9日 (月) + 愛知で29年ぶり震度5強 + 火災保険の「水災補償」離れ + 教員免許 最短1年で取得へ ニュースの要点11月9日 (月)\n* 11月8日 (日) + トランプ氏 首席補佐官を交代 + 公営火葬場 東京都が新設案 + 自転車青切符 半年で1.6万件 ニュースの要点11月8日 (日)\n* 11月7日 (土) + 消費減税法案、衆院\n\n...\n\n* ### 朝の混雑は全国一、でも赤字危機 日暮里・舎人ライナーの「想定外」 5:00 有料",
+    "publish_date": "2026-11-09",
+    "also": []
+   },
+   {
+    "media": "asahi",
+    "category": "general",
+    "title": "松葉ガニ、最高140万円落札「鳥取が誇る逸品」　ズワイガニ初競り [鳥取県]：朝日新聞",
+    "url": "https://www.asahi.com/articles/ASVC741JJVC7PUUB005M.html",
+    "excerpt": "メニューをとばして、記事の本文エリアへ 【アメリカ中間選挙の記事も充実】朝日新聞のデジタル版が2カ月間月額100円！\n×\n* 朝日新聞\n* 記事\n\n松葉ガニ、最高140万円落札「鳥取が誇る逸品」 ズワイガニ初競り\n\n2026年11月8日 10時15分\n富田祥広\n* 印刷する\n* メールでシェアする\n* Facebookでシェアする\n* Xでシェアする\n* はてなブックマークでシェアする\n活気に満ちたズワイガニの初競り=2026年11月7日午前8時7分、鳥取市の鳥取港、富田祥広撮影\n* 写真・図版\n* 写真・図版\n* 写真・図版\n[PR]\n日本海の冬の味覚、ズワイガニの漁が6日に解禁され、 鳥取県 内では7日朝に三つの港で初競りが行われた。赤紅色のズワイガニが次々と水揚げされた港では、競り人らの威勢の良い声が響き渡り、シーズン幕開けの活気に包まれた。\n鳥取港（ 鳥取市 ）には4隻の底引き網漁船が帰港。山陰で松葉ガニと呼ばれる雄ガニのうち、大きさや色合い、身入りなどの基準を満たした最上級の県産ブランド「五輝星（いつきぼし）」は4匹が認定され、うち1匹はこの日の県内最高値となる140万円で落",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "asahi",
+    "category": "general",
+    "title": "どうなる投票率　13人立候補の福岡市長選、向上に向けた選管の一手 [福岡県]：朝日新聞",
+    "url": "https://www.asahi.com/articles/ASVC64RZDVC6TIPE00NM.html",
+    "excerpt": "メニューをとばして、記事の本文エリアへ 【どんなニュースも、気になる視点で。】デジタル版を2カ月間月額100円でお試し\n×\n* 朝日新聞\n* 記事\n\nどうなる投票率 13人立候補の福岡市長選、向上に向けた選管の一手\n\n2026年11月8日 9時00分\n有料記事\n杉江隼\n* 印刷する\n* メールでシェアする\n* Facebookでシェアする\n* Xでシェアする\n* はてなブックマークでシェアする\n政令指定市で過去最多の13人が立候補した福岡市長選のポスター掲示場。用意しなかった候補を除く12人分が貼られていた=2026年11月1日午後5時22分、福岡市博多区、杉江隼撮影\n[PR]\n15日投開票の 福岡市長 選は、過去最多となる新顔13人が立候補する混戦となっている。 投票率 の行方も注目されるなか、市 選挙管理委員会 は、移動 期日前投票 所を全国の政令指定市に先駆けて市長選で導入するなど投票率アップへの取り組みを強化している。\n* 【ライブ予告】福岡市長選と新宿・品川両区長選、15日夜に開票速報\n* 福岡市長選、立候補したのはどんな人？ 13人の人となりや政策紹介\n\n...\n\n* 32",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "asahi",
+    "category": "general",
+    "title": "「VIVANT」映画化、12月公開へ　ドラマ最終回でTBSが発表：朝日新聞",
+    "url": "https://www.asahi.com/articles/ASVC84H0SVC8UCVL02GM.html",
+    "excerpt": "TBSは8日、人気ドラマ「VIVANT」を 映画 化し、12月4日から全国で劇場公開すると発表した。\nこの日放送された、第2シーズン最終回のドラマ終了後に明らかにした。TBSは「多くの視聴者に愛され、熱狂の渦に巻き込んだ『VIVANT』は、最高潮の興奮とワクワクと共に、スクリーンで集大成を迎える」としている。\n* VIVANT人気の理由と、気になった「ご都合主義」 識者が分析\n「VIVANT」は、一見さえない商社員だが、実は自衛隊の非公認組織「別班」の諜報（ちょうほう）員という乃木憂助（ 堺雅人 ）の冒険を描く。TBS系で2023年に第1シーズンが、今年7月からは第2シーズンが放送された。\n高 視聴率 を記録してきた一方で、中国系の情報組織が別班のメンバーを拷問する場面が放送された後は、中国メディアの反発が起きた。\n\n...\n\n* 11月5日 (木) + 米中間選挙、共和党が大敗 + 日経平均、一時3千円超の下落 + サイバー攻撃の対策を後押し ニュースの要点11月5日 (木)\nもっと見る\n* ### 福井の山中で発見の遺体、身元は監禁容疑事件の被害者 死因は窒息 21:27 監禁容疑",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "yomiuri",
+    "category": "general",
+    "title": "福岡市の出版社「書肆侃侃房」創業者・田島安江さん死去…新鋭短歌シリーズ、ノーベル平和賞・劉暁波氏の詩を邦訳：地域ニュース : 読売新聞",
+    "url": "https://www.yomiuri.co.jp/local/kyushu/news/20261109-GYS1T00019",
+    "excerpt": "注目ワード\n\n* #サイバー被害一覧\n* #棋聖戦\n* #ＣＯＰ３１\n* #松井新監督\n* #米中間選挙\n* #箱根駅伝\n* トップ\n* 地域\n* 九州発\n* 九州発のニュース\n* 九州発トップ\n* 九州発けいざい\n* 九州発スポーツ\n* 九州発の企画連載\n\n福岡市の出版社「書肆侃侃房」創業者・田島安江さん死去…新鋭短歌シリーズ、ノーベル平和賞・劉暁波氏の詩を邦訳\n\n2026/11/09 14:27\n保存して後で読む\nスクラップ機能は読者会員限定です （記事を保存）\nスクラップ機能について\n読者会員に登録\n読者会員の方はログイン\n* シェアする\n* 記事をシェアする\nXでシェアする\nFacebookでシェアする\nはてなブックマークでシェアする\nメールで送る\nリンクをコピー\nシェアする\n閉じる\nメモ入力\n-最大400文字まで\nキャンセル 完了\n完了しました\n福岡市の出版社「 書肆侃侃房 （ しょしかんかんぼう ） 」の創業者、田島安江（たじま・やすえ）さんが５日、左前頭葉 膠芽腫 （ こうがしゅ ） で死去した。８１歳だった。告別式は近親者で行った。喪主は夫、松二氏。\n田島安江さん 田島",
+    "publish_date": "2026-11-09",
+    "also": []
+   },
+   {
+    "media": "yomiuri",
+    "category": "general",
+    "title": "兵庫　三田市の小学生が「おじいちゃん」「おばあちゃん」を描いた絵画展…「子どものやわらかな絵は、見ている人も笑顔にしてくれる」 : 読売新聞",
+    "url": "https://www.yomiuri.co.jp/local/kansai/news/20261109-GYO1T00020",
+    "excerpt": "注目ワード\n\n* #サイバー被害一覧\n* #棋聖戦\n* #ＣＯＰ３１\n* #松井新監督\n* #米中間選挙\n* #箱根駅伝\n* トップ\n* 地域\n* 関西発\n* 関西発のニュース\n* 関西発のニュース\n* 関西発の連載\n* 2025大阪・関西万博\n* 地域コーナートップ\n\n三田の小学生が「おじいちゃん」「おばあちゃん」を描いた絵画展…「子どものやわらかな絵は、見ている人も笑顔にしてくれる」\n\n2026/11/09 11:37\n保存して後で読む\nスクラップ機能は読者会員限定です （記事を保存）\nスクラップ機能について\n読者会員に登録\n読者会員の方はログイン\n* シェアする\n* 記事をシェアする\nXでシェアする\nFacebookでシェアする\nはてなブックマークでシェアする\nメールで送る\nリンクをコピー\nシェアする\n閉じる\nメモ入力\n-最大400文字まで\nキャンセル 完了\n完了しました\n子どもたちが描いた絵を見る来館者（三田市で） 子どもたちが描いた絵を見る来館者（三田市で）\n兵庫県の三田市立広野小の児童が「おじいちゃん」「おばあちゃん」を描いた絵画展が広野市民センターで開かれており、愛らしい",
+    "publish_date": "2026-11-09",
+    "also": []
+   },
+   {
+    "media": "yomiuri",
+    "category": "general",
+    "title": "「福岡マラソン２０２６」過去最多１万３４７０人出場…福岡市・天神の繁華街や海沿いの風景を楽しみながら：地域ニュース : 読売新聞",
+    "url": "https://www.yomiuri.co.jp/local/kyushu/news/20261109-GYS1T00035",
+    "excerpt": "注目ワード\n\n* #サイバー被害一覧\n* #棋聖戦\n* #ＣＯＰ３１\n* #松井新監督\n* #米中間選挙\n* #箱根駅伝\n* トップ\n* 地域\n* 九州発\n* 九州発のニュース\n* 九州発トップ\n* 九州発けいざい\n* 九州発スポーツ\n* 九州発の企画連載\n\n「福岡マラソン２０２６」過去最多１万３４７０人出場…福岡市・天神の繁華街や海沿いの風景を楽しみながら\n\n2026/11/09 14:27\n\n...\n\nコースを駆け抜けるランナーたち（８日、福岡市・天神で）＝冨田大介撮影 コースを駆け抜けるランナーたち（８日、福岡市・天神で）＝冨田大介撮影\n福岡市や福岡県糸島市を駆け抜ける「福岡マラソン２０２６」が８日開催され、フルマラソンに過去最多の１万３４７０人が出場した。ランナーたちは沿道の観客の声援を受けながら、爽やかな汗を流した。\nフルマラソンは午前８時２０分、福岡市・天神の繁華街をスタート。高層ビルや商業施設が立ち並ぶ街中や、海沿いの風景を楽しみながら糸島市を目指した。\n制限時間の７\n\n...\n\n* 【快適新生活】旬の味覚！山形県和合平産「蜜入り無袋ふじりんご」を３人に 新着プレゼント画",
+    "publish_date": "2026-11-09",
+    "also": []
+   },
+   {
+    "media": "yomiuri",
+    "category": "general",
+    "title": "熊本市長選挙、週末でにぎわうイベントや中心部などで支持訴え…家族連れらと握手・アーケード街を練り歩き：地域ニュース : 読売新聞",
+    "url": "http://www.yomiuri.co.jp/local/kyushu/news/20261108-GYS1T00052",
+    "excerpt": "注目ワード\n\n* #米中間選挙\n* #サイバー被害一覧\n* #箱根駅伝\n* #松井新監督\n* #竜王戦\n* トップ\n* 地域\n* 九州発\n* 九州発のニュース\n* 九州発トップ\n* 九州発けいざい\n* 九州発スポーツ\n* 九州発の企画連載\n\n熊本市長選挙、週末でにぎわうイベントや中心部などで支持訴え…家族連れらと握手・アーケード街を練り歩き\n\n2026/11/08 12:33\n#選挙・熊本\n\n...\n\n現職と新人４人の計５人が舌戦を繰り広げている熊本市長選（１５日投開票）は７日、告示から折り返しとなった。快晴の下、候補者たちは支持拡大を目指して週末でにぎわう市内各地へ繰り出して公約を訴えるなどした。\n個人演説会で聴衆に訴える候補（手前） 個人演説会で聴衆に訴える候補（手前）\n候補の一人は選挙カーに乗り込んで中央区や東区で開かれた地域のイベントを回った。子どもたちとの記念撮影に応じたほか、家族連れらに声をかけて「頑張ります。応援よろしくお願いします」とがっちりと手を握り、幅広い支持を呼びかけた。\nある候補は、知名度の向上を図ろうと、人通りの多い中央区の中心部などで街頭演説を行った。行き交",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "yomiuri",
+    "category": "general",
+    "title": "高校サッカー京都大会決勝、東山が京都精華の反撃振り切る : 読売新聞",
+    "url": "https://www.yomiuri.co.jp/local/kansai/news/20261108-GYO1T00043",
+    "excerpt": "第１０５回全国高校サッカー選手権大会京都大会（京都府サッカー協会など主催、読売新聞社など後援）の決勝が７日、京都府亀岡市の「サンガスタジアム ｂｙ ＫＹＯＣＥＲＡ」であり、果敢に攻めた東山が京都精華の反撃を振り切り、４大会ぶり６回目の優勝を果たした。東山は１２月２８日に首都圏で開幕する全国大会に出場する。（徳永翔太）\n激しく競り合う東山（左）と京都精華の選手ら（京都府亀岡市で） 激しく競り合う東山（左）と京都精華の選手ら（京都府亀岡市で）\n３年続けて決勝で京都橘に敗れていた東山は今大会、準々決勝で京都橘を撃破し勢いに乗った。序盤はロングボールからの主導権争いが続く中、積極的に攻め続け、前半終了間際の３５分、味方のスルーパスをＦＷ岡本明己選手（３年）が流し込んで先制。後半早々に追いつかれたが、５６分に再び岡本選手がゴール前のこぼれ球を押し込んで勝ち越しに成功。６２分にもＭＦ野上陽汰選手（２年）のシュートで加点した。\n４大会ぶり６回目の優勝を果たした東山の選手たち（京都府亀岡市で） ４大会ぶり６回目の優勝を果たした東山の選手たち（京都府亀岡市で）\n初の優勝を目指す京都精華は、リードを許して",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "yomiuri",
+    "category": "general",
+    "title": "アジア開発銀行の年次総会控えシンポ　名古屋市立大で…「地域企業の宣伝を」　：地域ニュース : 読売新聞",
+    "url": "http://www.yomiuri.co.jp/local/chubu/news/20261108-GYTNT00010",
+    "excerpt": "注目ワード\n\n* #米中間選挙\n* #サイバー被害一覧\n* #箱根駅伝\n* #松井新監督\n* #竜王戦\n* トップ\n* 地域\n* 中部発\n* 中部発のニュース\n* 中部発のニュース\n* 中部発の企画・連載\n* 写真特集\n* 地域コーナートップ\n\nアジア開発銀行の年次総会控えシンポ 名古屋市立大で…「地域企業の宣伝を」\n\n2026/11/08 11:30\n保存して後で読む\n\n...\n\n名古屋市立大で開かれたＡＤＢ年次総会の開催意義を考えるシンポジウム 名古屋市立大で開かれたＡＤＢ年次総会の開催意義を考えるシンポジウム\n来年５月に名古屋市で開かれるアジア開発銀行（ＡＤＢ）の年次総会を約半年後に控え、開催の意義を考えるシンポジウムが６日、名古屋市立大桜山キャンパス（名古屋市瑞穂区）で開かれ、市民や学生ら約１２０人が参加した。\nＡＤＢの年次総会は国内では１０年ぶりの開催。加盟各国・地域の財務大臣や中央銀行総裁、企業役員ら約５０００人が名古屋を訪れる予定で、地元企業にとってはビジネスチャンスになることが期待されている。\nシンポでは、ＡＤＢの高橋さやか\n\n...\n\nページTOP\n* 【快適新生活】",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "yomiuri",
+    "category": "general",
+    "title": "スキーシーズンに備えリフト準備　岐阜・高山市の乗鞍高原飛騨高山スキー場：地域ニュース : 読売新聞",
+    "url": "http://www.yomiuri.co.jp/local/chubu/news/20261108-GYTNT00024",
+    "excerpt": "注目ワード\n\n* #米中間選挙\n* #サイバー被害一覧\n* #箱根駅伝\n* #松井新監督\n* #竜王戦\n* トップ\n* 地域\n* 中部発\n* 中部発のニュース\n* 中部発のニュース\n* 中部発の企画・連載\n* 写真特集\n* 地域コーナートップ\n\nスキーシーズンに備えリフト準備 岐阜・高山市の乗鞍高原飛騨高山スキー場\n\n2026/11/08 09:30\n保存して後で読む\n\n...\n\nリフトに搬器を取り付ける作業員ら（岐阜県高山市で） リフトに搬器を取り付ける作業員ら（岐阜県高山市で）\nスキーシーズン到来に備え、岐阜県高山市岩井町の乗鞍高原飛騨高山スキー場で６日、ペアリフトに座席を取り付ける作業が行われた。\n同スキー場のリフトは全長４７８メートル。「搬器」と呼ばれる座席８９台を備え、標高約１３１０メートルの乗り場から、１２０メートル高いゲレンデ頂上へスキー客らを運ぶ。\nこの日は午前８時半頃から、作業員が約８０キロある搬器を手作業で持ち上げ、リフトのワイヤに固定。その後リフトを動かしては止めてを繰り返し、次々と搬器を取り付けてい\n\n...\n\n読売新聞への投稿、情報や写真・動画の提供先をご紹介",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "yomiuri",
+    "category": "general",
+    "title": "九州発のニュース : 読売新聞",
+    "url": "https://www.yomiuri.co.jp/local/kyushu/news",
+    "excerpt": "注目ワード\n\n* #サイバー被害一覧\n* #棋聖戦\n* #ＣＯＰ３１\n* #松井新監督\n* #米中間選挙\n* #箱根駅伝\n\n乱戦模様の福岡市長選挙「自己判断の対応」、党派を超え応援する市議も…政策に共感・同窓生・市議選見据え\n\n2026/11/08 10:13\n#選挙・福岡\n１３人の出馬で乱戦模様の福岡市長選（１５日投開票）は、候補の支援を見送る政党が続出した。対応が自己判断となった市議たちは、それぞれの考えで選挙戦に臨んでいる。 「○○市長を誕生させるぞ。頑張ろう」。女性市議は３日、候補…\n\n甲子園優勝後に不調、沖縄尚学高校・末吉良丞投手「指名されないかも」…日本ハム３位指名受け目を丸く\n\n2026/11/08 11:03\n#九州発スポーツ #九州発野球\n\n乱戦の福岡市長選挙「イメージカラー」、半数近くが青系で苦労…候補の一人「告示後の掲示板を見て驚いた」\n\n2026/11/08 11:48\n#選挙・福岡\n\n福岡市郊外に広がる「陸の孤島」、交通空白・不便地は「生活の足」が喫緊の課題…山麓に並ぶ住宅や九州大学\n\n2026/11/08 12:12\n#選挙・福岡\n\n福岡市長選挙、週末は人出",
+    "publish_date": "2026-11-09",
+    "also": []
+   },
+   {
+    "media": "scmp",
+    "category": "general",
+    "title": "Developing | China’s imported inflation accelerates as PPI up most since 2022 amid Iran war | South China Morning Post",
+    "url": "https://www.scmp.com/economy/economic-indicators/article/3373727/chinas-factory-gate-prices-continue-rise-ppi-most-2022-amid-iran-war",
+    "excerpt": "[Economic Indicators](https://www.scmp.com/economy/economic-indicators?module=masthead&pgtype=article)\n\nChina’s imported inflation accelerates as PPI up most since 2022 amid Iran war\n\n...\n\n# Developing China’s imported inflation accelerates as PPI up most since 2022 amid Iran war\n\nChina’s consumer price index, a key inflation gauge, rose 0.7 per cent year on year last month\n\n2-MIN READ 2-MIN\n\nListen\n\n[Alice Li](https://www.scmp.com/author/alice-li)\n\nPublished: 10:05am, 9 Nov 2026 Updated: 10:32a",
+    "publish_date": "2026-11-09",
+    "also": []
+   },
+   {
+    "media": "scmp",
+    "category": "general",
+    "title": "Latest and Breaking News",
+    "url": "https://www.scmp.com/live",
+    "excerpt": "Post\n1 in 12 secondary students socially disengaged on campus, survey finds · 3 wounded in blade attack at Swiss railway station · 100 Top Tables · 4 schools to close,\n\n## \n\nLatest and Breaking News\n\n...\n\nLatest and Breaking News\nUS seizes Chinese hacking platforms targeting. QTFY targeted US critical infrastructure on behalf of China's security ministry and military.\n\n## \n\nLatest and Breaking News\n\n...\n\nLatest and Breaking News\n2 hours ago — Philippine marines conduct a military operation as pa",
+    "publish_date": null,
+    "also": []
+   },
+   {
+    "media": "scmp",
+    "category": "general",
+    "title": "‘Speak last’: China’s fifth plenum moves to rein in Communist Party leaders | South China Morning Post",
+    "url": "https://www.scmp.com/news/china/politics/article/3373028/speak-last-chinas-fifth-plenum-moves-rein-regional-leaders",
+    "excerpt": "Politics\n-\nPolitics\n‘Speak last’: China’s fifth plenum moves to rein in Communist Party leaders\nAdvertisement\nChina’s Communist Party\nChina Politics\n\n‘Speak last’: China’s fifth plenum moves to rein in Communist Party leaders\n\nProposal is part of key resolution approved by the party’s 20th Central Committee ahead of next year’s congress\n3-MIN READ 3-MIN\nListen\nAlcott Wei in Beijing\nPublished: 11:59am, 3 Nov 2026 Updated: 2:41pm, 3 Nov 2026\n\n...\n\neepen party self-governance”.",
+    "publish_date": "2026-11-03",
+    "also": []
+   },
+   {
+    "media": "scmp",
+    "category": "general",
+    "title": "China Breaking News & Headlines | South China Morning Post",
+    "url": "https://www.scmp.com/news/china",
+    "excerpt": "## Hong Kong BN(O) visa holders exempt from UK’s proposed 10-year settlement wait ### Applicants would retain their five-year route to UK settlement but still face stricter English-language and criminality requirements.\n22 minutes ago\n## Hong Kong waits for strong northeast monsoon to send temperatures tumbling\n33 minutes ago\n## 5 Hong Kong universities in Asia’s top 10, 3 in top 5 after more than a decade\n3 hours ago\n\nArts\n\n## Want to control a drone with your mind?\n\n...\n\n## Cathay Pacific says",
+    "publish_date": null,
+    "also": [
+     {
+      "media": "scmp",
+      "url": "https://www.scmp.com/news/hong-kong",
+      "title": "Hong Kong Breaking News & Headlines | South China Morning Post"
+     }
+    ]
+   },
+   {
+    "media": "scmp",
+    "category": "general",
+    "title": "US strikes Iran’s Qeshm Island ahead of midterms as Trump says deal ‘could happen’ | South China Morning Post",
+    "url": "https://www.scmp.com/news/china/diplomacy/article/3373075/us-strikes-irans-qeshm-island-ahead-midterms-trump-says-deal-could-happen",
+    "excerpt": "US strikes Iran’s Qeshm Island ahead of midterms as Trump says deal ‘could happen’\n\nUS officials say covert strikes were aimed at deterring Tehran’s attacks on commercial ships in the Strait of Hormuz, according to report\n4-MIN READ 4-MIN\n19\nListen\nFan Chen\nPublished: 12:39pm, 3 Nov 2026 Updated: 7:17pm, 3 Nov 2026\nThe United States has attacked an Iranian island in the Strait of Hormuz, the latest in a series of covert, limited strikes ahead of the US midterm elections , as President Donald Tru",
+    "publish_date": "2026-11-03",
+    "also": []
+   },
+   {
+    "media": "scmp",
+    "category": "general",
+    "title": "China grants permits to VW joint venture and Xpeng as autonomous driving race intensifies | South China Morning Post",
+    "url": "https://www.scmp.com/business/china-evs/article/3372153/china-grants-permits-vw-joint-venture-xpeng-autonomous-driving-race-intensifies",
+    "excerpt": "China grants permits to VW joint venture and Xpeng as driverless car race builds\n\n[](https://www.scmp.com/?module=masthead&pgtype=article)\n\nAdvertisement\n\n...\n\n# China grants permits to VW joint venture and Xpeng as autonomous driving race intensifies\n\n...\n\n[Themis Qi](https://www.scmp.com/author/themis-qi)\n\nPublished: 8:00am, 27 Oct 2026 Updated: 8:13am, 27 Oct 2026\n\n...\n\nSelect Speed\n\n0\\.8x 0\\.9x 1\\.0x 1\\.1x 1\\.2x 1\\.5x 1\\.75x\n\n00:00 00:00\n\n1x\n\nAI-generated voice",
+    "publish_date": "2026-10-27",
+    "also": []
+   },
+   {
+    "media": "nyt",
+    "category": "general",
+    "title": "The New York Times - Breaking News, US News, World News and Videos",
+    "url": "https://www.nytimes.com/",
+    "excerpt": "Skip to content Skip to site index\n\n# New York Times - Top Stories\n\n[Nvidia Opens Investigation Into Its C.E.O.’s Relationship With a Chinese Spy](https://www.nytimes.com/2026/11/08/technology/nvidia-investigation-jensen-huang-china.html)\n\nJensen Huang, the chief executive, acknowledged he had been intimate with a businesswoman who U.S.\n\n...\n\n2 min read\n\nMcKinnon de Kuyper\n\n[The Difficult Options Trump Is Weighing to Resolve the War in Iran](https://www.nytimes.com/2026/11/08/us/politics/trump-i",
+    "publish_date": null,
+    "also": []
+   },
+   {
+    "media": "nyt",
+    "category": "general",
+    "title": "U.S. Cleared Nvidia Chips to Chinese Firms With Empty Offices and Troubling Ties - The New York Times",
+    "url": "https://www.nytimes.com/2026/11/07/business/economy/nvidia-chips-chinese-firms.html",
+    "excerpt": "Skip to content Skip to site index Search & Section Navigation Section Navigation\nSearch\nEconomy\n$1/week for your first year Log in \nSunday, November 8, 2026\nToday’s Paper\n$1/week for your first year\n\n...\n\nCleared Nvidia Chips to Chinese Firms With Empty Offices and Troubling Ties\n\nThe Commerce Department has approved dozens of Chinese companies to handle Nvidia’s H200 chips, some of which have ties to\n\n...\n\ney Huang from San Francisco and Keith Bradsher from Beijing.\nPublished Nov. 7, 2026 Upda",
+    "publish_date": "2026-11-07",
+    "also": []
+   },
+   {
+    "media": "nyt",
+    "category": "general",
+    "title": "Live Updates: Trump Names Stephen Miller His Chief of Staff, Replacing Susie Wiles - The New York Times",
+    "url": "https://www.nytimes.com/live/2026/11/06/us/trump-miller-wiles-chief-of-staff",
+    "excerpt": "Skip to content Skip to site index Search & Section Navigation Section Navigation\nSearch\n$1/week for your first year Log in \nFriday, November 6, 2026\nToday’s Paper\n$1/week for your first year\n\n...\n\nen Google ›\n\nLatest\n\nPinned\nUpdated\nNov. 6, 2026, 3:47 p.m. ET 17 minutes ago\nMaggie Haberman Jonathan Swan and Tyler Pager\n\nHere’s the latest.\n\nPresident Trump is elevating Stephen Miller, his powerful domestic policy adviser, to be his next chief of staff in the wake of shattering Republican losses ",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "nyt",
+    "category": "general",
+    "title": "European Countries Push, Again, To Deport Migrants to Rwanda - The New York Times",
+    "url": "https://www.nytimes.com/2026/11/06/world/europe/europe-migrants-rwanda.html",
+    "excerpt": "Five European nations are closing in on a plan to send rejected migrants to Rwanda following a failed U.K. deal with the country.\nListen · 7:22 min\n* Share full article\nKigali, Rwanda, last month.\n\n...\n\nBy Jeanna Smialek Koba Ryckewaert and Jim Tankersley\nJeanna Smialek and Koba Ryckewaert reported from Brussels, and Jim Tankersley from Berlin.\nNov. 6, 2026, 5:00 a.m. ET\nA recent British plan to deport migrants to Rwanda ended in a nearly $1 billion failure . That has not stopped other European ",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "nyt",
+    "category": "general",
+    "title": "Midterm Elections Live Updates: Democrats Project Power as G.O.P. Reels in a Reordered Washington - The New York Times",
+    "url": "https://www.nytimes.com/live/2026/11/04/us/midterm-election-results-democrats",
+    "excerpt": "Skip to content Skip to site index\n \nToday’s Paper\nSKIP ADVERTISEMENT\n\nMidterm Elections Live Updates: Democrats Project Power as G.O.P. Reels in a Reordered Washington\n\nRepresentative Hakeem Jeffries, expected to be the next House speaker, said his party would focus on affordability after seizing control of Congress. President Trump focused on his renovation projects as Republicans grasped for answers.\nPublished Nov. 4, 2026 Updated Nov. 6, 2026, 3:30 a.m. ET\n* Share full article\n\nLatest\n\nPinne",
+    "publish_date": "2026-11-04",
+    "also": []
+   },
+   {
+    "media": "nyt",
+    "category": "general",
+    "title": "Mamdani Threatens Legal Action to Stop ICE Use of N.Y.C. Parking Lots - The New York Times",
+    "url": "https://www.nytimes.com/2026/11/02/nyregion/mamdani-ice-parking-lots.html",
+    "excerpt": "Mamdani Threatens Legal Action to Stop ICE Use of N.Y.C. Parking Lots\n\nEarlier this year, Mayor Zohran Mamdani had issued an order barring Immigration and Customs Enforcement from using city property as staging areas.\nListen · 5:39 min\n* Share full article\nMayor Zohran Mamdani and other elected officials have condemned federal immigration activities in New York, including the Oct. 8 shooting of a Dominican migrant. Credit... Dakota Santiago for The New York Times\nLuis Ferré-Sadurní\nBy Luis Ferré",
+    "publish_date": "2026-11-02",
+    "also": []
+   },
+   {
+    "media": "nyt",
+    "category": "general",
+    "title": "Lana Nusseibeh’s U.N. Bid Collides With U.A.E.’s Role in Sudan - The New York Times",
+    "url": "https://www.nytimes.com/2026/11/05/world/africa/lana-nusseibeh-united-nations-uae-sudan.html",
+    "excerpt": "Skip to content Skip to site index Search & Section Navigation Section Navigation\nSearch\nAfrica\n$1/week for your first year Log in \nFriday, November 6, 2026\nToday’s Paper\n$1/week for your first year\n\n...\n\nSent ‘Desert Wolves’ to Help Sudanese Militia Accused of Genocide\n\nLana Nusseibeh, one of the Gulf nation’s top diplomats, has led the effort to deny her country’s role in Sudan.\n\n...\n\nwhich the Emirates is accused of supplying drones, weapons and mercenaries to the paramilitary Rapid Support F",
+    "publish_date": "2026-11-05",
+    "also": []
+   },
+   {
+    "media": "nyt",
+    "category": "general",
+    "title": "As Trump’s Midterm Deadline Looms, Gulf Countries Brace for Possible Renewal of Iran War - The New York Times",
+    "url": "https://www.nytimes.com/2026/11/03/world/middleeast/trump-iran-war-midterms-election.html",
+    "excerpt": "When we have confirmed access, the full article content will load.\nSupported by\nSKIP ADVERTISEMENT\n\nAmerica’s Arab Allies Brace for War as Trump’s Midterm Deadline Looms\n\nThe energy-rich Gulf Arab countries are engaged in a flurry of mediation efforts to avert war between the U. S. and Iran, as many fear that the fighting will be worse this time around.\n\n...\n\nDoha, Qatar.\nNov. 3, 2026, 5:30 a.m. ET\nIn the marble-floored atria of a five-star hotel in Manama, Bahrain\n\n...\n\nThey also fear that the ",
+    "publish_date": "2026-11-03",
+    "also": []
+   },
+   {
+    "media": "cnn",
+    "category": "general",
+    "title": "Shooting in Poland kills at least 6 | CNN",
+    "url": "https://www.cnn.com/2026/11/07/world/video/shooting-in-poland-kills-at-least-6-vrtc",
+    "excerpt": "Shooting in Poland kills at least 6\n\nBy Jesus Diaz , CNN\nPublished 1:26 PM EST, Sat November 7, 2026\nLink Copied!\nShooting in Poland kills at least 6\nPolice say at least six people are dead in a shooting in the main market square of Krakow, Poland. The suspected perpetrator was wearing military-style attire, Reuters cited a police spokesperson as saying. He was shot by police and has been transported to the hospital, police said.\n00:24 • Source: CNN\nVertical Top News 8 videos\nShooting in Poland ",
+    "publish_date": "2026-11-07",
+    "also": []
+   },
+   {
+    "media": "cnn",
+    "category": "general",
+    "title": "Breaking News, Latest News and Videos | CNN",
+    "url": "https://www.cnn.com/",
+    "excerpt": "Ad Feedback\n* CNN Headlines\n• Source: CNN\nCNN Headlines Catch up on today’s headlines\n* • New New CNN New Interactive Q&A: What does the blue wave mean? Office Hours\n* • New New CNN New What Democrats can now do to stop Trump CNN Explains\n* • Live Live CNN Live Watch CNN’s coverage and analysis after historic election CNN Stream\n\n...\n\nP/File Live Updates a min ago Republicans blame Iran war, Hegseth for historic midterms loss\n* The House could vote as soon as next week to impeach the Pentagon’s ",
+    "publish_date": null,
+    "also": [
+     {
+      "media": "cnn",
+      "url": "https://edition.cnn.com/",
+      "title": "Breaking News, Latest News and Videos | CNN"
+     }
+    ]
+   },
+   {
+    "media": "cnn",
+    "category": "general",
+    "title": "Police: At least 6 dead in Polish market square shooting | CNN",
+    "url": "https://www.cnn.com/2026/11/07/world/video/polish-shooting-krakow-market-main-hancocks-latam-intl",
+    "excerpt": "Watch\nFeatured\nShows & Films\nNetwork TV\nClips\nCNN Headlines\nCNN Shorts\nTV Shows A-Z\nCNN 10\nTV Schedule\nMore\n\n...\n\n* Life\n* Unearthed\n* Climate\n* Solutions\n* Weather\n* Weather\n* Video\n* Climate\n* Ukraine-Russia War\n* Israel\n\n...\n\nAt least six people have been killed and 15 more wounded when a gunman opened fire from his car in the southern Polish city of Krakow on Saturday, according to authorities. CNN's Paula Hancocks reports.\n1:33 • Source: CNN\nWorld News 12 videos\nVideo Ad Feedback\nPolice: At",
+    "publish_date": "2026-11-07",
+    "also": []
+   },
+   {
+    "media": "cnn",
+    "category": "general",
+    "title": "New polls reveal how Democrats rode a blue wave to victory | CNN Politics",
+    "url": "https://www.cnn.com/2026/11/06/politics/video/midterm-election-results-behind-the-scenes-vod",
+    "excerpt": "Jeremy Moorhead\nBy Miles Kahn , Victoria Fleischer , Jeremy Moorhead and Mori Rothman , CNN\nPublished 6:42 AM EST, Fri November 6, 2026\nLink Copied!\nVideo Ad Feedback\nNew polls reveal how Democrats rode a blue wave to victory\nLink Copied!\nWith the smoke still clearing from a stunning Democrat sweep of the midterms, David Chalian and the CNN polling team take us inside the numbers that powered the blue wave and examine how the new Democratic coalition will govern for the next two years.\n5:42 • So",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "cnn",
+    "category": "general",
+    "title": "Latest News from CNN Politics | CNN Politics",
+    "url": "https://www.cnn.com/2026/11/06/politics/video/the-arena-rep-adam-smith-stephen-miller-white-house-chief-of-staff",
+    "excerpt": "Link Copied!\nVideo Ad Feedback\nRep. Adam Smith on Trump making Stephen Miller White House Chief of Staff: 'shows that he basically learned nothing.'\nThe arena\nLink Copied!\nThe top Democrat on the House Armed Services Committee, Rep. Adam Smith, joins Kasie Hunt to discuss Stephen Miller being named White House Chief of Staff and if Defense Secretary Pete Hegseth could be impeached by the House.\n2:32 • Source: CNN\nLatest News from CNN Politics 15 videos\nVideo Ad Feedback\nRep. Adam Smith on Trump ",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "cnn",
+    "category": "general",
+    "title": "Pilot declares ‘Mayday’ before deadly Florida jet crash | CNN",
+    "url": "https://www.cnn.com/2026/11/02/us/video/florida-plane-crash-audio-crater-vrtc",
+    "excerpt": "Pilot declares ‘Mayday’ before deadly Florida jet crash\n\nBy Ivana Scatola , CNN\nPublished 8:58 AM EST, Mon November 2, 2026\nLink Copied!\nVideo Ad Feedback\nPilot declares ‘Mayday’ before deadly Florida jet crash\nA pilot declared \"Mayday\" as a private jet rapidly descended before crashing in Palm Beach County, Florida, on Sunday, killing all nine people on board. Air traffic control recordings reveal the pilot's final communications, including reports of icing and turbulence. The cause of the cras",
+    "publish_date": "2026-11-02",
+    "also": []
+   },
+   {
+    "media": "cnn",
+    "category": "general",
+    "title": "CNN’s Melissa Bell reports from the streets of Paris | CNN",
+    "url": "https://www.cnn.com/2026/11/05/world/video/demonstrations-france-thursday-melissa-bell-liveshot-8a-intldsk",
+    "excerpt": "Large demonstrations are taking place all over France Thursday, sparked by students protesting against education standards and cost of living. Melissa Bell reports on the origins of teh movement that have rocked France.\n2:13 • Source: CNN\nWorld News 9 videos\nCNN's Melissa Bell reports from the streets of Paris\n2:13\nNow playing\n• Source: CNN\nUS concerned by close ties between Nvidia CEO and Chinese businesswoman\n4:22\nNow playing\n• Source: CNN\nHow divorced military spouses get trapped in foreign c",
+    "publish_date": "2026-11-05",
+    "also": []
+   },
+   {
+    "media": "nbc",
+    "category": "general",
+    "title": "Live updates: Trump taps Stephen Miller as new chief of staff",
+    "url": "https://www.nbcnews.com/politics/2026-election/live-blog/rump-taps-stephen-miller-chief-staff-wiles-cabinet-midterm-elections-rcna607914",
+    "excerpt": "LIVE COVERAGE Updated 14 minutes ago\n\nLive updates: Trump taps Stephen Miller as new chief of staff\n\nTrump signaled that there could be more Cabinet departures during an interview set to air Sunday on CBS’ “60 Minutes.”\nStephen Miller named as new White House chief of staff\n02:01\n* \n* \n* \n* \n* \n* \n* \nAdd NBC News to Google\nUpdated\nNovember 07, 2026, 10:18 AM EST\nBy NBC News\n\nWhat to know today\n\n* WILES OUT: President Donald Trump announced Friday that White House chief of staff Susie Wiles",
+    "publish_date": "2026-11-07",
+    "also": []
+   },
+   {
+    "media": "nbc",
+    "category": "general",
+    "title": "Latest News: Breaking Headlines and Video on Today's Top Stories | NBC News",
+    "url": "https://www.nbcnews.com/latest-stories",
+    "excerpt": "* Sports\nJakub Porzycki / NurPhoto via Getty\nU.S. NEWS\n\nSuit alleges ChatGPT ‘manipulated and encouraged’ wife in plot to poison husband\n\nMitchell Leff / Getty\nU.S. NEWS\n\nAntonio Brown avoids jail by pleading guilty to lesser change in Miami shooting\n\nMore Stories\n\n2h ago\n\n2026 Election\n\n2026 Election\n\n...\n\nThat dynamic played a huge role in Michigan’s heated Senate race.\n2h ago\n\nNational Security\n\nNational Security\n\nFOR SUBSCRIBERS ## U.S.\n\n...\n\nw, sources say.\n13m ago\n\nU.K. Royals\n\nU.K. Royals",
+    "publish_date": "2026-11-04",
+    "also": []
+   },
+   {
+    "media": "nbc",
+    "category": "general",
+    "title": "Stephen Miller named as new White House chief of staff",
+    "url": "https://www.nbcnews.com/now/video/stephen-miller-named-as-new-white-house-chief-of-staff-273017925568",
+    "excerpt": "* \n* \n* [](sms:?&body=Stephen Miller named as new White House chief of staff via nbcnews - https://www.nbcnews.com/now/video/stephen-miller-named-as-new-white-house-chief-of-staff-273017925568)\nStephen Miller named as new White House chief of staff\nNov. 6, 2026 02:45\n* \n\nWiles\n\n...\n\nMelania Trump on Oleshky ceasefire: Russia and Ukraine have chosen 'humanity over war'\n\n01:28\n* \n\nHow Democratic control in Congress affects the future of judicial appointees\n\n02:51\n\nNBC News NOW\n\n...\n\npolicies. Nov.",
+    "publish_date": "2026-11-05",
+    "also": []
+   },
+   {
+    "media": "nbc",
+    "category": "general",
+    "title": "Election 2026 results live updates: Vote counts in Alaska, Mississippi and Kansas continue after Democratic sweep",
+    "url": "https://www.nbcnews.com/politics/2026-election/live-blog/election-results-house-senate-trump-congress-live-updates-rcna607549",
+    "excerpt": "Add NBC News to Google\nUpdated\nNovember 05, 2026, 10:08 PM EST\nBy NBC News\n\nWhat to know today\n\n* LOS ANGELES MAYOR: Democratic socialist Nithya Raman has defeated incumbent Karen Bass, NBC News projects, capping a rapid political ascent for a progressive challenger who railed against the “broken status quo” in the country’s second-largest metropolis.\n\n...\n\ntizenship to vote, NBC News projects.\nSee the latest results here.\n14h ago / 7:56 PM EST\n\nNewly elected Democrats could become 2028 presiden",
+    "publish_date": "2026-11-05",
+    "also": []
+   },
+   {
+    "media": "nbc",
+    "category": "general",
+    "title": "Election 2026 live updates: Trump to deliver closing message on the midterms at the Lincoln Memorial Reflecting Pool",
+    "url": "https://www.nbcnews.com/politics/2026-election/live-blog/trump-vance-2026-midterm-election-congress-live-updates-rcna606958",
+    "excerpt": "The Supreme Court handed a defeat to the Trump administration on the eve of Election Day by rejecting the president’s effort to target alleged noncitizen voters.\nJust hours until critical midterm elections\n05:41\n* \n* \n* \n* \n* \n* \n* \nAdd NBC News to Google\nUpdated\nNovember 02, 2026, 11:11 PM EST\nBy NBC News\n\nWhat to know today\n\n* TRUMP'S CLOSING ARGUMENT: President Donald Trump said Republicans \"gave this a very strong shot\" in remarks at the Lincoln Memorial Reflecting Pool while acknowledging t",
+    "publish_date": "2026-11-02",
+    "also": []
+   },
+   {
+    "media": "nbc",
+    "category": "general",
+    "title": "Health News: Headlines and Video on Healthcare, Drug Prices, Vaccines and More | NBC News",
+    "url": "https://www.nbcnews.com/health",
+    "excerpt": "Health\n\nCritical news and views to stay healthy, sharp and safe.\n* Abortion rights\n* Climate change\n* The Vaccine Divide\n* Cost of Denial\nErik McGregor / LightRocket via Getty\nHEALTH CARE\n\n...\n\nSpotlight on Men’s Health: Plunges, Testosterone Therapy, More\n\n* \n\nRebecca Gayheart Opens Up About Eric Dane’s Life and Legacy\n\n* \n\nNightly News\n\n...\n\n7 top-rated meat thermometers to end overcooked dinners\n\n* \n\nGift Guide\n\nThese 39+ best Adve\n\n...\n\nsituations with loved ones.\n1d ago\n\nNews\n\nNews\n\n## Runn",
+    "publish_date": "2026-11-03",
+    "also": []
+   },
+   {
+    "media": "nbc",
+    "category": "general",
+    "title": "Both parties gear up for legal battle as Mississippi vote count continues",
+    "url": "https://www.nbcnews.com/video/both-parties-gear-up-for-legal-battle-as-mississippi-vote-count-continues-272969285644",
+    "excerpt": "* Listen Now\n* Business in America\n\n...\n\n* \n* \n* [](sms:?&body=Both parties gear up for legal battle as Mississippi vote count continues via nbcnews -\n\n...\n\nas a razor thin margin puts Scott Colom ahead of his Republican opponent Cindy Hyde-Smith. NBC News' Yamiche Alcindor reports from on the ground as political tensions run high. Nov. 6, 2026\nReadMore\nGet more news on\n* UP\n\n...\n\nData Centers Lose Big as Voters Voice Outrage in Midterms\n\n02:27\n* \n\nKornacki: Why the Midterm Election Results Are ",
+    "publish_date": "2026-11-04",
+    "also": []
+   }
+  ],
+  "business": [
+   {
+    "media": "wsj",
+    "category": "business",
+    "title": "Business - WSJ.com",
+    "url": "https://www.wsj.com/business",
+    "excerpt": "* Tech\n* Markets & Finance\n* Opinion\n* Free Expression\n* Arts\n* Lifestyle\n* Real Estate\n* Personal Finance\n* Health\n* Style\n* Sports\nAdvertisement\n\nBusiness\n\n1. Business\n\nHow a Talent War Spelled Doom for the Traditional Law Firm\n\nA record year for partner turnover helped bring down Weil Gotshal and is forcing similar firms to make changes to compete.\nBy\nErin Mulvaney\nand\nRosie Ettenheim\n15\n1.\n\n...\n\nreported lower profits.\nBy\nKrystal Hur\n23\n1. News Quiz\n\nNews Quiz for Nov. 7, 2026\n\nTest your kno",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "wsj",
+    "category": "business",
+    "title": "Eurozone Retail Sales Fell 0.7% in September as Oil Prices Surged - WSJ",
+    "url": "https://www.wsj.com/economy/global/eurozone-retail-sales-slumped-in-september-9c1b2ae4",
+    "excerpt": "https://www.wsj.com/economy/global/eurozone-retail-sales-slumped-in-september-9c1b2ae4\n1. Economy\n2. Global\n\nEurozone Retail Sales Slumped in September\n\nSales volumes were dragged by a sharp fall in Germany\n\nBy\nDon Nico Forbe\n\n...\n\nRetail sales in the eurozone fell in September as high energy prices continued to weigh on consumer confidence.\nSales volumes in the 21-member currency area dropped 0.7% on month, compared with a 0.4% rise in August, the European Union’s statistics body Eurostat said ",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "wsj",
+    "category": "business",
+    "title": "Thailand’s Inflation Accelerates Past Central Bank’s Target - WSJ",
+    "url": "https://www.wsj.com/economy/central-banking/thailands-inflation-accelerates-past-central-banks-target-cb096249",
+    "excerpt": "Thailand’s Inflation Accelerates Past Central Bank’s Target\n\nThe Bank of Thailand’s next meeting is scheduled for Dec. 23\n\nBy\nJihye Lee\nListen\n(1 min)\nThe rise in headline inflation was largely driven by higher fuel prices, reflecting volatility in global energy markets stemming from the Middle East conflict, the government said. Amaury Paul/ Agence France-Presse/ Getty Images\nThailand ’s consumer inflation accelerated more than expected in October, exceeding the central bank’s target range as h",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "wsj",
+    "category": "business",
+    "title": "Solid Jobs Report Leaves Inflation, Markets to Settle Fed’s December Call - WSJ",
+    "url": "https://www.wsj.com/economy/central-banking/solid-jobs-report-leaves-inflation-markets-to-settle-feds-december-call-7738799e",
+    "excerpt": "https://www.wsj.com/economy/central-banking/solid-jobs-report-leaves-inflation-markets-to-settle-feds-december-call-7738799e\n1. Economy\n2. Central Banking\n\nSolid Jobs Report Leaves Inflation, Markets to Settle Fed’s December Call\n\nRecent economic data point toward another rate increase in December. A more sustained AI selloff could argue against one.\n\nBy\nNick Timiraos\nListen\n(2 min)\nJob seekers at an employment fair in New York. Seth Wenig/ AP\nThe October employment report will reinforce Federal",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "wsj",
+    "category": "business",
+    "title": "How a Talent War Spelled Doom for the Traditional Law Firm - WSJ",
+    "url": "https://www.wsj.com/business/how-a-talent-war-spelled-doom-for-the-traditional-law-firm-1cf2c279",
+    "excerpt": "How a Talent War Spelled Doom for the Traditional Law Firm\nListen\n(1 min)\nThe Wall Street Journal\nSections My Account\n* \n* Home\n* World\n* Business\n* U.S.\n* Politics\n* Economy\n\n...\n\nto it aren’t.\nA profession once marked by stability and predictability is more volatile than it has ever been. This year, a record number of partners left the top 100 largest firms by revenue. That figure is on track this year for a nearly 100% increase from just over a decade ago.\nThe cutthroat jockeying for talent h",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "wsj",
+    "category": "business",
+    "title": "Israel’s Economy Defied Three Years of War. Now the Bill Is Coming Due. - WSJ",
+    "url": "https://www.wsj.com/world/middle-east/israels-economy-defied-three-years-of-war-now-the-bill-is-coming-due-49d171e1",
+    "excerpt": "https://www.wsj.com/world/middle-east/israels-economy-defied-three-years-of-war-now-the-bill-is-coming-due-49d171e1\n1. World\n2. Middle East\n\nIsrael’s Economy Defied Three Years of War. Now the Bill Is Coming Due.\n\nNext government will face tough choices balancing swollen military budget with continued growth, all while Trump threatens to withdraw aid\n\nBy\nGeorgi Kantchev\nListen\n(2 min)\nA produce stand at a market in Tel Aviv. David Goldman/ AP\nWhile Israel awaits a new government after its parlia",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "wsj",
+    "category": "business",
+    "title": "Contest to Succeed ECB Head Lagarde Is Officially a Two-Horse Race - WSJ",
+    "url": "https://www.wsj.com/economy/central-banking/contest-to-succeed-ecb-head-lagarde-is-officially-a-two-horse-race-bac3d822",
+    "excerpt": "https://www.wsj.com/economy/central-banking/contest-to-succeed-ecb-head-lagarde-is-officially-a-two-horse-race-bac3d822\n1. Economy\n2. Central Banking\n\nContest to Succeed ECB Head Lagarde Is Officially a Two-Horse Race\n\nSpain’s Pablo Hernandez de Cos and the Netherlands’ Klaas Knot are vying to succeed Christine Lagarde as European Central Bank president\n\nBy\nPaul Hannon\n\n...\n\nCentral Bank in February.\nA group of finance ministers from the 21 members of the eurozone said Friday that it had receive",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "wsj",
+    "category": "business",
+    "title": "Finance and Markets",
+    "url": "https://www.wsj.com/finance",
+    "excerpt": "[](https://www.wsj.com/business/the-fast-cash-advances-draining-americas-small-businesses-ff7124e2)\n\n### [The Fast-Cash Advances Draining America’s Small Businesses](https://www.wsj.com/business/the-fast-cash-advances-draining-americas-small-businesses-ff7124e2)\n\n[Plus, Ukraine pauses strikes on Russian refineries after pressure from the U.S., and\n\n...\n\n[Oil prices gained in early Asia trade after settling lower on hopes of U.S.-Iran talks.](https://www.wsj.com/finance/commodities-futures/oil-ti",
+    "publish_date": null,
+    "also": []
+   },
+   {
+    "media": "ft",
+    "category": "business",
+    "title": "Accenture and Big Four move downmarket in hunt for growth",
+    "url": "https://www.ft.com/content/afff9e84-9b68-4a2f-a3f1-7729dec802b1",
+    "excerpt": "Most Read\n* Wall Street sheds $3.2tn as tech-heavy Nasdaq plunges\n* So, about that Anthropic IPO . . .\n* The next US presidential race has begun\n\n...\n\nThe push by Accenture and the Big Four accounting firms is a bet that demand from middle-market companies will help buoy their business amid disruption in their core business serving blue-chip\n\n...\n\nThe firm ran a US-wide advertising push this year aimed at attracting business from smaller, private companies.\n\n...\n\nClose side navigation menu\nEditi",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "ft",
+    "category": "business",
+    "title": "A bank collapse exposes the dark side of Latin America’s star economy",
+    "url": "https://www.ft.com/content/d72099c5-22ca-4c62-8dd0-afa721818d9a",
+    "excerpt": "* A bank collapse exposes the dark side of Latin America’s star economy on whatsapp (opens in a new window)\n* Save\ncurrent progress 0%\n* A bank collapse exposes the dark side of Latin America’s s\n\n...\n\n* A bank collapse exposes the dark side of Latin America’s star economy on whatsapp (opens in a new window)\n* Save\nCiara Nugent in Buenos Aires and Charles Parkinson in Asunción\n\n...\n\nThe stunning downfall of Paraguay’s president and collapse of its most popular bank have exposed cracks in a free-",
+    "publish_date": "2026-11-07",
+    "also": []
+   },
+   {
+    "media": "ft",
+    "category": "business",
+    "title": "https://ep.ft.com/permalink/emails/eyJlbWFpbCI6ImM3NDQxNWNjNjhlYjQyZmNiMDdiZTc1NjllNmIyMzAwZmE4NzVhIiwgInRyYW5zYWN0aW9uSWQiOiI5N2VlMDZjNy0wOWRmLTRiOGQtYjcxMC02MGZhZTQzM2Q1YmMiLCAiYmF0Y2hJZCI6IjBjNzJmYjgzLThmOTEtNGY4Ni05YmNmLTRiZTc2MjE4MWE0OCJ9?updatedTime=1794047414",
+    "url": "https://ep.ft.com/permalink/emails/eyJlbWFpbCI6ImM3NDQxNWNjNjhlYjQyZmNiMDdiZTc1NjllNmIyMzAwZmE4NzVhIiwgInRyYW5zYWN0aW9uSWQiOiI5N2VlMDZjNy0wOWRmLTRiOGQtYjcxMC02MGZhZTQzM2Q1YmMiLCAiYmF0Y2hJZCI6IjBjNzJmYjgzLThmOTEtNGY4Ni05YmNmLTRiZTc2MjE4MWE0OCJ9",
+    "excerpt": "* All newsletters | Read this in your browser\n* Unhedged: Chart of the Week\n* Supported by PGIM\n* FT author\n* Daire MacFadden Unhedged Reporter | ‌\n* ‌\n* November 7 2026\nGood morning. If the initial focus after the US midterms was on the power shift in Washington, Thursday’s market rout brought attention back to state and local-level results.\nOn Tuesday, data centres were on 47 ballot measures across 10 states. They lost 46 times. In Ohio alone there were 15 measures to ban, slow or cap the size",
+    "publish_date": null,
+    "also": []
+   },
+   {
+    "media": "ft",
+    "category": "business",
+    "title": "Subscribe to read",
+    "url": "https://www.ft.com/content/f1b98a61-4103-447c-bb9a-3dccc0819f61",
+    "excerpt": "Most Read\n* US believes Nvidia’s Huang had romantic relationship with alleged Chinese spy\n* Trump’s defeat heralds a US retreat\n* The mother of all American course corrections\n* Israel’s president gives Gadi Eisenkot first chance at forming a government\n* Mississippi election marks political earthquake in the Deep South\n* US\nSections\n* US Home\n* US Economy\n* US Companies\n\n...\n\nand AI\n* A new phase in the tech market correction\n* Markets\nSections\n* Markets Home\n* Alphaville\n* Markets Data\n* Priva",
+    "publish_date": "2026-11-08",
+    "also": [
+     {
+      "media": "ft",
+      "url": "https://www.ft.com/content/eeadc13e-b915-4591-ab85-54db81030996",
+      "title": "Subscribe to read"
+     }
+    ]
+   },
+   {
+    "media": "ft",
+    "category": "business",
+    "title": "BMO Completes Acquisition of Euroz Hartleys Capital Markets Business, Strengthening its Leading Global Metals and Mining Franchise – Company Announcement - FT.com",
+    "url": "https://markets.ft.com/data/announce/full",
+    "excerpt": "FT Markets Data\nBank of Montreal\n\nBMO Completes Acquisition of Euroz Hartleys Capital Markets Business, Strengthening its Leading Global Metals and Mining Franchise\n\nNov 01 2026 16:01 GMT\nTORONTO and PERTH, Australia , Nov. 1, 2026 /CNW/ -- BMO Financial Group (TSX: BMO ) (NYSE: BMO ) today announced the completion of its acquisition of the Australian capital markets business of Euroz Hartleys Group Limited (ASX: EZL), strengthening its leading global metals and mining franchise and expanding BM",
+    "publish_date": "2026-11-01",
+    "also": []
+   },
+   {
+    "media": "ft",
+    "category": "business",
+    "title": "Markets | Financial Times",
+    "url": "https://www.ft.com/markets",
+    "excerpt": "The Binance logo is displayed on a phone screen next to a blurred crypto price chart on a laptop screen\n\nNews\n\nEquities\nGlobal AI sell-off eases after Nasdaq’s worst month in over a year\n\n...\n\nPrices could rise for other EU countries as bloc’s biggest economy will be forced to rely on more spot market purchases\n\nOpinion & Analysis\n\nEquities\nUS midterms loom over jittery investors\n\n...\n\nJunk debt rout sparks ‘bloodbath’ for credit investors\n2. AI mania can’t survive higher interest rates\nRuchir S",
+    "publish_date": "2026-11-04",
+    "also": []
+   },
+   {
+    "media": "ft",
+    "category": "business",
+    "title": "What data centre construction delays mean for debt holders",
+    "url": "https://www.ft.com/content/824fcec4-bded-44f3-9e42-565ba0d2cfa8",
+    "excerpt": "* Is this the first clear evidence of AI’s impact on the labour market?\n* OpenAI slashes funding target by $10bn as tech anxieties mount\n* Investors trim growth bets over fears of US economy’s AI exposure\n* Markets\nSections\n* Markets Home\n* Alphaville\n* Markets Data\n* Private markets\n*\n\n...\n\nIncreasingly, execution risk matters for the bondholders who’ve gone out on a limb to finance these things.\n\n...\n\nthe biggest risk as a debt investor is that you end up in a world where there’s over-investme",
+    "publish_date": "2026-11-02",
+    "also": []
+   },
+   {
+    "media": "reuters",
+    "category": "business",
+    "title": "Asian stocks bounce as AI, Mideast jitters recede",
+    "url": "https://www.reuters.com/world/asia-pacific/global-markets-global-markets-2026-11-09",
+    "excerpt": "Asian stocks bounce as AI, Mideast jitters recede\nUS stock futures, the S&P 500 e-minis , were 0.6% higher on Monday. On Friday, ​Wall Street equities rallied to end a chaotic week after heavy AI-related",
+    "publish_date": "2026-11-09",
+    "also": []
+   },
+   {
+    "media": "reuters",
+    "category": "business",
+    "title": "Berkshire Hathaway speeds up stock buybacks, though profit falls | Reuters",
+    "url": "https://www.reuters.com/business/finance/berkshire-hathaway-accelerates-stock-buybacks-operating-profit-falls-2026-11-07/",
+    "excerpt": "Berkshire Hathaway speeds up stock buybacks, though profit falls\n\nBy Jonathan Stempel\nNovember 7, 2026 1:16 PM UTC Updated ago\nA screen displays the Berkshire Hathaway Inc.\n\n...\n\nWhile the economy grew at an annualized 3.4% rate in the third quarter, according to the advance estimate of the Commerce Department's Bureau of Economic Analysis, elevated inflation and gas prices\n\n...\n\nA share, fell from $13.49 billion a year earlier. Profit from insurance declined 26%, and from underwriting fell 43%.",
+    "publish_date": "2026-11-07",
+    "also": []
+   },
+   {
+    "media": "reuters",
+    "category": "business",
+    "title": "Trader angst pivots from inflation to growth as tech rout deepens | Reuters",
+    "url": "https://www.reuters.com/business/retail-consumer/trader-angst-pivots-inflation-growth-tech-rout-deepens-2026-11-06",
+    "excerpt": "Exclusive news, data and analytics for financial market professionals Learn more about Refinitiv\n\nTrader angst pivots from inflation to growth as tech rout deepens\n\n...\n\nREUTERS/Jeenah Moon Purchase Licensing Rights , opens new tab\n* Summary\n* Tech rout adds fresh uncertainty to global growth outlook\n* Oil-price surge complicates Fed, ECB rate-hike calculus\n\n...\n\nof a hike.\nThey price a roughly 70% chance of a December Fed rate hike, down from over 80% last week.\n\n...\n\nScreen for heightened risk",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "reuters",
+    "category": "business",
+    "title": "US job growth expected to pick up in October, with moderation in wage gains | Reuters",
+    "url": "https://www.reuters.com/business/us-job-growth-expected-pick-up-october-with-moderation-wage-gains-2026-11-06",
+    "excerpt": "By Lucia Mutikani\nNovember 6, 2026 12:04 AM EST Updated 8 hours ago\n\"We're hiring\" sign at business in Encinitas\nA \"we're hiring\" sign is displayed on the door of a local business, after U.S. employment growth slowed more than expected in July, in Encinitas, California, U.S. August 1, 2025. REUTERS/Mike Blake/File Photo Purchase Licensing Rights , opens new tab\n* Summary\n\n...\n\nDisenchantment over the economy as well as anger over the Middle East conflict, now in its ninth month, cost President D",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "reuters",
+    "category": "business",
+    "title": "Brazilian banks cut growth forecasts, raising fiscal stakes for Lula | Reuters",
+    "url": "https://www.reuters.com/world/americas/brazilian-banks-cut-growth-forecasts-raising-fiscal-stakes-lula-2026-11-06",
+    "excerpt": "REUTERS/Amanda Perobelli/File Photo Purchase Licensing Rights , opens new tab\n* Summary\n* Bradesco cuts Brazil's 2027 GDP forecast to +0.4%\n* Investment platform XP s\n\n...\n\nBRASILIA, Nov 6 (Reuters) - Brazil's top lenders have slashed their economic growth forecasts ​for next year, threatening reelected President Luiz Inacio Lula da Silva's pledge to honor his campaign\n\n...\n\nGrowth within the range of the four forecasts would mark the weakest performance in Latin America's largest economy since ",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "reuters",
+    "category": "business",
+    "title": "US legal sector job growth climbs as broader economy sees gains | Reuters",
+    "url": "https://www.reuters.com/legal/legalindustry/us-legal-sector-job-growth-climbs-broader-economy-sees-gains-2026-11-06",
+    "excerpt": "Exclusive news, data and analytics for financial market professionals Learn more about Refinitiv\n\nUS legal sector job growth climbs as broader economy sees gains\n\nBy David Thomas\nNovember 6, 2026 11:26 AM EST Updated 1 hour ago\nU.S. Department of Labor headquarters, in Washington\nA woman holding an umbrella walks by the U.S.\n\n...\n\n​sector jobs in October, including lawyers, paralegals, judges ⁠and legal assistants, up 2,400 jobs from September ​and 7.4% higher than five years earlier",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "reuters",
+    "category": "business",
+    "title": "Canadian dollar posts steepest decline since January on surprise jobs loss | Reuters",
+    "url": "https://www.reuters.com/business/canadian-dollar-hits-nearly-three-week-low-on-surprise-jobs-loss-2026-11-06",
+    "excerpt": "TORONTO, Nov 6 (Reuters) - The Canadian dollar fell by the most in nine months against its US counterpart on Friday after domestic data showed the economy ​shed jobs for a third straight month, cooling expectations for Bank of ‌Canada interest rate hikes.\nThe loonie was trading 0.8% lower at 1.4128 per US dollar, or 70.78 US cents, after touching its weakest intraday level since October 19\n\n...\n\n* \"Elevated equity-market volatility has overshadowed pretty much everything else, although the combi",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "reuters",
+    "category": "business",
+    "title": "Four things to note from Friday's US jobs report | Reuters",
+    "url": "https://www.reuters.com/world/us/four-things-note-fridays-us-jobs-report-2026-11-06",
+    "excerpt": "* Summary\n* Foreign-born workers account for all net labor force participation and employment gains since July\n* Manufacturing adds 101,000 jobs since December 2025, leaving net gain of 8,000 under Trump\n* Median and average unemployment spells are longest in about a ​decade excluding the pandemic\n* Information and finance remain weakest in AI-exposed industries\nNov 6 (Reuters) - The US economy ‌added 165,000 jobs in October — 100,000 more than expected by economists — and the unempl\n\n...\n\nRING ",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "bloomberg",
+    "category": "business",
+    "title": "HSBC, Citi Turn Bullish as Indian Stocks Draw Record Inflows - Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-09/hsbc-citi-turn-bullish-as-indian-stocks-draw-record-inflows",
+    "excerpt": "Support](https://www.bloomberg.com/professional/support/?utm_source=bloomberg-menu&utm_medium=bcom)\n\n* ### Bloomberg\n\n...\n\n# HSBC, Citi Turn Bullish as Indian Stocks Draw Record Inflows\n\nGift this article\n\n...\n\nNovember 9, 2026 at 5:53 AM UTC\n\nSave\n\nGlobal banks are turning more bullish on Indian stocks as the market’s sharpest rally in more than four years draws record foreign inflows.\n\nHSBC Holdings Plc [lifted](https://www.bloomberg.com/news/terminal/TO7OLMT9NJLU) local equities to overweight",
+    "publish_date": "2026-11-09",
+    "also": []
+   },
+   {
+    "media": "bloomberg",
+    "category": "business",
+    "title": "Philippine Economy Unexpectedly Slows, Pressuring Marcos - Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-09/philippine-economy-slows-further-adding-to-pressure-on-marcos",
+    "excerpt": "Philippine Economy Unexpectedly Slows, Pressuring Marcos\n\nGift this article\nAdd us on Google\nContact us: Provide news feedback or report an error\nConfidential tip? Send a tip to our reporters\nSite feedback: Take our Survey\nBy Ditas B Lopez and Neil Jerome Morales\nNovember 9, 2026 at 2:03 AM UTC\nUpdated on November 9, 2026 at 2:13 AM UTC\nSave\nTranslate\nThe Philippines’ economic growth, one of Asia’s worst-performing, unexpectedly slowed for a fifth straight quarter on weak farm output, with high ",
+    "publish_date": "2026-11-09",
+    "also": []
+   },
+   {
+    "media": "bloomberg",
+    "category": "business",
+    "title": "Australia’s Central Bank Flags AI Boom as Source of Upward Price Pressure - Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-08/rba-s-hunter-says-ai-boom-will-put-near-term-pressure-on-prices",
+    "excerpt": "EMEA +44 20 7330 7500\nAsia Pacific +65 6212 1000\nEconomics\nCentral Banks\n\nRBA’s Hunter Says AI Boom Will Put Near-Term Pressure on CPI\n\nSarah Hunter Sarah Hunter Photographer: Brent Lewin/Bloomberg\nGift this article\nContact us: Provide news feedback or report an error\nConfidential tip? Send a tip to our reporters\nSite feedback: Take our Survey\nBy Nasteho Said\nNovember 8, 2026 at 10:30 PM UTC\nUpdated on November 8, 2026 at 11:56 PM UTC\nSave\n\nTakeaways by Bloomberg AI\n\nA senior official at Austral",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "bloomberg",
+    "category": "business",
+    "title": "UniCredit Profit Hits Record as Orcel Nears Commerzbank Control - Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-09/unicredit-profit-hits-record-as-orcel-nears-commerzbank-control",
+    "excerpt": "EMEA \\+44 20 7330 7500\n  \n  Asia Pacific \\+65 6212 1000\n\n[Markets](https://www.bloomberg.com/markets?source=eyebrow)\n\n# UniCredit Profit Hits Record as Orcel Nears Commerzbank Control\n\nGift this article\n\n[Contact us: Provide news feedback or report an error](https://www.bloomberg.com/help/question/submit-feedback-news-coverage/)\n\n[Confidential tip? Send a tip to our reporters](https://www.bloomberg.com/tips/)\n\n[Site feedback: Take our Survey](https://bmedia.iad1.qualtrics.com/jfe/form/SV_0xQ0jMs",
+    "publish_date": "2026-11-09",
+    "also": []
+   },
+   {
+    "media": "bloomberg",
+    "category": "business",
+    "title": "Gold Holds Decline as US Jobs Data Fan December Rate Hike Bets - Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-08/gold-holds-decline-as-us-jobs-data-fan-december-rate-hike-bets",
+    "excerpt": "EMEA +44 20 7330 7500\nAsia Pacific +65 6212 1000\nMarkets\n\nGold Holds Decline as US Jobs Data Fan December Rate Hike Bets\n\nGold bars arranged at the Perth Mint Refinery in Perth, Australia.\n\n...\n\nSend a tip to our reporters\nSite feedback: Take our Survey\nBy Wendy Wells\nNovember 8, 2026 at 11:40 PM UTC\nSave\nGold held a late-week retreat after strong US jobs data reinforced expectations the Federal Reserve will seek to raise interest rates to combat inflation.\n\n...\n\ntise\nAd Choices\nHelp ©2026 Bloom",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "bloomberg",
+    "category": "business",
+    "title": "Why Many Americans’ Budgets Feel Stretched in a Strong Economy - Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-08/why-many-americans-budgets-feel-stretched-in-a-strong-economy",
+    "excerpt": "From a laid-off Big Tech software engineer to a retiree back on the job, voters in both parties describe budgets with little room for error.\n\n...\n\nContact us: Provide news feedback or report an error\nConfidential tip? Send a tip to our reporters\nSite feedback: Take our Survey\nBy Ben Steverman and Sarah Foster\nNovember 8, 2026 at 1:00 PM UTC\nSave\n\nTakeaways by Bloomberg AI\n\nBy the numbers, Americans have never been richer. The stock market has doubled in four years, the economy keeps growing, une",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "bloomberg",
+    "category": "business",
+    "title": "Watch Markets Brace for Washington Policy Battles - Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-11-08/markets-brace-for-washington-policy-battles-video",
+    "excerpt": "EMEA +44 20 7330 7500\nAsia Pacific +65 6212 1000\nNov 8th, 2026\nMarkets Brace for Washington Policy Battles\nOn Bloomberg This Weekend, SMBC Nikko Securities Chief Economist Joe Lavorgna says affordability helped drive the midterm results but argues the underlying US economy remains healthy and major policy changes may be limited by divided government. Speaking with hosts David Gura and Christina Ruffini, Lavorgna discusses the outlook for AI investment, inflation and markets as Washington prepare",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "bloomberg",
+    "category": "business",
+    "title": "Watch What America’s Factories Reveal About the Economy - Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-11-08/what-america-s-factories-reveal-about-the-economy-video",
+    "excerpt": "EMEA +44 20 7330 7500\nAsia Pacific +65 6212 1000\nWall Street Week • Nov 8th, 2026\nWhat America’s Factories Reveal About the Economy\nRichmond Fed President Tom Barkin traveled to Union, South Carolina, to hear directly from manufacturers about what is happening beneath the economic data. At auto-parts maker Gestamp, demand remains solid and investment continues, but businesses are navigating rising costs, changing technology and an uncertain policy environment, giving Barkin a ground-level view o",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "日経平均底入れで反発か、原油価格は高止まりに　今週の市場・予定 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQODL080AJ0Y6A101C2000000/",
+    "excerpt": "メインコンテンツへスキップ\n/ 2\nビューアーを閉じる 前の画像へ 次の画像へ\nビューアーを閉じる\n\n日経平均底入れで反発か、原油価格は高止まりに 今週の市場・予定\n\n日曜夕方便\n日曜夕方便\n2026年11月8日 18:00\n記事を印刷する メールで共有する noteで共有する X（旧Twitter）で共有する Facebookで共有する この記事を共有する\n* 記事を印刷する\n* メールで送る\n* リンクをコピーする\n* note\n* X（旧Twitter）\n* Facebook\n* はてなブックマーク\n* LinkedIn\n* Bluesky\n日経の記事利用サービスについて\n企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください。\n詳しくはこちら\n\n日経平均底入れで反発か、原油価格は高止まりに\n\n来週の日経平均株価は底入れし、反発するとの見方が出ています。米中間選挙で民主党が上下両院を制したことで人工知能（AI）関連銘柄を中心に大きく下げましたが、割安感から買いが広がる可能性があります。米国によるイランへの大規模攻撃への警戒は後退しましたが、交",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "【日本取引所グループ】株価・日経最新ニュース[8697] | 日本経済新聞",
+    "url": "https://www.nikkei.com/nkd/company/",
+    "excerpt": "* 速報\n* 人事\n* おくやみ\n* プレスリリース\n8697 : 金融仲介\nプライム\n日経平均採用 JPX日経400採用\n【国内唯一の上場取引所】現物・デリバティブ取引で大半のシェア。\n\n日本取引所グループ\n\nフォローする\n\nMyニュース\n\n有料会員の方のみご利用になれます。 気になる企業をフォローすれば、 「Myニュース」でまとめよみができます。\nもっと詳しく ログイン\n \n* 世界の市況\n* 銘柄フォルダ\n* 検索・履歴\n* ランキング\n* もっと見る\n閉じる\n現在ご利用頂けません。\n現在値(15:30)： 2,069.5 円\n前日比： －117.0 (－5.35％)\n* 始値 (9:06) 2,063.0 円\n* 高値 (9:43) 2,085.0 円\n* 安値 (9:10) 2,024.5 円\n* 売買高 5,839,200 株\n* 予想PER （解説） 20.0 倍\n\n...\n\n※当該企業と関連のない記事が含まれている場合があります。\n* 日銀、ETF売却加速の深謀 政権との協調狙ったカードか ［有料会員限定］ 11:00\n* JPX総研、非上場株流通のスマートラウンドに出",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "チャート グローバルX プライシングパワー・リーダーズ-日本株式 ETF[B5311252] : 投資信託 - 日本経済新聞",
+    "url": "https://www.nikkei.com/nkd/fund/chart/",
+    "excerpt": "* 速報\n* 人事\n* おくやみ\n* プレスリリース\nB5311252 : 国内株式 ＞ その他(大型等) 運用会社 : Global X ETF\n\nグローバルＸ プライシングパワー・リーダーズ-日本株式 ETF\n\nNISA成長投資枠\n \n基準価格(11/6)： 136,824 円\n前日比： -7,840 (-5.42%)\n* 世界の市況\n* 銘柄フォルダ\n* 検索・履歴\n* ランキング\n* もっと見る\n閉じる\n現在ご利用頂けません。\n* トップ\n* チャート\n* 運用実績\n* 分配金\n* コスト\n* 資産構成\n* 販売会社\n* ※各項目の詳しい説明はヘルプ （解説） をご覧ください。\n\n投資を始めたい人におすすめ\n\n* iDeCoが12月大幅拡充、利用拡大へ「企業年金弱者」加入が焦点 ［有料会員限定］ 10/31\n\n...\n\n* ケーズＨＤ、増収増益 （11/6）\n* 住友林業、最終減益 （11/6） ［有料会員限定］\n* インフォマート、増収増益 （11/5） ［有料会員限定］\n【ご注意】 ・基準価格および投信指標データは「 QUICK 資産運用研究所 」提供です。 ・各項目の定義",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "【日本取引所グループ】[8697]ニュース・最新情報 | 日経電子版",
+    "url": "https://www.nikkei.com/nkd/company/news/",
+    "excerpt": "* 速報\n* 人事\n* おくやみ\n* プレスリリース\n8697 : 金融仲介\nプライム\n日経平均採用 JPX日経400採用\n【国内唯一の上場取引所】現物・デリバティブ取引で大半のシェア。\n\n日本取引所グループ\n\nフォローする\n\nMyニュース\n\n有料会員の方のみご利用になれます。 気になる企業をフォローすれば、 「Myニュース」でまとめよみができます。\nもっと詳しく ログイン\n \n* 世界の市況\n* 銘柄フォルダ\n* 検索・履歴\n* ランキング\n* もっと見る\n閉じる\n現在ご利用頂けません。\n現在値(15:30)： 2,069.5 円\n前日比： －117.0 (－5.35％)\n※当該企業と関連のない記事が含まれている場合があります。\n* 最新\n* 人事\n* コラム・解説\n* 日銀、ETF売却加速の深謀 政権との協調狙ったカードか ［有料会員限定］ 11:00\n* JPX総研、非上場株流通のスマートラウンドに出資 2次流通整備へ 11/5\n* 三菱UFJと三井住友、ニデック融資枠6000億円 契約更新も期限は1年 ［有料会員限定］ 11/4\n* ［社説］ニデックの信頼回復への道はなお遠い ",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "再配達、受け取れず2回目「依頼した経験ある」2割　有料化に賛成過半数 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUC08A8G0Y6A001C2000000/",
+    "excerpt": "メインコンテンツへスキップ\n/\nビューアーを閉じる 前の画像へ 次の画像へ\nビューアーを閉じる\n\n再配達、受け取れず2回目「依頼した経験ある」2割 有料化に賛成過半数\n\n2026年11月8日 0:00 [有料会員限定記事]\n日経MJ掲載\n紙面掲載記事\n日経MJに掲載された記事です。日経MJビューアー会員の方は過去30日分の紙面を閲覧いただけます。\n会員登録 ログイン\n\n...\n\n企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください。\n詳しくはこちら\n日経MJ\n人材サービスを手掛けるレバレジーズ（東京・渋谷）の調査によると、再配達の有料化については賛成が過半数を占めた。ドライバーの負担軽減や、再配達の削減につながるとの意見が多かった。再配達を手配したものの受け取れず、2度目を依頼したことのある人は約2割だった。\nレバレジーズが運営するキャリア支援サービスのレバジョブが調査した。7月17日〜21日にインターネットで実施した。月1回以上のネット通販利用や荷...\nアプリで開く\nこの記事はMJビューアーご購読者限定です。\n有料会員に登録する\nメールで共有",
+    "publish_date": "2026-11-07",
+    "also": []
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "製紙・紙製品業界 : ニュース : 日経会社情報DIGITAL : 日経電子版",
+    "url": "https://www.nikkei.com/nkd/industry/news/",
+    "excerpt": "* 企業一覧\n* 銘柄一覧\n\n業界に属する企業のニュース\n\n* 最新\n* コラム・解説\n* 熊本・八代「100年の経済圏」に動揺 日本製紙が紙･パルプ生産断念 ［有料会員限定］ 11/6\n* 日本製紙、八代の生産再開断念で特損200億円 苦しむ本業に追い打ち ［有料会員限定］ 11/6更新\n* 王子HDの営業益30％増に下振れ 27年3月期、原燃料価格の高騰が響く ［有料会員限定］ 11/6\n* 日本製紙、27年3月期400億円の最終赤字 震災被害など特損550億円 11/6\n* 日本製紙、被災の熊本・八代工場の生産再開断念 新事業で拠点は維持 ［有料会員限定］ 11/5\n* 印刷用紙が15%値上がり 中東発のコスト高転嫁、出版物に波及も ［有料会員限定］ 11/5\n* 日本製紙の子会社、段ボール紙を10%以上値上げ 27年1月分から 11/4\n* レンゴー、4〜9月の純利益89%増に上方修正 フィルム資材値上げ寄与 11/2\n* 大王製紙、苦戦の中国再建にメド 活路の海外\n\n...\n\n* 人事、北越コーポレーション 9/28\n* 紙・板紙の８月国内出荷1.3%減 熊本地震被災、新聞用",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "トヨタ系東海興業、日産系の鬼怒川ゴム工業を買収　ケイレツ超え再編 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOFD027PY0S6A101C2000000",
+    "excerpt": "企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください。\n詳しくはこちら\nトヨタ自動車 系の東海興業ホールディングス（HD、愛知県大府市）は 日産自動車 系の鬼怒川ゴム工業ホールディングス（HD、千葉市）を完全子会社化した。業界ではコスト競争力のある中国勢が台頭し、合理化圧力が「ケイレツ」を超えた再編を促した。\n東海興業HDが4日までに、鬼怒川ゴム工業HDの発行済み株式のすべてを日本政策投資銀行などから取得した。取得金額は非公開。両社はこれまで出資関係はなかった。\n東海興業...\nアプリで開く\nこの記事は会員限定です。登録すると続きをお読みいただけます。\n残り1266文字\nすべての記事が読み放題 有料会員は月額4,277円\n【初回1カ月無料】有料会員登録する 無料会員に登録する ログインする\n\n...\n\n* ## 完成車メーカー14社、部品の共通指針策定 業界の国際競争力アップへ 7月29日 会員限定\n関連企業・業界\n企業：\n* #日産自動車\n* #デンソー\n* #大豊工業\n* #ホンダ\n* #中央発条\n* #ニッコンホールディングス\n* #トヨタ",
+    "publish_date": "2026-11-04",
+    "also": []
+   },
+   {
+    "media": "nikkei",
+    "category": "business",
+    "title": "【ダイワボウホールディングス】[3107] 過去1か月の四本値推移 | 日経電子版",
+    "url": "https://www.nikkei.com/nkd/company/history/dprice/",
+    "excerpt": "* 速報\n* 人事\n* おくやみ\n* プレスリリース\n3107 : 建材・電気機械・金属卸\nプライム\nJPX日経400採用\n【紡績大手】綿紡の名門。情報通信機器の販売を拡大。\n\nダイワボウホールディングス\n\nフォローする\n\nMyニュース\n\n有料会員の方のみご利用になれます。 気になる企業をフォローすれば、 「Myニュース」でまとめよみができます。\nもっと詳しく ログイン\n \n* 世界の市況\n* 銘柄フォルダ\n* 検索・履歴\n* ランキング\n* もっと見る\n閉じる\n現在ご利用頂けません。\n現在値(15:30)： 3,343 円\n前日比： －215 (－6.04％)\n* 過去の4本値\n* 過去10年間の株価\n* 信用残\n* 逆日歩・貸借残\n* 投資収益率\n* 資本イベント\n* 日付 | 始値 | 高値 | 安値 | 終値 | 売買高 | 修正後終値\n* 11/6（金） | 3,404 | 3,404 | 3,296 | 3,343 | 389,200 | 3,343.0\n* 11/5（木） | 3,595 | 3,628 | 3,524 | 3,558 | 269,400 | 3,558.",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "asahi",
+    "category": "business",
+    "title": "11月9日 ニュースの要点：朝日新聞",
+    "url": "https://www.asahi.com/pickup-news-summary/20261109/",
+    "excerpt": "11月 9\n\nニュースの要点 きょうの3本\n\n5:00配信\n* 印刷する\n* メールでシェアする\n* Facebookでシェアする\n* Xでシェアする\n* はてなブックマークでシェアする\n* ・愛知で29年ぶり震度5強\n* ・火災保険の「水災補償」離れ\n* ・教員免許 最短1年で取得へ\n[PR]\n\n愛知で29年ぶり震度5強\n\n震源は静岡県西部 各地でけが人も\n\nここがポイント\n8日未明、愛知県知多市で震度5強を観測し、各地で窓が割れるなどの被害が出ました。気象庁は南海トラフ巨大地震とはメカニズムなどが異なり「関係ないとは言い切れないが、過度に恐れる必要はない」としています。\n詳しく読む 参考になった 37\n画像\n\n火災保険の「水災補償」離れ\n\n値上げ続く保険料、加入率も減少\n\nここがポイント\n\n...\n\n* 11月8日 (日) + トランプ氏 首席補佐官を交代 + 公営火葬場 東京都が新設案 + 自転車青切符 半年で1.6万件 ニュースの要点11月8日 (日)\n* 11月7日 (土) + 消費減税法案、衆院通過 + 日経平均、終値3643円下落 + 政府がサイバー緊急対策 ニュースの要",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "asahi",
+    "category": "business",
+    "title": "熊本地震で初の災害関連死認定　八代市の90代女性、死者39人に [熊本県] [2026年熊本地震]：朝日新聞",
+    "url": "https://www.asahi.com/articles/ASVC921PRVC9TIPE00GM.html",
+    "excerpt": "メニューをとばして、記事の本文エリアへ\n* 朝日新聞\n* 記事\n\n熊本地震で初の災害関連死認定 八代市の90代女性、死者39人に\n\n2026年11月9日 15時22分\n座小田英史\n* 印刷する\n* メールでシェアする\n* Facebookでシェアする\n* Xでシェアする\n* はてなブックマークでシェアする\n熊本県\n[PR]\n熊本県 八代市 は9日、7月に発生した 熊本地震 の後に亡くなった90代女性について、災害関連死と認定したと発表した。今回の地震で関連死が認定されたのは初めてで、死者は39人（関連死の疑いがある別の2人を含む）となった。\n八代市によると、女性は地震の際に転倒し、頭を打った影響で 硬膜下血腫 を発症。身体機能などが低下し、1カ月以内に死亡したという。\n市には、11月6日時点で13件の災害関連死の申請があり、うち3件について審査。90代女性の1件を認定した。2件は継続して審査するとしている。次回の審査会は11月下旬に予定されている。\n2016年の熊本地震では、熊本県内で276人が犠牲になり、うち災害関連死は226人（地震と関連する16年6月豪雨の死者5人を含む）だった。",
+    "publish_date": "2026-11-09",
+    "also": []
+   },
+   {
+    "media": "asahi",
+    "category": "business",
+    "title": "銀座で携帯向けに違法電波か　車載「ニセ基地局」を全国初摘発 [東京都]：朝日新聞",
+    "url": "https://www.asahi.com/articles/ASVC90QSXVC9UTIL003M.html",
+    "excerpt": "許可を受けずに無線局を開設したとして、警視庁は、中国籍の男（31）= 東京都北区 =を 電波法 違反（無線局の無許可開設）の疑いで現行犯逮捕し、9日に発表した。携帯電話事業者の 無線通信 を妨害したとする同法違反（重要無線通信妨害）の疑いでも同日送検した。「無線機なんて今まで使ったこともない。車両に無線機を積んでいないし、知らない」と供述しているという。\n「ニセ基地局」とみられる車両を捜索する警視庁の捜査員ら=2026年11月7日午後4時、東京都中央区銀座5丁目、太田原奈都乃撮影\n男は、旧式の通信規格「2G」の電波を発信する装置を乗用車に載せ、銀座や新宿など都内の繁華街を移動していた。正規の基地局を装って不正に電波を発信し、周辺にいる人の携帯電話の電波を妨害する「ニセ基地局」とみて、警視庁が詳しく調べている。\n保安課によると、男は于海容疑者。11月7日、 東京都中央区 銀座5丁目の路上に止めた車内に、 総務大臣 の許可を受けずに無線局を設置し、電波を発射。 電気通信事業者 の無線設備の機能に障害を与え\n\n...\n\n* ### 「まるで接近禁止命令だ」嘆く社員 プルデンシャル「いばらの再",
+    "publish_date": "2026-11-09",
+    "also": []
+   },
+   {
+    "media": "asahi",
+    "category": "business",
+    "title": "四電、通期の連結業績予想を上方修正　純利益375億円の黒字見通し [香川県]：朝日新聞",
+    "url": "https://www.asahi.com/articles/ASVC53RPTVC5PLXB003M.html",
+    "excerpt": "メニューをとばして、記事の本文エリアへ\n* 朝日新聞\n* 記事\n\n四電、通期の連結業績予想を上方修正 純利益375億円の黒字見通し\n\n2026年11月6日 10時30分\n和田翔太\n* 印刷する\n* メールでシェアする\n* Facebookでシェアする\n* Xでシェアする\n* はてなブックマークでシェアする\n香川県\n[PR]\n【香川】 四国電力 は10月30日、2026年度通期の連結業績予想を上方修正し、最終的なもうけを示す 純利益 が従来予想より75億円増の375億円の黒字になる見通しだと発表した。物価上昇などを反映した送配電網の利用料見直しにより収支の改善が見込まれることなどが要因だという。\n同日発表した26年4～9月期の第2四半期 連結決算 は、売上高が前年同期比8.9%増の4191億円、純利益は18.1%減の406億円だった。卸販売 電力量 の増加や販売単価の上昇で卸販売収入が伸びた一方、燃料費や外部からの電力購入費の増加、火力発電のコスト上昇が利益を押し下げたという。\n\n...\n\n詳しくは こちら 宅配紙面の購読者なら、ダブルコ\n\n...\n\n* ### トランプ政権の新報道官に",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "asahi",
+    "category": "business",
+    "title": "Nvidia chips pile up in Hong Kong as China withholds import approval | The Asahi Shimbun: Breaking News, Japan News and Analysis",
+    "url": "https://www.asahi.com/ajw/articles/17029804",
+    "excerpt": "The Asahi Shimbun\nBusiness\narticle\n\nNvidia chips pile up in Hong Kong as China withholds import approval\n\nREUTERS\nNovember 6, 2026 at 15:25 JST\n* Share\n* Tweet list\n* Print\n\n...\n\nAbout 600,000 of Nvidia’s advanced artificial intelligence chips are stored in Hong ‌ Kong awaiting shipment to mainland China, two people familiar with the ⁠ matter said, as Beijing withholds approval ⁠ for large-scale imports despite demand from tech firms.\nThe size of the stockpile of H200 chips, which has not previo",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "asahi",
+    "category": "business",
+    "title": "1.5度超えの世界にどう向き合う？　COP31で注目される議論は：朝日新聞",
+    "url": "https://www.asahi.com/articles/ASVC613H5VC6UTFL004M.html",
+    "excerpt": "に締約している国が参加する国際会議だ。後ろにつく数字は開催回数で、今年は31回目。正式には「国連気候変動枠組み条約第31回締約国会議」で、略してCOP31と呼ばれる。\n各国の閣僚を含む政府代表が参加し、 温暖化対策 を議論する。オブザーバーとして、NGOや研究者のほか、近年はビジネス関係者も増えており、数万人が集う世界最大規模の会議になっている。\n198の国・地域が締約しているが、米国は今年1月に条約離脱を表明しており、参加はしない。気候変動以外にも 生物多様性 や砂漠化対処など様々なCOPがある。\nQ これまでの気候変動のCOPでは何が決まった？\n1995年に ドイツ の ベルリン で第1回が開かれた。基本的に年1回、国連が分類する五つの地域（アフリカ、アジア太平洋、ラテンアメリカ・カリブ海、東欧、西欧）の持ち回りで開かれてきた。今回は手をあげたトルコと 豪州 がともに譲らず、トルコが開催国・議長、豪州が交渉議長を担う異例の運営となっている。\n97年に京都で開催されたCOP3では、先進国に初めて 温室効果ガス の削減義務を課した「 京都議定書 」が採択された。\n\n...\n\n気候変動対",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "asahi",
+    "category": "business",
+    "title": "台風３２号発生、３２年ぶり：朝日新聞",
+    "url": "https://www.asahi.com/articles/DA3S16583853.html",
+    "excerpt": "メニューをとばして、記事の本文エリアへ\n* 朝日新聞\n* 記事\n\n台風３２号発生、３２年ぶり\n\n2026年11月8日 5時00分\n* 印刷する\n* メールでシェアする\n* Facebookでシェアする\n* Xでシェアする\n* はてなブックマークでシェアする\n[PR]\n気象庁 は７日、台風３２号が太平洋のマリアナ諸島付近で発生したと発表した。３２号に達するのは１９９４年以来、３２年ぶりとなる。観測史上の年間最多は１９６７年の３９号。気象庁によると、台風３２号は７日正午現在、マリアナ諸島付近を時速３５キロで西に進んでいる。\n有料会員になると会員限定の 有料記事もお読みいただけます。\n今すぐ登録（2カ月間月額100円） ログインする\n\n...\n\n* 11月7日 (土) + 消費減税法案、衆院通過 + 日経平均、終値3643円下落 + 政府がサイバー緊急対策 ニュースの要点11月7日 (土)\n* 11月6日 (金) + 「書道」 無形文化遺産へ + チャイルドシート対象拡大も + 備蓄米、やっぱり遅かった ニュースの要点11月6日 (金)\n\n...\n\n対話で変わった「お邪魔ですか？」展 当事者",
+    "publish_date": "2026-11-07",
+    "also": []
+   },
+   {
+    "media": "asahi",
+    "category": "business",
+    "title": "U.S. escalates economic campaign against Cuba and targets China-based suppliers | The Asahi Shimbun: Breaking News, Japan News and Analysis",
+    "url": "https://www.asahi.com/ajw/articles/17028670",
+    "excerpt": "28, 2026. (AP Photo)\nThe Trump administration on Thursday escalated its economic campaign against Cuba, issuing a determination that clears the path for U.S. sanctions on several crucial sectors of the island’s economy while also targeting Chinese-based suppliers to Havana’s military forces.\nThe sanctions are part of a larger effort by President Donald Trump and his allies to force political change in Havana even as the country continues to grapple with a deepening economic and energy\n\n...\n\nto t",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "yomiuri",
+    "category": "business",
+    "title": "アジア開発銀行の年次総会控えシンポ　名古屋市立大で…「地域企業の宣伝を」　：地域ニュース : 読売新聞",
+    "url": "http://www.yomiuri.co.jp/local/chubu/news/20261108-GYTNT00010",
+    "excerpt": "注目ワード\n\n* #米中間選挙\n* #サイバー被害一覧\n* #箱根駅伝\n* #松井新監督\n* #竜王戦\n* トップ\n* 地域\n* 中部発\n* 中部発のニュース\n* 中部発のニュース\n* 中部発の企画・連載\n* 写真特集\n* 地域コーナートップ\n\nアジア開発銀行の年次総会控えシンポ 名古屋市立大で…「地域企業の宣伝を」\n\n2026/11/08 11:30\n保存して後で読む\n\n...\n\n名古屋市立大で開かれたＡＤＢ年次総会の開催意義を考えるシンポジウム 名古屋市立大で開かれたＡＤＢ年次総会の開催意義を考えるシンポジウム\n来年５月に名古屋市で開かれるアジア開発銀行（ＡＤＢ）の年次総会を約半年後に控え、開催の意義を考えるシンポジウムが６日、名古屋市立大桜山キャンパス（名古屋市瑞穂区）で開かれ、市民や学生ら約１２０人が参加した。\nＡＤＢの年次総会は国内では１０年ぶりの開催。加盟各国・地域の財務大臣や中央銀行総裁、企業役員ら約５０００人が名古屋を訪れる予定で、地元企業にとってはビジネスチャンスになることが期待されている。\nシンポでは、ＡＤＢの高橋さやか\n\n...\n\nページTOP\n* 【快適新生活】",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "yomiuri",
+    "category": "business",
+    "title": "山口県：ＵＢＥ中間連結決算、売上高２４４６億円で２年ぶり増収…最終利益は法人税の増加で５・７％減１０４億円 : 読売新聞",
+    "url": "http://www.yomiuri.co.jp/local/kyushu/news/20261106-GYS1T00080",
+    "excerpt": "注目ワード\n\n* #米中間選挙\n* #サイバー被害一覧\n* #箱根駅伝\n* #松井新監督\n* #竜王戦\n* トップ\n* 地域\n* 九州発\n* 九州発のニュース\n* 九州発トップ\n* 九州発けいざい\n* 九州発スポーツ\n* 九州発の企画連載\n\nＵＢＥ中間連結決算、売上高２４４６億円で２年ぶり増収…最終利益は法人税の増加で５・７％減１０４億円\n\n2026/11/06 13:33\n#九州発けいざい\n\n...\n\nＵＢＥが５日発表した２０２６年９月中間連結決算は、売上高が前年同期比１５・０％増の２４４６億円で、中間期としては２年ぶりの増収だった。主に樹脂・化成品事業で用いるナフサの費用上昇分を販売価格に転嫁したほか、半導体産業向けの樹脂を含む機能品事業が好調だった。\n決算を説明するＵＢＥの高瀬太・常務執行役員（５日、山口県宇部市で） 決算を説明するＵＢＥの高瀬太・常務執行役員（５日、山口県宇部市で）\n最終利益は、法人税の増加で５・７％減の１０４億円だった。通期は増収増益を見込む。\n関連記事\n防長交通が\n\n...\n\n* 日曜版【数独】正解者にクオカード・よみぽポイントプレゼント（11月８日出題分）",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "yomiuri",
+    "category": "business",
+    "title": "トヨタ　最終益上方修正　３・５兆円見通し　原価改善、価格改定…２７年３月期 : 読売新聞",
+    "url": "https://www.yomiuri.co.jp/economy/20261105-GYT1T00572",
+    "excerpt": "注目ワード\n\n* #米中間選挙\n* #サイバー被害一覧\n* #箱根駅伝\n* #松井新監督\n* #竜王戦\n* トップ\n* 経済\n\nトヨタ 最終益上方修正 ３・５兆円見通し 原価改善、価格改定…２７年３月期\n\n2026/11/06 05:00\n[読者会員限定]\n「読者会員」「読者会員（家族）」限定です\n読売新聞の購読者は、 「読者会員」「読者会員（家族）」登録をしていただくと閲覧できます。\n\n...\n\n読者会員（家族）として、読者会員と同様のサービスを利用できます。家族の登録は３人まで。\n「読者会員」「読者会員(家族)」「一般会員」はどう違う？\n\nあわせて読みたい\n\n* スイス重電大手ＡＢＢ、ソフトバンクＧへのロボット事業売却を中国当局が許可せず\n* サントリー、主力ウイスキー「響」「山崎」など７２８品目を値上げへ…来年４月１日出荷分から２・０～１５・２％\n* 日本郵便、顧客の名前計３７６３件が漏えい…集荷・配達業務を委託している業者に不正アクセス\n* 松井証券、顧客のメールアドレス最大８３万件が漏えい…「アララ」に不正アクセスで\n* 【快適新生活】旬の味覚！山形県和合平産「蜜入り無袋ふじ",
+    "publish_date": "2026-11-05",
+    "also": []
+   },
+   {
+    "media": "yomiuri",
+    "category": "business",
+    "title": "北朝鮮|高市首相が拉致被害者の即時帰国へ「私の代で突破口を開き、解決する」…金正恩氏との首脳会談実現へ「具体的に行動する用意ある」 : 読売新聞",
+    "url": "http://www.yomiuri.co.jp/politics/20261108-GYT1T00119",
+    "excerpt": "注目ワード\n\n* #米中間選挙\n* #サイバー被害一覧\n* #箱根駅伝\n* #松井新監督\n* #竜王戦\n* トップ\n* 政治\n\n高市首相、日朝首脳会談実現へ「具体的に行動する用意がある」…拉致被害者の即時帰国へ「私の代で突破口」\n\n2026/11/08 18:44\n保存して後で読む\nスクラップ機能は読者会員限定です （記事を保存）\nスクラップ機能について\n読者会員に登録\n読者会員の方はログイン\n\n...\n\n高市首相は８日、東京都内で開かれた北朝鮮による拉致被害者の即時一括帰国を求める国民大集会に出席した。「私の代で何としても突破口を開き、拉致問題を解決する」と述べ、日朝首脳会談実現への決意を改めて示した。\n高市首相＝竹下真介撮影 高市首相＝竹下真介撮影\n首相は「（ 金正恩 （ キムジョンウン ） 朝鮮労働党総書記と）対話をし、具体的に行動する用意がある。日朝双方の未来のために、互いに建設的な努力をする必要がある」と呼びかけた。木原官房長官は「拉致問題を扱う最後の政権でならなければいけない。政府一丸となって最善を尽くす」と強調した。\n読売新聞を検索でお気に入りに\n（詳しくはこちら）\n\nあ",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "yomiuri",
+    "category": "business",
+    "title": "支援金「就業者３割以上」　首相表明　消費税減税　衆院通過 : 読売新聞",
+    "url": "https://www.yomiuri.co.jp/shimen/20261107-GYT9T00018",
+    "excerpt": "注目ワード\n\n* #米中間選挙\n* #サイバー被害一覧\n* #箱根駅伝\n* #松井新監督\n* #竜王戦\n* トップ\n* 朝刊記事\n\n支援金「就業者３割以上」 首相表明 消費税減税 衆院通過\n\n2026/11/07 05:00\n[読者会員限定]\n「読者会員」「読者会員（家族）」限定です\n読売新聞の購読者は、 「読者会員」「読者会員（家族）」登録をしていただくと閲覧できます。 （登録・利用料無料）\n\n...\n\nお茶の荒畑園 公式通販サイト 3,726円（税込）▶2,980円（税込）＜20％割引（税込746円もお得！）＞\n* 参考画像\n\nアート引越センター\n\nアート引越センター 引越基本料金特別割引！！30%OFF\n* 参考画像\n\nイエローハット 中部・近畿・四国支店【大阪】\n\nイエローハット 中部・近畿・四国支店【大阪】 ◆優待１◆税込1,000円以上のお買い上げ金額から10％割引 ◆優待２◆タイヤ購入＋タイヤ交換費用（作業工賃等）割引 ※割引額は下記参照 ◆優待３◆ボディコーティング20％OFF\n* 参考画像\n\nダスキンフランチャイズチェーン加盟店 ナックダスキン事業部限定\n\n...\n\n",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "yomiuri",
+    "category": "business",
+    "title": "山口県　秋吉台　エコ・ミュージアム　展示など一部を新しく…草原写真を使った壁面ボードやカルスト地形の空撮映像 : 読売新聞",
+    "url": "https://www.yomiuri.co.jp/local/kyushu/news/20261108-GYS1T00105",
+    "excerpt": "注目ワード\n\n* #米中間選挙\n* #サイバー被害一覧\n* #箱根駅伝\n* #松井新監督\n* #竜王戦\n* トップ\n* 地域\n* 九州発\n* 九州発のニュース\n* 九州発トップ\n* 九州発けいざい\n* 九州発スポーツ\n* 九州発の企画連載\n\n「秋吉台エコ・ミュージアム」展示など一部を新しく…草原写真を使った壁面ボードやカルスト地形の空撮映像\n\n2026/11/08 15:28\n保存して後で読む\n\n...\n\n山口県の秋吉台国定公園のビジターセンター「秋吉台エコ・ミュージアム」（山口県美祢市）の設備や展示品の一部が新しくなり、７日にプレオープンのイベントが行われた。親子連れなどが化石採集体験などを楽しんだ。\n改修を終えた施設１階の壁面ボード 改修を終えた施設１階の壁面ボード\n同ミュージアムは秋吉台の自然の魅力や歴史などを紹介する施設として２０００年４月にオープン。県は現在開催中の大型観光企画「山口デスティネーションキャンペーン」に合わせ、老朽化対策や、展示内容に最新の科学的知見を取り入れるため、建物１階を改修した。来年度は２階部分の改修も終える見通し。\n入り口付近には、秋吉台の雄大な草原の",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "yomiuri",
+    "category": "business",
+    "title": "参院で消費税減税審議へ、少数与党「できるだけ多くのコンセンサス得るべく努力」…野党は審議時間確保を要求 : 読売新聞",
+    "url": "http://www.yomiuri.co.jp/politics/20261107-GYT1T00328",
+    "excerpt": "注目ワード\n\n* #米中間選挙\n* #サイバー被害一覧\n* #箱根駅伝\n* #松井新監督\n* #竜王戦\n* トップ\n* 政治\n\n参院で消費税減税審議へ、少数与党「できるだけ多くのコンセンサス得るべく努力」…野党は審議時間確保を要求\n\n2026/11/08 17:00\n[読者会員限定]\n「読者会員」「読者会員（家族）」限定です\n\n...\n\n読者会員（家族）として、読者会員と同様のサービスを利用できます。家族の登録は３人まで。\n「読者会員」「読者会員(家族)」「一般会員」はどう違う？\n\nあわせて読みたい\n\n* 消費税減税法案審議巡り中西官房副長官「参院は非常に厳しい環境にある」「より深い議論を展開できるよう、政府としても準備したい」\n* 「首斬り」総領事の追放、中国側「倍返し」予告で見送り…互いに譲らず冷え切った日中関係\n* チームみらいが「まる見え宣言」、党内会議や調査研究広報滞在費の使途公開などルール化\n* 高市首相が原子力総合防災訓練に参加、対策本部会議で防災庁との連携対応を指示\n\n...\n\n読売グループのお得なサービスを一挙紹介！\n* 最大過去20年分の新聞記事を検索し放題\n個人向",
+    "publish_date": "2026-11-07",
+    "also": []
+   },
+   {
+    "media": "yomiuri",
+    "category": "business",
+    "title": "依存症回復を支援する「山梨ダルク本部」など２法人の代表理事、法人資金１・１億円を私的流用…利用者生活費名目で | ヨミドクター(読売新聞)",
+    "url": "https://www.yomiuri.co.jp/yomidr/article/20261106-GYT1T00001/",
+    "excerpt": "* ホーム\n* 社会\n* 依存症回復を支援する「山梨ダルク本部」など２法人の代表理事、法人資金１・１億円を私的流用…利用者生活費名目で\n* X\n* LINE\n文字サイズ： * 標準\n* 拡大\n社会\n2026年11月6日\n社会\n\n依存症回復を支援する「山梨ダルク本部」など２法人の代表理事、法人資金１・１億円を私的流用…利用者生活費名目で\n\n* Tweet\n* このエントリーをはてなブックマークに追加\n* LINE\n薬物やアルコール依存症の回復支援を行う一般社団法人「山梨ダルク本部」（甲府市）など２法人の代表理事の男性（５８）が、法人資金計約１億１０００万円を私的に流用したとして、２法人が東京国税局から源泉所得税の徴収漏れを指摘されたことが関係者の話でわかった。流用分は法人から男性への「賞与」に当たり、法人に源泉所得税の納付義務があったと判断された。２法人は重加算税を含む計約４７００万円を追徴課税されたという。（建石剛）\n依存症回復を支援する「山梨ダルク本部」など２法人の代表理事、法人資金１・１億円を私的流用…利用者生活費名目で\n東京国税局\n指摘を受けたのは、山梨ダルク本部と、ギャンブル依",
+    "publish_date": "2026-11-05",
+    "also": []
+   },
+   {
+    "media": "scmp",
+    "category": "business",
+    "title": "Standard Chartered profits from geopolitical fragmentation as earnings soar: CEO | South China Morning Post",
+    "url": "https://www.scmp.com/business/banking-finance/article/3373698/standard-chartered-profits-geopolitical-fragmentation-earnings-soar-ceo",
+    "excerpt": "Standard Chartered profits from geopolitical fragmentation as earnings soar: CEO\n\nStandard Chartered is capitalising on rising wealth in Asia, chief executive says, with profits up nearly 50 per cent in third quarter\n2-MIN READ 2-MIN\nYulu Ao\nPublished: 8:00am, 9 Nov 2026\nStandard Chartered expects to sustain its strong earnings growth by capitalising on rising wealth in Asia and the Middle East, growing demand for cross-border financial services and the digitisation of money, as rising geopoliti",
+    "publish_date": "2026-11-09",
+    "also": []
+   },
+   {
+    "media": "scmp",
+    "category": "business",
+    "title": "Hong Kong’s finance sector has billions in disposable income. Why is investing a struggle? | South China Morning Post",
+    "url": "https://www.scmp.com/business/banking-finance/article/3373749/citys-finance-sector-has-billions-disposable-income-why-investing-struggle",
+    "excerpt": "Hong Kong’s finance sector has billions in disposable income. Why is investing a struggle?\n\nStrict compliance rules in the city’s finance sector means some investible income may not be deployed, a report finds\n2-MIN READ 2-MIN\nTim Yuen Lingk\nPublished: 12:43pm, 9 Nov 2026 Updated: 12:45pm, 9 Nov 2026\nEmployees in Hong Kong’s more tightly regulated financial institutions are generating about HK$35.8 billion (US$4.66 billion) in investible income each year, but are having difficulty investing due",
+    "publish_date": "2026-11-09",
+    "also": []
+   },
+   {
+    "media": "scmp",
+    "category": "business",
+    "title": "Editorial | European pressure won’t make the yuan appreciate faster | South China Morning Post",
+    "url": "https://www.scmp.com/opinion/comment/article/3373680/european-pressure-wont-make-yuan-appreciate-faster",
+    "excerpt": "Opinion\n-\nEditorial\nEuropean pressure won’t make the yuan appreciate faster\nAdvertisement\nYuan\nOpinion\nSCMP Editorial\nEditorial\nSCMP Editorial\n\nEuropean pressure won’t make the yuan appreciate faster\n\n...\n\nEditorials represent the views of the South China Morning Post on the issues of the day.\nPublished: 7:15am, 9 Nov 2026\nBeijing has been letting the yuan appreciate gradually. Europeans expect a faster pace. The dispute, then, is not about direction but speed. Europe should learn patience and w",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "scmp",
+    "category": "business",
+    "title": "China Economy News & Analysis | South China Morning Post",
+    "url": "https://www.scmp.com/economy",
+    "excerpt": "## At this year’s CIIE, EU firms test Beijing’s promise to open up its markets ### Amid ongoing trade frictions and increasing deficit with China, European firms seek openings at trade event, with\n\n...\n\n## Why a Guangdong state giant’s troubles are rippling across China’s bond market ### Mounting concerns over Huafa’\n\n...\n\nXi was in the US for the APEC Economic Leaders’ Meeting. Photo: Xinhua\n\nChina Business\n\n## PBOC pledges support for stocks as China’s market slide defies rescue efforts ###\n\n.",
+    "publish_date": null,
+    "also": []
+   },
+   {
+    "media": "scmp",
+    "category": "business",
+    "title": "Hong Kong draws growing interest from Irish firms seeking expansion across Asia | South China Morning Post",
+    "url": "https://amp.scmp.com/news/hong-kong/article/3373552/hong-kong-draws-growing-interest-irish-firms-seeking-expansion-across-asia",
+    "excerpt": "Hong Kong draws growing interest from Irish firms seeking expansion across Asia\n\nIrish Chamber of Commerce says firms are looking to Hong Kong amid US tariffs and Brexit fallout, as the city prepares to host a business forum\n3-MIN READ 3-MIN\nConnor Mycroft\nPublished: 9:00am, 7 Nov 2026\nMore Irish companies are considering Hong Kong as a base for expansion across Asia, according to the head of the country’s chamber of commerce in the city, who described the two as “natural partners”.\nPadraig Seif",
+    "publish_date": "2026-11-07",
+    "also": [
+     {
+      "media": "scmp",
+      "url": "https://www.scmp.com/news/hong-kong/article/3373552/hong-kong-draws-growing-interest-irish-firms-seeking-expansion-across-asia",
+      "title": "Hong Kong draws growing interest from Irish firms seeking expansion across Asia | South China Morning Post"
+     }
+    ]
+   },
+   {
+    "media": "scmp",
+    "category": "business",
+    "title": "China hits EU, Japan with anti-dumping probes into industrial materials amid rising tensions | South China Morning Post",
+    "url": "https://www.scmp.com/economy/article/3373572/china-hits-eu-japan-anti-dumping-probes-industrial-materials-amid-rising-tensions",
+    "excerpt": "China hits EU, Japan with anti-dumping probes into industrial materials amid rising tensions\n\nDefending the moves on Friday, the ministry said Beijing had exercised ‘restraint’ compared with Brussels in its use of trade measures\n2-MIN READ 2-MIN\nListen\nSherry Wang in Beijing\nPublished: 7:00pm, 6 Nov 2026\nChina has launched two anti-dumping investigations into imports of industrial materials from the European Union (EU) and Japan, adding to a series of trade measures announced this week amid",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "scmp",
+    "category": "business",
+    "title": "Asian Angle | Thailand once had an economic miracle. It needs another | South China Morning Post",
+    "url": "https://www.scmp.com/week-asia/opinion/article/3373573/thailand-once-had-economic-miracle-it-needs-another",
+    "excerpt": "Last month, Thailand hosted the International Monetary Fund-World Bank (IMF-WB) meetings for the second time in 35 years. The annual gathering put a spotlight on the country’s economic prospects and generated optimism about its future. Yet much of the discussion has focused on what sectors Thailand should target and far less on how it might return to high growth.\nHistory tends to repeat itself, albeit in different ways.\n\n...\n\nfered lessons in how a developing country could achieve rapid growth t",
+    "publish_date": "2026-11-07",
+    "also": []
+   },
+   {
+    "media": "nyt",
+    "category": "business",
+    "title": "Global Stocks Follow U.S. Sell-Off as A.I. Spending Fears Spread - The New York Times",
+    "url": "https://www.nytimes.com/2026/11/06/business/global-stocks-markets-tech-ai.html",
+    "excerpt": "Supported by\nSKIP ADVERTISEMENT\n\nGlobal Stocks Follow U.S. Sell-Off as A.I. Spending Fears Spread\n\nNikkei 225 index\n\nHow stocks in Japan are trading\nNote: Data delayed at least 15 minutes.\nSource: FactSet.\nThe New York Times\nBy The New York Times\nNov. 6, 2026, 5:28 a.m. ET\nListen · 3:38 min\n* Share full article\n\n...\n\nand dragged technology shares down in particular.\nMarkets nearly everywhere tumbled as investors grappled with the prospects for the A.I.\n\n...\n\n5 percent. Markets in Hong Kong, Shan",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "nyt",
+    "category": "business",
+    "title": "Opinion | Tech Stocks Got Hammered. Is the Economy Next? - The New York Times",
+    "url": "https://www.nytimes.com/2026/11/06/opinion/nasdaq-tech-stocks-ai-bubble-dot-com-bust.html",
+    "excerpt": "When we have confirmed access, the full article content will load.\nOpinion\nSupported by\nSKIP ADVERTISEMENT\nGuest Essay\n\nTech Stocks Had a Terrible Day. What’s Coming Could Be Worse.\n\nNov. 6, 2026, 5:02 a.m. ET\nCredit... Illustration by The New York Times; source photographs by xiaokebetter and Jun Zhang via Getty Images\nListen · 5:48 min\n* Share full article\n* 25\n\n...\n\nexpectations, a defining characteristic of a financial bubble. Now that the stocks of some A.I. builders and suppliers are waver",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "nyt",
+    "category": "business",
+    "title": "U.S. Cleared Nvidia Chips to Chinese Firms With Empty Offices and Troubling Ties - The New York Times",
+    "url": "https://www.nytimes.com/2026/11/07/business/economy/nvidia-chips-chinese-firms.html",
+    "excerpt": "Skip to content Skip to site index Search & Section Navigation Section Navigation\nSearch\nEconomy\n$1/week for your first year Log in \nSunday, November 8, 2026\nToday’s Paper\n$1/week for your first year\n\n...\n\ney Huang from San Francisco and Keith Bradsher from Beijing.\nPublished Nov. 7, 2026 Updated Nov. 8, 2026, 4:48 p.m. ET\nSee more of our coverage in your search results.\n\n...\n\nlights should be.\nEarlier this year, the Trump administration approved this Chinese firm to assemble Nvidia’s advanced c",
+    "publish_date": "2026-11-07",
+    "also": []
+   },
+   {
+    "media": "nyt",
+    "category": "business",
+    "title": "After a $2.5 Trillion Wipeout, Tech Investors Brace for More Pain - The New York Times",
+    "url": "https://www.nytimes.com/2026/11/06/business/dealbook/tech-investors-ai-rout.html",
+    "excerpt": "Skip to content Skip to site index Search & Section Navigation Section Navigation\nSearch\n$0.25/week for your first year Log in \nFriday, November 6, 2026\nToday’s Paper\n$0.25/week for your first year\n\n...\n\nA stock rally fueled in part by artificial intelligence is being tested after Democrats’ landslide election victories.\nListen · 13:49 min\n* Share full article\n\n...\n\nYesterday’s $2.5 trillion sell-off of major tech stocks has investors on edge about the durability of the ar",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "nyt",
+    "category": "business",
+    "title": "The World Can’t Get Enough Anime. Can Japan Cash In on Its Success? - The New York Times",
+    "url": "https://www.nytimes.com/2026/11/08/business/anime-japan-sony-demonslayer.html",
+    "excerpt": "In recent years, Japan’s economic prospects have offered little good news. Its population is aging and shrinking . Its manufacturers are under pressure from low-cost Chinese competitors. Headlines are dominated by energy shortages and ballooning government debt .\nIn New York last month, there was none of that gloom.\n\n...\n\nBut in an economy where decades of reluctance to cut loose declining businesses have held back productivity, he added, the test is whether corporate Japan can change quickly en",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "nyt",
+    "category": "business",
+    "title": "After Tech Sell-Off, Investors Brace for More Market Volatility - The New York Times",
+    "url": "https://www.nytimes.com/2026/11/01/business/after-tech-sell-off-investors-brace-for-more-market-volatility.html",
+    "excerpt": "When we have confirmed access, the full article content will load.\nSupported by\nSKIP ADVERTISEMENT\n\nAfter Tech Sell-Off, Investors Brace for More Market Volatility\n\nFutures on the S&P 500, which allow investors to bet on the market before the official start of trading, rose slightly on Sunday night.\nListen · 4:51 min\n* Share full article\nInvestors are bracing for further market turbulence at the start of this week. Credit... Jeenah Moon/Reuters\nJoe Rennison\nBy Joe Rennison\nNov. 1, 2026, 8:37 p.m",
+    "publish_date": "2026-11-01",
+    "also": []
+   },
+   {
+    "media": "nyt",
+    "category": "business",
+    "title": "Disaster-Prone Communities Face Cuts and Slowdowns in Federal Help - The New York Times",
+    "url": "https://www.nytimes.com/2026/11/06/climate/fema-grants-cuts-resilience.html",
+    "excerpt": "Disaster-Prone Communities Face Cuts and Slowdowns in Federal Help\n\nThe Trump administration is scaling back or stalling investments that help vulnerable places harden themselves to rising flood and\n\n...\n\nReporting from Washington\nPublished Nov. 6, 2026 Updated Nov. 8, 2026\nSee more of our coverage in your search results. Encuentra más de nuestra cobertura en los resultados de búsqueda.\n\n...\n\nThat kind of help has become significantly harder to get: The Trump administration has been narrowing fe",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "nyt",
+    "category": "business",
+    "title": "Anthropic Reveals Surging Revenue in Third Quarter as I.P.O. Approaches - The New York Times",
+    "url": "https://www.nytimes.com/2026/11/02/business/anthropic-earnings-ai.html",
+    "excerpt": "Skip to content Skip to site index\nBusiness\nToday’s Paper\nAdvertisement\nSKIP ADVERTISEMENT\nSupported by\nSKIP ADVERTISEMENT\n\nAnthropic Reveals Surging Revenue in Third Quarter as I.P.O. Approaches\n\nThe A.I. company’s quarterly revenue totaled $17 billion, 12 times higher than the same quarter a year ago, while its net loss totaled $23 billion.\nListen · 3:26 min\n* Share full article\nAnthropic chief executive, Dario Amodei, in San Francisco, in September. Credit... Manuel Orbegozo for The New York ",
+    "publish_date": "2026-11-02",
+    "also": []
+   },
+   {
+    "media": "cnn",
+    "category": "business",
+    "title": "The vanity economy is taking over America’s downtowns | CNN Business",
+    "url": "https://www.cnn.com/2026/11/08/business/cities-retail-vanity-economy",
+    "excerpt": "* Ukraine-Russia War\n* Israel-Hamas War\n* Watch\n* Featured\n* Shows & Films\n* Network TV\n* Clips\n* CNN Headlines\n\n...\n\nBusiness 4 min read\n\nThe vanity economy is taking over America’s downtowns\n\nBy Nathaniel Meyersohn Nathaniel Meyersohn\nPUBLISHED Nov 8, 2026, 6:30 AM ET\nThere are more QQ Nails salons in New York City than Gap, Best Buy or T.J. Maxx stores.\n\n...\n\nBrick-and-mortar stores were once designed to sell you stuff: shoes, furniture and TVs. Today, they’re all about making your face, abs,",
+    "publish_date": "2026-11-08",
+    "also": []
+   },
+   {
+    "media": "cnn",
+    "category": "business",
+    "title": "Could the ‘blue tsunami’ jolt the US job market back to life? | CNN Business",
+    "url": "https://www.cnn.com/2026/11/06/economy/job-market-midterms",
+    "excerpt": "Latest Market News\n\n* [Could the ‘blue tsunami’ jolt the US job market back to life?](https://cnn.com/2026/11/06/economy/job-market-midterms)\n\n...\n\n[Business](https://www.cnn.com/business) [Economy](https://www.cnn.com/business/economy) 7 min read\n\n# Could the ‘blue tsunami’ jolt the US job market back to life?\n\n...\n\nThe labor market is undergoing some [structural shifts](https://www.cnn.com/2026/05/07/economy/us-jobs-report-april-preview) .\n\n...\n\nTechnological innovations, notably artificial in",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "cnn",
+    "category": "business",
+    "title": "U.S. economy adds a robust 165,000 jobs in October | CNN Business",
+    "url": "https://www.cnn.com/2026/11/06/business/video/u-s-jobs-report-federal-reserve-long-live-110604pseg1-cnni-business-fast",
+    "excerpt": "d\n* Shows & Films\n* Network TV\n\nU.S. economy adds a robust 165,000 jobs in October\n\nRichard Quest\nBy Richard Quest , CNN\nPublished 7:03 PM EST, Fri November 6, 2026\nLink Copied!\nVideo Ad Feedback\nU.S. economy adds a robust 165,000 jobs in October\nLink Copied!\nHeather Long, the chief economist at Navy Federal Credit Union, discusses the strong report.\n3:11 • Source: CNN\n\n...\n\nEconomy adds 165K jobs in October, stronger than expected\n3:15\nNow playing\n• Source: CNN\nVideo Ad Feedback\nInvestors quest",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "cnn",
+    "category": "business",
+    "title": "The US economy added 165,000 jobs in October and the unemployment rate fell | CNN Business",
+    "url": "https://cnn.com/2026/11/06/economy/us-jobs-report-october",
+    "excerpt": "Something isn't loading properly. Please check back later.\nBusiness Economy 4 min read\n\nThe US economy added 165,000 jobs in October and the unemployment rate fell\n\nBy Alicia Wallace Alicia Wallace\n\n...\n\nToday’s jobs report is a strong rebuttal to fears that the economy is heading into a meaningful slowdown,” Seema Shah, chief global strategist at Principal Asset Management, wrote Friday.\nThrough October, job growth is averaging 86,100 per month. That’s a breath of fresh air from the sub-10,000 ",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "cnn",
+    "category": "business",
+    "title": "What sparked the stock marketâs $2.5 trillion sell-off? | CNN Business",
+    "url": "https://www.cnn.com/2026/11/06/investing/tech-selloff-explainer",
+    "excerpt": "Ad Feedback\nMarkets\nDOW 51,285.73 -237.33 0.46%\nS&P 500 7,376.86 +23.13 0.31%\nNASDAQ 24,579.42 +264.43 1.09%\nHot Stocks\nNVDA\nNVIDIA Corporation\n186.64\n+ 5.04\n2.78%\nINTC\nIntel Corporation\n56.28\n+ 4.03\n\n...\n\n* Could the âblue tsunamiâ jolt the US job market back to life?\n* AI stocks bounce back after $2.5 trillion wipeout, but questions remain\n\n...\n\nWhat sparked the stock marketâs $2.5 trillion sell-off?\n\nBy Elisabeth Buchwald Elisabeth Buchwald\nUpdated 19 hr ago\nUpdated Nov 6, 2026, 8:24 AM ET\nPU",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "cnn",
+    "category": "business",
+    "title": "Market turmoil saps enthusiasm for the buzziest IPO of the year | CNN Business",
+    "url": "https://edition.cnn.com/2026/11/06/investing/wall-street-mayhem-complicates-anthropics-already-complicated-ipo",
+    "excerpt": "* CNN Newsletters\n* Advertise With Us\n* Work for CNN\nDownload the CNN App\n \nMarkets\nDOW\nS&P 500\nNASDAQ\nHot Stocks\nFear & Greed Index\n----- is driving the US market\nLatest Market News\n* The US economy added 165,000 jobs in October and the unemployment rate fell\n* AI stocks set for rebound after $2.5 trillion wipe out\n* Tesla set to wind down production of Cybertruck\n\n...\n\nCNN in an email.\nThe market rout comes just days before Anthropic was expected to begin its pre-IPO “roadshow,” a process in w",
+    "publish_date": "2026-11-06",
+    "also": []
+   },
+   {
+    "media": "cnn",
+    "category": "business",
+    "title": "Stock markets plunge as massive tech sell-off wipes $2.5 trillion | CNN Business",
+    "url": "https://www.cnn.com/2026/11/05/investing/tech-heavy-nasdaq-plunges",
+    "excerpt": "Massive tech sell-off wipes $2.5 trillion from the stock market\n\nBy Elisabeth Buchwald Elisabeth Buchwald , John Towfighi , Matt Egan Matt Egan\nUpdated 11 hr ago\nUpdated Nov 5, 2026, 7:20 PM ET\nPUBLISHED Nov 5, 2026, 10:47 AM ET\nStocks Tech news Investing Economy\nSee all topics\nFacebook Tweet Email Link Threads\nLink Copied!\nPedestrians outside the Nasdaq MarketSite in New York, on Friday, October 16.\n\n...\n\nGlobal markets tumbled after a Wall Street rout wiped out roughly $2.5 trillion in market ",
+    "publish_date": "2026-11-05",
+    "also": []
+   },
+   {
+    "media": "cnn",
+    "category": "business",
+    "title": "Investing | CNN Business",
+    "url": "https://www.cnn.com/business/investing",
+    "excerpt": "* Business\n* Tech\n* Media\n* Calculators\n* Videos\n* Markets\n* Pre-markets\n* After-Hours\n* Fear & Greed\n* Investing\n* Health\n* Life, But Better\n* Fitness\n* Food\n* Sleep\n* Mindfulness\n* Relationships\n* Entertainment\n* Movi\n\n...\n\n* Mehmet Eser/Anadolu/Getty Images 10-year Treasury yield hits 5%, critical threshold for US economy and markets\nAd Feedback\n\nMore from Investing\n\n* Aaron M.\n\n...\n\n* Entertainment\n* Movies\n* Television\n* Celebrity\n* Tech\n* Innovate\n* Style\n* Arts\n* Design\n\n...\n\nAll content ",
+    "publish_date": null,
+    "also": []
+   },
+   {
+    "media": "nbc",
+    "category": "business",
+    "title": "https://feeds.nbcnews.com/nbcnews/public/business",
+    "url": "https://feeds.nbcnews.com/nbcnews/public/business",
+    "excerpt": "NBC News Business\n\nNBC News Business\n\nInvestors try to regain their footing after tech stocks tank\n\nPublished: Fri, 06 Nov 2026 08:33:52 GMT  ·  Author: Mithil Aggarwal  ·  Link: https://www.nbcnews.com/business/markets/global-markets-tech-stocks-ai-midterms-democrats-asia-europe-rcna607794\n\n...\n\nPublished: Wed, 04 Nov 2026 06:11:31 GMT  ·  Author: Steve Kopack  ·  Link: https://www.nbcnews.com/business/markets/stock-futures-blue-tsunami-ai-boom-rcna607351\nStocks had their best day in months.\n\n.",
+    "publish_date": null,
+    "also": []
+   },
+   {
+    "media": "nbc",
+    "category": "business",
+    "title": "China's economy accelerates on robust exports as ...",
+    "url": "https://www.nbcnews.com/world/asia/china-economy-q3-gdp-robust-exports-domestic-weakness-rcna604285",
+    "excerpt": "## \n\nChina's economy accelerates on robust exports as ...\nChina's 2026 economic growth to 4.5%, including Southeast Asia, Latin America and Europe. many of these goods are shipped to overseas markets at competitive\n\n## \n\nChina's economy accelerates on robust exports as ...\n2 hours ago — Oct. 18, 2026, Chinese leaders have set a growth target of 4.5% to 5%, down from last year's 5% expansion. China's 2026 economic growth to 4.5%, Beijing's goal.\n\n##\n\n...\n\nand driven up savings.\n\n## \n\nChina's econ",
+    "publish_date": null,
+    "also": []
+   },
+   {
+    "media": "nbc",
+    "category": "business",
+    "title": "Byron Donalds says GOP needs to take responsibility for the economy to regain trust: Full interview",
+    "url": "https://www.nbcnews.com/meet-the-press/video/byron-donalds-says-gop-needs-to-take-responsibility-for-the-economy-to-regain-trust-full-interview-273093701984",
+    "excerpt": "* Listen Now\n* Business in A\n\n...\n\n* Selected\n* Tipline\n* \n* \n* \n* [](sms:?&body=Byron Donalds says GOP needs to take responsibility for the economy to regain trust: Full interview via nbcnews - https://www.nbcnews.com/meet-the-press/video/byron-donalds-says-gop-needs-to-take-responsibility-for-the-economy-to-regain-trust-full-interview-273093701984)\nByron Donalds says GOP needs to take responsibility for the economy to regain trust: Full interview\nNov. 8, 2026 10:00\n* \n\nNewly-elected House Dem:",
+    "publish_date": "2026-10-26",
+    "also": []
+   },
+   {
+    "media": "nbc",
+    "category": "business",
+    "title": "Rob Wile - NBC News Author",
+    "url": "https://www.nbcnews.com/author/rob-wile-ncpn1293609",
+    "excerpt": "ent Donald Trump’s second term.\n20h ago\n\nnews\n\n/\n\nArtificial intelligence\n\nnews\n\n/\n\nArtificial intelligence\n\n### Voters rejected Trump’s ‘booming’ economy narrative and the AI that underpins it\nVoters delivered a stark message to President Donald Trump and his fellow Republicans on Election Night: The economy is what matters most, and it’s not working.\n1d ago\n\nnews\n\n/\n\n2026 Election\n\nnews\n\n...\n\n### Binance says user funds are safe after thieves make off with billions in largest-ever crypto hack",
+    "publish_date": null,
+    "also": []
+   },
+   {
+    "media": "nbc",
+    "category": "business",
+    "title": "Post Game: ‘Treacherous territory for the administration’",
+    "url": "https://www.nbcnews.com/meet-the-press/video/post-game-treacherous-territory-for-the-administration-273096261841",
+    "excerpt": "* Listen Now\n* Business in A\n\n...\n\nhttps://www.nbcnews.com/meet-the-press/video/post-game-treacherous-territory-for-the-administration-273096261841)\nPost Game: ‘Treacherous territory for the\n\n...\n\nTrump names Stephen Miller as new White House chief of staff after midterm losses\n\n17:56\n* Now Playing\n\nPost Game: ‘Treacherous territory for the administration’\n\n12:48\n* UP NEXT\n\nShapiro 2028?\n\n...\n\nJosh Shapiro: Sec. Hegseth behaving like ‘eight-year-old playing with toy soldiers’\n\n07:53\n* \n\nByron Do",
+    "publish_date": "2026-11-04",
+    "also": []
+   },
+   {
+    "media": "nbc",
+    "category": "business",
+    "title": "Josh Shapiro: Sec. Hegseth behaving like ‘eight-year-old playing with toy soldiers’",
+    "url": "https://www.nbcnews.com/meet-the-press/video/josh-shapiro-sec-hegseth-behaving-like-eight-year-old-playing-with-toy-soldiers-273095749838",
+    "excerpt": "* Listen Now\n* Business in A\n\n...\n\n* Selected\n* Tipline\n* \n* \n* \n* [](sms:?&body=Josh Shapiro: Sec. Hegseth behaving like %E2%80%98eight-year-old playing with toy soldiers%E2%80%99 via nbcnews -\n\n...\n\nPost Game: ‘Treacherous territory for the administration’\n\n12:48\n* \n\nShapiro 2028? Pennsylvania Gov. says he’s focused on the commonwealth ‘right now’\n\n01:10\n*\n\n...\n\nHegseth behaving like ‘eight-year-old playing with toy soldiers’\n\n07:53\n* UP NEXT\n\nByron Donalds says GOP needs to take responsibilit",
+    "publish_date": "2026-11-04",
+    "also": []
+   },
+   {
+    "media": "nbc",
+    "category": "business",
+    "title": "5 charts that explain the economy's role in the midterm ...",
+    "url": "https://www.nbcnews.com/business/economy/5-charts-2026-midterm-elections-rcna606589",
+    "excerpt": "## \n\n5 charts that explain the economy's role in the midterm ...\nMortgage rates topped 7% in January 2025, but they fell over the first year of Trump's second term.\n\n...\n\n5 charts that explain the economy's role in the midterm ...\n5 hours ago — In a recent NBC News Decision Desk Poll, the economy ranked as the issue. Here are the five charts that explain why.\n\n...\n\nIn September, inflation jumped to 3.7%, while wages rose just 3% from a year ago, mortgage rates have soared\n\n## \n\n5 charts that exp",
+    "publish_date": null,
+    "also": []
+   },
+   {
+    "media": "nbc",
+    "category": "business",
+    "title": "Markets Routed Again Over China Economy Fears - NBC News",
+    "url": "https://www.nbcnews.com/business/markets/wall-street-braces-tumultuous-trading-day-after-chinese-stocks-plunge-n491906",
+    "excerpt": "## \n\nMarkets Routed Again Over China Economy Fears - NBC News\nThe superpower had to halt trading earlier Thursday when losses plummeted 7 percent. The 29-minute session was the shortest trading day ever in",
+    "publish_date": null,
+    "also": []
+   }
+  ]
+ }
+}

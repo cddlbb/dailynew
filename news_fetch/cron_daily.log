@@ -1,0 +1,79 @@
+[claude-code:unrecognized_model] {"model":"deepseek-flash[1m]","query_source":"sdk"}
+[claude-code:unrecognized_model] {"model":"glm-5.3[1m]","query_source":"auto_mode"}
+We're changing auto mode to no longer charge for classifier requests in Claude Code. However, this session isn't eligible because your requests go through token.sensenova.cn, which isn't compatible with this update. Nothing breaks: auto mode keeps working, and its classifier requests are billed as before. To fix it and access the new version of auto mode, ask your gateway to implement: https://code.claude.com/docs/en/auto-mode-classifier-billing
+刷新完成。
+
+**本次采集**
+- 采集日 2026-11-12（抓取 2026-11-11 新闻）
+- 清洗后 212 条，成稿 118 条：综合 50 / 财经 50 / 科技 18
+- 本次新出现条目：综合 17 / 财经 19 / 科技 0（页面按 `is_new` 置顶并标"更新"）
+
+**本次新增翻译**：56 条（已写入 `zh_rss.py`，二次 build 无 MISSING）
+
+**THEME**：
+`nvidia, jensen, huang, alice, affair, spy, espionage, anthropic, midterm, colom, mississippi, senate, hegseth, impeach, oversight, fed, inflation, cpi, tariff, oil, ipo`
+
+主线为英伟达黄仁勋董事会/间谍丑闻、密西西比参议院席位、赫格塞斯弹劾后续与国会监督、AI 投资与美联储加息预期。
+
+**输出**：`/home/newbbu/dailynew/dailynews/dailynews_20261112.html`（并更新 `index.html`）
+
+备注：Reuters 财经查询一次 502，综合查询正常，该媒体仍有 8 条入稿；`fetch_horizon.py` 无新增（晨间已采）。目录不是 git 仓库，未执行提交。
+[claude-code:unrecognized_model] {"model":"deepseek-flash[1m]","query_source":"sdk"}
+[claude-code:unrecognized_model] {"model":"glm-5.3[1m]","query_source":"auto_mode"}
+We're changing auto mode to no longer charge for classifier requests in Claude Code. However, this session isn't eligible because your requests go through token.sensenova.cn, which isn't compatible with this update. Nothing breaks: auto mode keeps working, and its classifier requests are billed as before. To fix it and access the new version of auto mode, ask your gateway to implement: https://code.claude.com/docs/en/auto-mode-classifier-billing
+日报已生成。
+
+## 本次汇总
+
+- **采集日**：2026-11-13（新闻日期 2026-11-12，前一日）
+- **条目数**：综合 50、财经 50、科技 14，合计 **114**（各类上限 50，原始采集 general 65 / business 55 / tech 14）
+- **新增翻译**：**126 条**（首轮 MISSING 126 → 补齐后重跑 missing 0）
+- **THEME 主题词**（4 条主线 + 通用词）：
+  - 英伟达/黄仁勋丑闻：`nvidia` `jensen` `huang` `alice` `affair` `spy` `espionage`
+  - 中期选举：`midterm` `senate` `democrat` `mississippi`
+  - 伊朗/油价：`iran` `oil` `strait`
+  - 乌克兰和谈：`ukraine` `moscow`
+  - 通用：`fed` `inflation` `cpi` `tariff` `ipo`
+- **输出**：
+  - `/home/newbbu/dailynew/dailynews/dailynews_20261113.html`
+  - `/home/newbbu/dailynew/dailynews/index.html`
+
+备注：`reuters`、`nikkei` 首次抓取各报一次 502，脚本重试后均成功；`/home/newbbu/dailynew` 不是 git 仓库，未执行提交。
+[claude-code:unrecognized_model] {"model":"sensenova-6.8-flash-lite","query_source":"sdk"}
+[claude-code:unrecognized_model] {"model":"glm-5.3[1m]","query_source":"auto_mode"}
+We're changing auto mode to no longer charge for classifier requests in Claude Code. However, this session isn't eligible because your requests go through token.sensenova.cn, which isn't compatible with this update. Nothing breaks: auto mode keeps working, and its classifier requests are billed as before. To fix it and access the new version of auto mode, ask your gateway to implement: https://code.claude.com/docs/en/auto-mode-classifier-billing
+API Error: 400 Inappropriate input/output rejected for security reasons
+[claude-code:unrecognized_model] {"model":"deepseek-flash[1m]","query_source":"sdk"}
+[claude-code:unrecognized_model] {"model":"glm-5.3[1m]","query_source":"auto_mode"}
+完成。日报已生成：`/home/newbbu/dailynew/dailynews/dailynews_20261114.html`（同时更新 `index.html`）。
+
+## 汇总
+
+| 项目 | 结果 |
+|---|---|
+| 采集日 | 2026-11-14（采集前一日 **2026-11-13** 新闻） |
+| 综合头条 | 50 条 |
+| 财经头条 | 50 条 |
+| 科技头条 | 13 条 |
+| 本次新增翻译 | **140 条**（写入 `zh_rss.py`，T 字典 959 → 1099） |
+| build 后 MISSING | 0 |
+
+**本次 THEME 主题词**
+- 主线：`nvidia / jensen / huang / alice / affair / spy / espionage / megaspeed / lutnick / bessent / kress`（黄仁勋辞职与间谍丑闻）
+- 主线：`microsoft / outage`（全球大宕机）
+- 主线：`faa / ground / flight / airline / drone`（全国航班停飞）
+- 主线：`anthropic`（IPO）
+- 保留核心词：`chip / export / semiconductor / ai / ipo / fed / inflation / cpi / tariff / iran / oil / strait / putin / xi / shenzhen / midterm / boebert`
+
+说明：
+- `fetch_rss.py` 中 nikkei 有一次查询返回 502，其余查询正常，最终 nikkei 仍采到 11 条。
+- 本目录不是 git 仓库，无法执行 `git add/commit`。
+[claude-code:unrecognized_model] {"model":"deepseek-flash[1m]","query_source":"sdk"}
+[claude-code:unrecognized_model] {"model":"glm-5.3[1m]","query_source":"auto_mode"}
+API Error: Request rejected (429) · token plan entitlement exhausted
+[claude-code:unrecognized_model] {"model":"deepseek-flash[1m]","query_source":"sdk"}
+API Error: Request rejected (429) · token plan entitlement exhausted
+[claude-code:unrecognized_model] {"model":"deepseek-flash[1m]","query_source":"sdk"}
+API Error: Request rejected (429) · token plan entitlement exhausted
+[claude-code:unrecognized_model] {"model":"deepseek-flash[1m]","query_source":"sdk"}
+API Error: Request rejected (429) · token plan entitlement exhausted

@@ -1,0 +1,2 @@
+0 7 * * * /home/newbbu/dailynew/news_fetch/cron_daily.sh morning
+0 12 * * * /home/newbbu/dailynew/news_fetch/cron_daily.sh noon

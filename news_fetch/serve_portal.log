@@ -1,0 +1,135 @@
+192.168.220.123 - - [10/Nov/2026 15:04:56] "GET /index.html HTTP/1.1" 200 -
+192.168.220.123 - - [10/Nov/2026 15:05:00] "GET /dailynews_20261110.html HTTP/1.1" 200 -
+192.168.220.123 - - [10/Nov/2026 15:20:39] "GET /dailynews_20261110.html HTTP/1.1" 304 -
+192.168.220.123 - - [10/Nov/2026 15:20:43] "GET /index.html HTTP/1.1" 200 -
+192.168.220.123 - - [11/Nov/2026 08:28:14] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [11/Nov/2026 08:28:14] code 404, message File not found
+192.168.220.123 - - [11/Nov/2026 08:28:14] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.220.123 - - [11/Nov/2026 08:28:17] "GET /dailynews_20261111.html HTTP/1.1" 200 -
+192.168.220.123 - - [11/Nov/2026 14:24:41] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [11/Nov/2026 14:24:43] "GET /dailynews_20261111.html HTTP/1.1" 200 -
+192.168.220.123 - - [12/Nov/2026 08:29:14] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [12/Nov/2026 08:29:15] code 404, message File not found
+192.168.220.123 - - [12/Nov/2026 08:29:15] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.220.123 - - [12/Nov/2026 08:29:21] "GET /dailynews_20261111.html HTTP/1.1" 200 -
+192.168.220.123 - - [12/Nov/2026 10:04:32] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [12/Nov/2026 10:04:32] code 404, message File not found
+192.168.220.123 - - [12/Nov/2026 10:04:32] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.220.123 - - [12/Nov/2026 10:04:33] "GET /dailynews_20261112.html HTTP/1.1" 200 -
+192.168.220.123 - - [12/Nov/2026 14:15:02] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [12/Nov/2026 14:15:02] code 404, message File not found
+192.168.220.123 - - [12/Nov/2026 14:15:02] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.220.123 - - [12/Nov/2026 14:15:04] "GET /dailynews_20261112.html HTTP/1.1" 200 -
+192.168.220.123 - - [13/Nov/2026 08:31:20] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [13/Nov/2026 08:31:21] code 404, message File not found
+192.168.220.123 - - [13/Nov/2026 08:31:21] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.220.123 - - [13/Nov/2026 08:31:22] "GET /dailynews_20261113.html HTTP/1.1" 200 -
+192.168.220.123 - - [13/Nov/2026 14:30:50] "GET / HTTP/1.1" 304 -
+192.168.220.123 - - [13/Nov/2026 14:30:52] "GET /dailynews_20261113.html HTTP/1.1" 304 -
+192.168.220.123 - - [13/Nov/2026 14:30:57] "GET /dailynews_20261113.html HTTP/1.1" 200 -
+192.168.220.123 - - [13/Nov/2026 14:48:43] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [13/Nov/2026 14:48:46] "GET /dailynews_20261113.html HTTP/1.1" 200 -
+192.168.220.123 - - [16/Nov/2026 08:53:06] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [16/Nov/2026 08:53:11] "GET /dailynews_20261114.html HTTP/1.1" 200 -
+192.168.220.123 - - [16/Nov/2026 09:16:59] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [16/Nov/2026 09:30:24] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [16/Nov/2026 09:30:25] "GET /dailynews_20261116.html HTTP/1.1" 200 -
+192.168.220.123 - - [16/Nov/2026 14:39:50] "GET / HTTP/1.1" 304 -
+192.168.220.123 - - [16/Nov/2026 14:39:53] "GET /dailynews_20261116.html HTTP/1.1" 304 -
+192.168.220.123 - - [17/Nov/2026 08:28:42] "GET / HTTP/1.1" 304 -
+192.168.220.123 - - [17/Nov/2026 08:28:48] "GET /dailynews_20261116.html HTTP/1.1" 304 -
+192.168.220.123 - - [17/Nov/2026 09:37:56] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [17/Nov/2026 09:37:56] code 404, message File not found
+192.168.220.123 - - [17/Nov/2026 09:37:56] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.220.123 - - [17/Nov/2026 09:37:57] "GET /dailynews_20261117.html HTTP/1.1" 200 -
+192.168.220.123 - - [17/Nov/2026 09:58:26] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [17/Nov/2026 09:58:47] "GET / HTTP/1.1" 304 -
+192.168.220.123 - - [17/Nov/2026 09:58:49] "GET /dailynews_20261117.html HTTP/1.1" 200 -
+192.168.220.123 - - [17/Nov/2026 11:12:30] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [17/Nov/2026 11:12:32] "GET /dailynews_20261117.html HTTP/1.1" 200 -
+192.168.220.123 - - [17/Nov/2026 11:29:31] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [17/Nov/2026 11:29:34] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [17/Nov/2026 14:11:09] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [17/Nov/2026 14:11:09] code 404, message File not found
+192.168.220.123 - - [17/Nov/2026 14:11:09] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.220.123 - - [17/Nov/2026 14:11:13] "GET / HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('192.168.220.123', 65474)
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/http/server.py", line 672, in __init__
+    super().__init__(*args, **kwargs)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/home/newbbu/dailynew/news_fetch/serve_portal.py", line 18, in handle
+    super().handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+----------------------------------------
+192.168.220.123 - - [17/Nov/2026 14:11:14] "GET /dailynews_20261117.html HTTP/1.1" 200 -
+192.168.220.123 - - [17/Nov/2026 14:32:14] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [17/Nov/2026 14:32:16] "GET /dailynews_20261114.html HTTP/1.1" 200 -
+192.168.220.123 - - [17/Nov/2026 14:32:40] "GET /dailynews_20261113.html HTTP/1.1" 200 -
+192.168.220.123 - - [17/Nov/2026 14:33:29] "GET /dailynews_20261112.html HTTP/1.1" 200 -
+192.168.220.123 - - [17/Nov/2026 14:34:01] "GET /dailynews_20261111.html HTTP/1.1" 200 -
+192.168.220.123 - - [18/Nov/2026 08:15:19] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [18/Nov/2026 08:15:19] code 404, message File not found
+192.168.220.123 - - [18/Nov/2026 08:15:19] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.220.123 - - [18/Nov/2026 08:15:21] "GET /dailynews_20261118.html HTTP/1.1" 200 -
+192.168.220.123 - - [18/Nov/2026 15:59:16] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [18/Nov/2026 15:59:19] "GET /dailynews_20261118.html HTTP/1.1" 200 -
+192.168.220.123 - - [18/Nov/2026 16:43:35] "GET / HTTP/1.1" 304 -
+192.168.220.123 - - [18/Nov/2026 16:43:37] "GET /dailynews_20261118.html HTTP/1.1" 304 -
+192.168.220.123 - - [18/Nov/2026 17:20:21] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [18/Nov/2026 17:20:22] "GET /dailynews_20261118.html HTTP/1.1" 200 -
+192.168.220.123 - - [19/Nov/2026 08:10:35] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [19/Nov/2026 08:10:36] code 404, message File not found
+192.168.220.123 - - [19/Nov/2026 08:10:36] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.220.123 - - [19/Nov/2026 08:10:37] "GET /dailynews_20261119.html HTTP/1.1" 200 -
+192.168.220.123 - - [19/Nov/2026 14:30:01] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [19/Nov/2026 14:30:02] "GET /dailynews_20261119.html HTTP/1.1" 200 -
+192.168.220.123 - - [20/Nov/2026 08:29:30] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [20/Nov/2026 08:29:31] "GET /dailynews_20261120.html HTTP/1.1" 200 -
+192.168.220.123 - - [20/Nov/2026 15:10:38] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [20/Nov/2026 15:10:39] "GET /dailynews_20261120.html HTTP/1.1" 200 -
+192.168.220.123 - - [23/Nov/2026 10:05:16] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [23/Nov/2026 10:05:20] "GET /dailynews_20261121.html HTTP/1.1" 200 -
+192.168.220.123 - - [23/Nov/2026 11:10:56] code 404, message File not found
+192.168.220.123 - - [23/Nov/2026 11:10:56] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.220.123 - - [23/Nov/2026 11:10:58] "GET /dailynews_20261122.html HTTP/1.1" 200 -
+192.168.220.123 - - [23/Nov/2026 11:19:36] "GET /dailynews_20261123.html HTTP/1.1" 200 -
+192.168.220.123 - - [23/Nov/2026 14:24:42] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [23/Nov/2026 14:24:43] "GET /dailynews_20261123.html HTTP/1.1" 200 -
+192.168.220.123 - - [24/Nov/2026 08:38:43] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [24/Nov/2026 08:38:44] "GET /dailynews_20261124.html HTTP/1.1" 200 -
+192.168.220.123 - - [24/Nov/2026 15:49:05] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [24/Nov/2026 15:49:06] "GET /dailynews_20261124.html HTTP/1.1" 200 -
+192.168.220.123 - - [25/Nov/2026 08:26:05] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [25/Nov/2026 08:26:06] code 404, message File not found
+192.168.220.123 - - [25/Nov/2026 08:26:06] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.220.123 - - [25/Nov/2026 08:26:07] "GET /dailynews_20261125.html HTTP/1.1" 200 -
+192.168.220.123 - - [25/Nov/2026 14:19:38] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [25/Nov/2026 14:19:40] "GET /dailynews_20261125.html HTTP/1.1" 200 -
+192.168.220.123 - - [25/Nov/2026 14:19:40] code 404, message File not found
+192.168.220.123 - - [25/Nov/2026 14:19:40] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.220.123 - - [26/Nov/2026 08:31:48] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [26/Nov/2026 08:31:50] "GET /dailynews_20261125.html HTTP/1.1" 200 -
+192.168.220.123 - - [26/Nov/2026 08:31:54] "GET /dailynews_20261126.html HTTP/1.1" 200 -
+192.168.220.123 - - [26/Nov/2026 15:33:52] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [26/Nov/2026 15:33:54] "GET /dailynews_20261126.html HTTP/1.1" 200 -
+192.168.220.123 - - [27/Nov/2026 08:40:07] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [27/Nov/2026 08:40:07] code 404, message File not found
+192.168.220.123 - - [27/Nov/2026 08:40:07] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.220.123 - - [27/Nov/2026 08:40:09] "GET /dailynews_20261127.html HTTP/1.1" 200 -
+192.168.220.123 - - [27/Nov/2026 15:00:24] "GET / HTTP/1.1" 200 -
+192.168.220.123 - - [27/Nov/2026 15:00:26] "GET /dailynews_20261127.html HTTP/1.1" 200 -

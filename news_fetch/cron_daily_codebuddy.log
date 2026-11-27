@@ -1,0 +1,805 @@
+采集流程在**步骤 3（fetch_horizon.py）遇到错误**，按你的要求说明并停止，不再继续 build / 生成日报。
+
+## 错误说明
+
+**步骤 2 — fetch_rss.py --merge**（已完成，非致命）
+- `nbc FETCH ERROR HTTP Error 502: Bad Gateway`：NBC 的其中一次财经查询返回 502。脚本捕获后继续，NBC 仍从综合查询采到 9 条。全量完成，退出码 0，共采集 132 条。
+
+**步骤 3 — fetch_horizon.py**（致命，已停止）
+- `cnbc FETCH ERROR <urlopen error [Errno 101] Network is unreachable>`：`search.cnbc.com` 无法路由，CNBC 源**一条都没采到**。
+- 这是本步骤明确要求的核心来源（"直连 CNBC 财经与科技博客 RSS"），缺失会直接导致财经板块漏掉 CNBC 头条，因此按"fetch 报错即停止"处理。
+- 同批次 simonw（+5）、ghtrend（+15）成功，共并入 20 条；其他源（vllm/semia）本日无匹配。CNBC 的失败是目标主机不可达，而非整体网络中断。
+
+## 当前状态
+- `headlines_clean.json` 已被写入：132（RSS）+ 20（Horizon）= 152 条，不含 CNBC。
+- 尚未运行 build / gen_headlines，`../dailynews/` 里的日报 HTML 仍是上一次的版本，未被覆盖。
+
+## 待你确认
+CNBC 端点恢复（或允许跳过 CNBC、用现有 152 条继续）后，我可以接着执行步骤 4-9：识别主题、翻译 MISSING、生成日报并汇总。是否重试 CNBC 或在不包含 CNBC 的情况下继续？
+===== 续跑步骤3-9 开始 2026-11-16 09:18:53 =====
+全部步骤（3-9）完成。汇总报告如下：
+
+## 每日头条日报 · 续跑完成
+
+**本次采集日**：2026-11-16（新闻内容日 2026-11-15）
+
+**步骤3 — CNBC**：本次 `fetch_horizon.py` 直连 CNBC 成功，并入 1 条财经头条（Lutnick 涉英伟达间谍案）。策略已按要求调整为"记录失败并继续"，本轮未触发中断；其余直连源（simonw/ghtrend/vllm/semia）无新增。
+
+**各板块条数**（build 后 CAP 上限内）：
+| 板块 | 条数 |
+|---|---|
+| 综合 | 50 |
+| 财经 | 50 |
+| 科技 | 20 |
+| **合计** | **120** |
+
+**本次新增翻译**：148 条（全部 MISSING 已补齐，最终 build `missing 0`）。其中新华社源外，涵盖 WSJ/FT/Reuters/Bloomberg/Nikkei/Yomiuri/SCMP/NYT/CNN/NBC 及科技博客源。
+
+**本次 THEME 主题词**（4 条当日主线，替换了旧词 affair/kress/shenzhen/trilateral/apec/boebert 等，保留通用核心词）：
+1. 英伟达芯片丑闻与黄仁勋帅位之争：`nvidia, jensen, huang, bessent, lutnick, alice, megaspeed, chip, semiconductor, export, spy, espionage, smuggling, sk hynix, taipei`
+2. 美国 FAA 全国停飞与空管危机：`faa, ground, flight, airline, air traffic, airspace, duffy`
+3. Anthropic / IPO 与 AI 股票热：`anthropic, ipo, spacex, ai`
+4. 日本经济萎缩与亚洲货币政策：`gdp, recession, takaichi, yen, reserve requirement, foreign reserve, central bank`
+- 通用核心词保留：`fed, inflation, cpi, tariff, iran, oil, strait, putin, xi, vance, midterm, outage, drone, microsoft`
+
+**输出路径**：
+- 日报：`/home/newbbu/dailynew/dailynews/dailynews_20261116.html`（120 篇文章，三板块齐全，1 条"更新"徽标）
+- 门户索引：`/home/newbbu/dailynew/dailynews/index.html`（已重建）
+
+build 与 gen 均无致命错误，流程正常结束。
+502 Socket is closed (target: https://www.codebuddy.ai) (01a1e6f6a7dd74bfb593fc0670c04340/01a1e6f3-0ab1-7fbe-869f-a5f2b1a04d68)
+502 Socket is closed (target: https://www.codebuddy.ai) (01a1e6fdf2a170fe944ccea90e434635/01a1e6f9-2d68-7860-8786-b62dc37afae9)
+===== 流水线开始 2026-11-17 09:52:17 mode=noon =====
+----- [阶段:collect] 会话启动 2026-11-17 09:52:17 -----
+502 Socket is closed (target: https://www.codebuddy.ai) (01a1e738909d72e498f6a9649c1c6ce4/01a1e734-8078-7f2d-baec-36827f313c40)
+----- [阶段:collect] 会话结束 2026-11-17 09:57:54 rc=0 -----
+===== 翻译第 1 批开始，剩余 39 条 2026-11-17 09:57:54 =====
+----- [阶段:translate#1] 会话启动 2026-11-17 09:57:54 -----
+502 Socket is closed (target: https://www.codebuddy.ai) (01a1e73a526d7d6dbfa6dd46b1010130/01a1e739-a4b1-7c61-83f0-e56f8e261fc3)
+----- [阶段:translate#1] 会话结束 2026-11-17 09:59:58 rc=0 -----
+===== 翻译第 1 批结束，剩余 39 条 2026-11-17 09:59:58 =====
+第 1 批无进展，重试一次 2026-11-17 09:59:58
+----- [阶段:translate#1R] 会话启动 2026-11-17 09:59:58 -----
+502 Socket is closed (target: https://www.codebuddy.ai) (01a1e73bb2df7746bdce3453af894518/01a1e73b-89e9-7b63-9e08-492f3c209049)
+----- [阶段:translate#1R] 会话结束 2026-11-17 10:01:32 rc=0 -----
+第 1 批重试仍无进展，停止 2026-11-17 10:01:32
+----- [阶段:finalize] 会话启动 2026-11-17 10:01:32 -----
+按流程要求停止。
+
+`MISSING_TOTAL=39`（退出码 0，命令本身执行成功），不为 0 —— 仍有 **39 条缺失**。
+
+根据步骤 2 的规定，我不会继续执行 `verify`，也不会生成残缺日报。需要先补齐这 39 条后再重跑本流程。
+----- [阶段:finalize] 会话结束 2026-11-17 10:02:18 rc=0 -----
+===== 流水线结束 2026-11-17 10:02:18 mode=noon =====
+===== 流水线开始 2026-11-17 10:46:09 mode=noon =====
+----- [阶段:collect] 会话启动 2026-11-17 10:46:09 -----
+===== 流水线开始 2026-11-17 11:04:39 mode=noon =====
+----- [阶段:collect] 机械采集开始 2026-11-17 11:04:39 -----
+  [机械] fetch_rss 开始 11:04:39
+wsj prev-day 20 general 6 business 14
+ft prev-day 10 general 5 business 5
+reuters prev-day 22 general 8 business 14
+bloomberg prev-day 18 general 8 business 10
+nikkei prev-day 22 general 4 business 18
+asahi prev-day 7 general 4 business 3
+yomiuri prev-day 15 general 10 business 5
+scmp prev-day 15 general 10 business 5
+nyt prev-day 20 general 11 business 9
+cnn prev-day 14 general 9 business 5
+nbc FETCH ERROR HTTP Error 502: Bad Gateway
+nbc prev-day 9 general 8 business 1
+total 270
+  [机械] fetch_rss 结束 rc=0 11:05:06
+  [机械] fetch_horizon 开始 11:05:06
+cnbc added 0
+simonw added 0
+vllm added 0
+ghtrend added 0
+semia added 0
+horizon total added 0 refresh True
+horizon fetch OK: 5/5 sources ok
+  [机械] fetch_horizon 结束 rc=0 11:05:18
+----- [阶段:theme] 会话启动 2026-11-17 11:05:18 -----
+选定四条主线：特朗普亚洲行与中美俄 APEC 峰会、英伟达黄仁勋丑闻与 AI 芯片出口管制、美国科技系统连锁故障、AI 泡沫与市场抛售（另保留一组通用核心词）。
+----- [阶段:theme] 会话结束 2026-11-17 11:05:47 rc=0 -----
+  [机械] set-theme 开始 11:05:47
+SET_THEME=62
+  [机械] set-theme 结束 rc=0 11:05:47
+  [机械] build_headlines 开始 11:05:47
+general 50 {'wsj': 7, 'reuters': 7, 'bloomberg': 3, 'ft': 2, 'nikkei': 1, 'asahi': 4, 'yomiuri': 11, 'scmp': 9, 'nyt': 4, 'cnn': 1, 'nbc': 1}
+business 50 {'wsj': 12, 'ft': 2, 'reuters': 5, 'bloomberg': 4, 'nikkei': 11, 'yomiuri': 1, 'scmp': 5, 'nyt': 6, 'cnn': 1, 'nbc': 1, 'cnbc': 1, 'asahi': 1}
+tech 13 {'ghtrend': 12, 'simonw': 1}
+MISSING zh:
+   ('wsj', 'general', 'https://www.wsj.com/world/china/trumps-advisers-are-at-war-over-china-ahead-of-xi-summit-90995398')
+   ('wsj', 'general', 'https://www.wsj.com/world/china/alice-huangs-husband-built-a-data-center-empire-backed-by-the-chinese-state-78389c9a')
+   ('wsj', 'general', 'https://www.wsj.com/politics/elections/republicans-texas-election-loss-a844b53f')
+   ('ft', 'general', 'https://www.ft.com/content/c639584e-16a2-49d9-bb9b-74105fa88c8b')
+   ('ft', 'general', 'https://www.ft.com/content/e1c496f3-dd30-4f1b-b3c7-30be57d3406d')
+   ('ft', 'general', 'https://www.ft.com/content/e31d0744-3740-42ad-8615-fe2b0a99855f')
+   ('ft', 'general', 'https://www.ft.com/content/1e18af77-d434-4871-81cc-b0e74a0e97bd?syn-25a6b1a6=1')
+   ('reuters', 'general', 'https://www.reuters.com/world/china/trump-kick-off-asia-trip-with-quad-talks-manila-ahead-china-visit-2026-11-17/')
+   ('reuters', 'general', 'https://www.reuters.com/world/trump-says-he-might-meet-with-north-koreas-kim-jong-un-china-2026-11-16/')
+   ('reuters', 'general', 'https://www.reuters.com/world/china/spy-scandal-midterm-defeat-heat-up-trumps-asia-visit-2026-11-16/')
+   ('reuters', 'general', 'https://www.reuters.com/world/china/china-says-xi-putin-trump-meeting-has-groundbreaking-significance-2026-11-16/')
+   ('bloomberg', 'general', 'https://www.bloomberg.com/news/articles/2026-11-17/foreign-funds-bought-most-china-bonds-since-may-on-haven-appeal')
+   ('bloomberg', 'general', 'https://www.bloomberg.com/news/articles/2026-11-17/rba-raised-rates-as-price-risks-remained-to-upside-minutes-show')
+   ('bloomberg', 'general', 'https://www.bloomberg.com/news/articles/2026-11-17/failed-chain-david-jones-owes-creditors-at-least-a-459-million')
+   ('bloomberg', 'general', 'https://www.bloomberg.com/news/articles/2026-11-17/new-world-is-just-1-of-henry-cheng-s-27-billion-fortune')
+   ('bloomberg', 'general', 'https://www.bloomberg.com/news/articles/2026-11-16/ukraine-hits-crimean-bridge-in-record-drone-strike-on-russia')
+   ('bloomberg', 'general', 'https://www.bloomberg.com/news/articles/2026-11-17/new-zealand-sees-best-quarterly-population-gain-in-two-years')
+   ('nikkei', 'general', 'https://asia.nikkei.com/politics/international-relations/apec-live-xi-jinping-to-open-ceo-summit-ahead-of-gathering-with-trump-putin')
+   ('nikkei', 'general', 'https://asia.nikkei.com/politics/taiwan-elections-enter-home-stretch-as-parties-fight-for-heartlands')
+   ('asahi', 'general', 'https://www.asahi.com/ajw/articles/17056250')
+   ('asahi', 'general', 'https://www.asahi.com/ajw/articles/17056236')
+   ('yomiuri', 'general', 'https://japannews.yomiuri.co.jp/news-services/reuters/20261117-359278/')
+   ('yomiuri', 'general', 'https://japannews.yomiuri.co.jp/news-services/ap/20261117-359288/')
+   ('yomiuri', 'general', 'https://japannews.yomiuri.co.jp/news-services/ap/20261117-359285/')
+   ('yomiuri', 'general', 'https://japannews.yomiuri.co.jp/news-services/ap/20261117-359270/')
+   ('yomiuri', 'general', 'https://japannews.yomiuri.co.jp/news-services/ap/20261117-359276/')
+   ('scmp', 'general', 'https://www.scmp.com/magazines/style/people/icons-influencers/article/3374603/meet-fitness-expert-jillian-michaels-who-voted-donald-trump-and-stands-it')
+   ('scmp', 'general', 'https://www.scmp.com/week-asia/economics/article/3374665/singapore-seeks-us-talks-ai-chip-export-rules-amid-nvidia-fallout-megaspeed-probe?module=latest&pgtype=homepage')
+   ('scmp', 'general', 'https://www.scmp.com/news/china/diplomacy/article/3374513/nvidia-scandal-ai-anger-beijings-mockery-7-us-china-relations-reads')
+   ('scmp', 'general', 'https://www.scmp.com/news/world/middle-east/article/3374663/third-us-aircraft-carrier-reaches-middle-east-trump-weighs-iran-options?module=top_story&pgtype=section')
+   ('scmp', 'general', 'https://www.scmp.com/news/people-culture/trending-china/article/3374660/funeral-obsessed-chinese-boy-makes-mini-coffins-stages-mock-services-dad-amusing-internet')
+   ('nyt', 'general', 'https://www.nytimes.com/2026/11/16/science/1998-ky26-asteroid-comet.html')
+   ('nyt', 'general', 'https://www.nytimes.com/2026/11/16/us/sea-turtles-california.html')
+   ('nyt', 'general', 'https://www.nytimes.com/2026/11/16/us/politics/democrats-state-government-control-priorities.html')
+   ('nyt', 'general', 'https://www.nytimes.com/2026/11/16/us/politics/trump-china-ai-chip-policy.html')
+   ('nyt', 'general', 'https://www.nytimes.com/2026/11/16/us/jeffrey-epstein-autopsy-michael-freeman.html')
+   ('nyt', 'general', 'https://www.nytimes.com/2026/11/16/world/american-global-health-aid-isnt-dead-its-changing.html')
+   ('nyt', 'general', 'https://www.nytimes.com/athletic/7779830/2026/11/16/pochettino-manchester-united-usmnt-soccer-weekender/')
+   ('cnn', 'general', 'https://www.cnn.com/travel/nonalcoholic-drink-booze-wine-hnk-spc')
+   ('cnn', 'general', 'https://www.cnn.com/2026/11/16/politics/video/intelligence-committee-member-reacts-to-cnn-report-iran-could-use-dirty-bomb-in-dc-the-lead-jake-tapper')
+   ('nbc', 'general', 'https://www.nbcnews.com/world/europe/5-european-countries-aim-send-rejected-asylum-seekers-center-rwanda-rcna609731')
+   ('nbc', 'general', 'https://www.nbcnews.com/politics/congress/us-attorney-warns-sen-elizabeth-warren-investigating-trump-associates-rcna609532')
+   ('nbc', 'general', 'https://www.nbcnews.com/health/health-news/100-pregnant-women-confirmed-measles-new-report-finds-rcna609710')
+   ('nbc', 'general', 'https://www.nbcnews.com/politics/justice-department/trump-official-warned-politicians-speech-says-s-looking-democrats-rcna609605')
+   ('wsj', 'business', 'https://www.wsj.com/business/airlines/faa-groundstop-cost-7a7e22c3')
+   ('wsj', 'business', 'https://www.wsj.com/business/nvidia-board-warned-of-irreplaceable-talent-loss-in-employee-letter-b9783b1e?mod=business_lead_story')
+   ('ft', 'business', 'https://www.ft.com/content/eb23144a-215a-46cd-b14d-67c9afad8faf')
+   ('ft', 'business', 'https://markets.ft.com/data/funds/tearsheet/summary?s=LU1894109211:HKD')
+   ('ft', 'business', 'https://www.ft.com/content/32fbce84-6361-4e60-851a-e0cdac9a5ae7?syn-25a6b1a6=1')
+   ('reuters', 'business', 'https://www.reuters.com/world/china/global-markets-global-markets-2026-11-17/')
+   ('reuters', 'business', 'https://www.reuters.com/business/energy/oil-slips-supply-surplus-outlook-despite-gulf-tensions-2026-11-17/')
+   ('reuters', 'business', 'https://www.reuters.com/business/four-us-activist-hedge-funds-exit-dicks-sporting-goods-third-quarter-amid-profit-2026-11-17/')
+   ('reuters', 'business', 'https://www.reuters.com/business/energy/japan-propose-asia-oil-security-task-force-azec-summit-media-reports-2026-11-17/')
+   ('reuters', 'business', 'https://www.reuters.com/world/doordash-instacart-merger-be-reviewed-by-doj-sources-say-2026-11-16/')
+   ('reuters', 'business', 'https://www.reuters.com/legal/transactional/silicon-valley-leaders-back-call-jensen-huangs-return-nvidia-2026-11-16/')
+   ('bloomberg', 'business', 'https://www.bloomberg.com/news/articles/2026-11-17/samuel-sekuritas-denies-it-pumped-stock-took-part-in-msci-trade')
+   ('bloomberg', 'business', 'https://www.bloomberg.com/news/articles/2026-11-17/new-zealand-inflation-expectations-remain-anchored-above-2')
+   ('nikkei', 'business', 'https://asia.nikkei.com/business/technology/artificial-intelligence/us-moves-to-curb-china-s-remote-access-to-ai-chips-after-nvidia-scandal')
+   ('nikkei', 'business', 'https://asia.nikkei.com/business/markets/indian-stocks-stage-rapid-rebound-after-us-midterms')
+   ('nikkei', 'business', 'https://asia.nikkei.com/business/media-entertainment/japan-s-babymetal-and-lisa-nominated-for-new-asian-pop-grammy')
+   ('nikkei', 'business', 'https://www.nikkei.com/article/DGXZQOUA171O00X11C26A1000000/')
+   ('nikkei', 'business', 'https://www.nikkei.com/article/DGXZQOUD1711E0X11C26A1000000/')
+   ('nikkei', 'business', 'https://www.nikkei.com/article/DGXZQOFL170WB0X11C26A1000000/')
+   ('nikkei', 'business', 'https://www.nikkei.com/article/DGXZQOCC1356L0T11C26A1000000/')
+   ('asahi', 'business', 'https://www.asahi.com/ajw/articles/17056252')
+   ('asahi', 'business', 'https://www.asahi.com/articles/ASVCJ43ZXVCJUTFK00XM.html')
+   ('yomiuri', 'business', 'https://japannews.yomiuri.co.jp/news-services/ap/20261117-359273/')
+   ('yomiuri', 'business', 'https://www.yomiuri.co.jp/local/nagano/feature/CO060192/20261117-GYTAT00008/')
+   ('yomiuri', 'business', 'https://www.yomiuri.co.jp/politics/20261116-GYT1T00290/')
+   ('scmp', 'business', 'https://www.scmp.com/presented/business/topics/redefining-hong-kong-next-generation-wealth/article/3374112/hk4families-art-legacy')
+   ('scmp', 'business', 'https://www.scmp.com/news/us/diplomacy/article/3374662/us-prosecutors-make-final-case-against-huawei-theft-fraud-trial')
+total 113 missing 71
+  [机械] build_headlines 结束 rc=0 11:05:47
+  [机械] missing(export) 开始 11:05:47
+MISSING_TOTAL=71
+BATCH_SIZE=40
+BATCH_FILE=missing_batch.json
+  [机械] missing(export) 结束 rc=0 11:05:47
+----- [阶段:collect] 机械采集结束 2026-11-17 11:05:47 -----
+===== 翻译第 1 批开始，剩余 71 条 2026-11-17 11:05:48 =====
+----- [阶段:translate#1] 会话启动 2026-11-17 11:05:48 -----
+完成。
+
+- 本批翻译条数：**40**（missing_batch.json 40 条全部覆盖，无遗漏、无多余）
+- 合并结果：`APPLIED=40 SKIPPED=0`，退出码 0
+- 剩余 MISSING_TOTAL：**31**（已导出为下一批 missing_batch.json，退出码 0）
+
+两次 Python 命令退出码均为 0，无失败。
+----- [阶段:translate#1] 会话结束 2026-11-17 11:09:01 rc=0 -----
+===== 翻译第 1 批结束，剩余 31 条 2026-11-17 11:09:01 =====
+===== 翻译第 2 批开始，剩余 31 条 2026-11-17 11:09:01 =====
+----- [阶段:translate#2] 会话启动 2026-11-17 11:09:01 -----
+本批处理完成。
+
+- **本批翻译条数**：31 条（NBC/WsJ/FT/Reuters/Bloomberg/Nikkei/Asahi/Yomiuri/SCMP，含日文标题一并译为中文），已全部写入 `translations.json` 并 `apply` 成功（`APPLIED=31 SKIPPED=0`，退出码 0）
+- **剩余 MISSING_TOTAL**：`0`（`missing` 命令输出 `MISSING_TOTAL=0`，退出码 0）——已无待译条目
+
+两条 python3 命令退出码均为 0，无失败。
+----- [阶段:translate#2] 会话结束 2026-11-17 11:10:43 rc=0 -----
+===== 翻译第 2 批结束，剩余 0 条 2026-11-17 11:10:43 =====
+翻译完成：无剩余 MISSING 2026-11-17 11:10:43
+----- [阶段:finalize] 机械校验+生成开始 2026-11-17 11:10:43 -----
+  [机械] verify(build+gen) 开始 11:10:43
+general 50 {'wsj': 6, 'ft': 2, 'reuters': 9, 'bloomberg': 4, 'nikkei': 3, 'yomiuri': 10, 'nyt': 2, 'asahi': 3, 'scmp': 9, 'cnn': 1, 'nbc': 1}
+business 50 {'wsj': 8, 'ft': 3, 'reuters': 5, 'nikkei': 14, 'asahi': 1, 'yomiuri': 2, 'bloomberg': 4, 'scmp': 5, 'nyt': 5, 'cnn': 1, 'nbc': 1, 'cnbc': 1}
+tech 13 {'ghtrend': 12, 'simonw': 1}
+total 113 missing 0
+written: ../dailynews/dailynews_20261117.html
+written: ../dailynews/index.html
+VERIFY=OK
+  [机械] verify(build+gen) 结束 rc=0 11:10:43
+----- [阶段:finalize] 机械校验+生成结束 2026-11-17 11:10:43 -----
+----- [阶段:summary] 会话启动 2026-11-17 11:10:43 -----
+采集日期 2026-11-17，综合 50 条、财经 50 条、科技 13 条，日报输出路径 `../dailynews/dailynews_20261117.html`。
+----- [阶段:summary] 会话结束 2026-11-17 11:10:58 rc=0 -----
+===== 流水线结束 2026-11-17 11:10:58 mode=noon =====
+===== 流水线开始 2026-11-17 11:12:20 mode=noon =====
+----- [阶段:collect] 机械采集开始 2026-11-17 11:12:20 -----
+  [机械] fetch_rss 开始 11:12:20
+wsj prev-day 20 general 6 business 14
+ft prev-day 10 general 5 business 5
+reuters prev-day 22 general 8 business 14
+bloomberg prev-day 18 general 8 business 10
+nikkei prev-day 22 general 4 business 18
+asahi prev-day 7 general 4 business 3
+yomiuri prev-day 15 general 10 business 5
+scmp prev-day 15 general 10 business 5
+nyt prev-day 19 general 10 business 9
+cnn prev-day 13 general 8 business 5
+nbc prev-day 11 general 4 business 7
+total 274
+  [机械] fetch_rss 结束 rc=0 11:12:49
+  [机械] fetch_horizon 开始 11:12:49
+cnbc added 0
+simonw added 0
+vllm added 0
+ghtrend added 0
+semia added 0
+horizon total added 0 refresh True
+horizon fetch OK: 5/5 sources ok
+  [机械] fetch_horizon 结束 rc=0 11:13:18
+----- [阶段:theme] 会话启动 2026-11-17 11:13:18 -----
+选定 4 条主线主题（保留晨间框架并补入上午新头条）：特朗普亚洲行/中美俄 APEC 峰会、英伟达与黄仁勋芯片出口管制风波、美国金融航空系统连锁宕机、AI 泡沫与股市抛售（含 Anthropic IPO）。
+----- [阶段:theme] 会话结束 2026-11-17 11:14:38 rc=0 -----
+  [机械] set-theme 开始 11:14:38
+SET_THEME=80
+  [机械] set-theme 结束 rc=0 11:14:39
+  [机械] build_headlines 开始 11:14:39
+general 50 {'wsj': 6, 'ft': 2, 'reuters': 8, 'bloomberg': 4, 'nikkei': 3, 'asahi': 3, 'yomiuri': 10, 'scmp': 9, 'nyt': 3, 'cnn': 1, 'nbc': 1}
+business 50 {'wsj': 11, 'ft': 3, 'reuters': 6, 'bloomberg': 4, 'nikkei': 12, 'asahi': 1, 'yomiuri': 2, 'scmp': 3, 'nyt': 5, 'cnn': 1, 'nbc': 1, 'cnbc': 1}
+tech 13 {'ghtrend': 12, 'simonw': 1}
+MISSING zh:
+   ('scmp', 'general', 'https://www.scmp.com/news/china/science/article/3374569/china-team-produces-endless-energy-lotus-stems-water-evaporation-power')
+   ('wsj', 'business', 'https://www.wsj.com/business/put-downs-parties-and-a-royal-family-the-culture-inside-jensen-huangs-nvidia-6a872194')
+   ('wsj', 'business', 'https://www.wsj.com/business/nvidia-board-warned-of-irreplaceable-talent-loss-in-employee-letter-b9783b1e')
+total 113 missing 3
+  [机械] build_headlines 结束 rc=0 11:14:39
+  [机械] missing(export) 开始 11:14:39
+MISSING_TOTAL=3
+BATCH_SIZE=3
+BATCH_FILE=missing_batch.json
+  [机械] missing(export) 结束 rc=0 11:14:39
+----- [阶段:collect] 机械采集结束 2026-11-17 11:14:39 -----
+===== 翻译第 1 批开始，剩余 3 条 2026-11-17 11:14:39 =====
+----- [阶段:translate#1] 会话启动 2026-11-17 11:14:39 -----
+完成。
+
+- 本批翻译条数：**3 条**（scmp 1 条 + wsj 2 条），全部写入 `translations.json` 并合并成功（`APPLIED=3 SKIPPED=31`，退出码 0）
+- 剩余 **MISSING_TOTAL=0**（`BATCH_SIZE=0`，退出码 0）
+
+专有名词保持一致：Jensen Huang=黄仁勋，Nvidia=英伟达。注意新批中英伟达董事会那条 URL 无查询参数，与已有带 `?mod=business_lead_story` 的条目是不同 key，已作为独立条目保留。
+----- [阶段:translate#1] 会话结束 2026-11-17 11:15:40 rc=0 -----
+===== 翻译第 1 批结束，剩余 0 条 2026-11-17 11:15:40 =====
+翻译完成：无剩余 MISSING 2026-11-17 11:15:40
+----- [阶段:finalize] 机械校验+生成开始 2026-11-17 11:15:40 -----
+  [机械] verify(build+gen) 开始 11:15:40
+general 50 {'scmp': 10, 'wsj': 6, 'ft': 2, 'reuters': 8, 'bloomberg': 4, 'nikkei': 3, 'asahi': 3, 'yomiuri': 10, 'nyt': 2, 'cnn': 1, 'nbc': 1}
+business 50 {'wsj': 13, 'ft': 3, 'reuters': 6, 'bloomberg': 4, 'nikkei': 10, 'asahi': 1, 'yomiuri': 2, 'scmp': 3, 'nyt': 5, 'cnn': 1, 'nbc': 1, 'cnbc': 1}
+tech 13 {'ghtrend': 12, 'simonw': 1}
+total 113 missing 0
+written: ../dailynews/dailynews_20261117.html
+written: ../dailynews/index.html
+VERIFY=OK
+  [机械] verify(build+gen) 结束 rc=0 11:15:40
+----- [阶段:finalize] 机械校验+生成结束 2026-11-17 11:15:40 -----
+----- [阶段:summary] 会话启动 2026-11-17 11:15:40 -----
+采集日期 2026-11-17，综合 50 条、财经 50 条、科技 13 条，日报输出路径 `../dailynews/dailynews_20261117.html`。
+----- [阶段:summary] 会话结束 2026-11-17 11:16:10 rc=0 -----
+===== 流水线结束 2026-11-17 11:16:10 mode=noon =====
+===== 流水线开始 2026-11-17 12:00:01 mode=noon =====
+----- [阶段:collect] 机械采集开始 2026-11-17 12:00:01 -----
+  [机械] fetch_rss 开始 12:00:01
+wsj prev-day 19 general 5 business 14
+ft prev-day 9 general 5 business 4
+reuters prev-day 22 general 8 business 14
+bloomberg prev-day 19 general 8 business 11
+nikkei prev-day 22 general 5 business 17
+asahi prev-day 8 general 4 business 4
+yomiuri prev-day 15 general 10 business 5
+scmp prev-day 17 general 11 business 6
+nyt prev-day 20 general 11 business 9
+cnn prev-day 14 general 9 business 5
+nbc FETCH ERROR HTTP Error 502: Bad Gateway
+nbc prev-day 9 general 8 business 1
+total 298
+  [机械] fetch_rss 结束 rc=0 12:00:36
+  [机械] fetch_horizon 开始 12:00:36
+cnbc added 0
+simonw added 0
+vllm added 0
+ghtrend added 0
+semia added 0
+horizon total added 0 refresh True
+horizon fetch OK: 5/5 sources ok
+  [机械] fetch_horizon 结束 rc=0 12:00:51
+----- [阶段:theme] 会话启动 2026-11-17 12:00:51 -----
+已刷新：保留通用核心词组及晨间四条主线（特朗普亚洲行/中美俄APEC峰会、英伟达黄仁勋风波与对华AI芯片管制、FAA/Chase/微软等系统宕机、AI股市抛售），并补入中期选举、间谍门、Nvidia董事会、消费者银行故障、Fed/保险资金等上午新头条关键词。
+----- [阶段:theme] 会话结束 2026-11-17 12:01:47 rc=0 -----
+  [机械] set-theme 开始 12:01:47
+SET_THEME=112
+  [机械] set-theme 结束 rc=0 12:01:47
+  [机械] build_headlines 开始 12:01:47
+general 50 {'wsj': 7, 'ft': 3, 'reuters': 8, 'bloomberg': 8, 'nikkei': 3, 'asahi': 1, 'yomiuri': 10, 'scmp': 5, 'nyt': 3, 'cnn': 1, 'nbc': 1}
+business 50 {'wsj': 16, 'ft': 4, 'reuters': 11, 'bloomberg': 5, 'nikkei': 7, 'asahi': 1, 'yomiuri': 1, 'scmp': 1, 'nyt': 1, 'cnn': 1, 'nbc': 1, 'cnbc': 1}
+tech 13 {'ghtrend': 12, 'simonw': 1}
+MISSING zh:
+   ('reuters', 'general', 'https://www.reuters.com/world/china/china-taps-us-ai-models-train-homegrown-rivals-chip-curbs-bite-2026-11-17/')
+   ('reuters', 'general', 'https://www.reuters.com/world/china/trump-says-he-would-not-mind-huang-being-reinstated-nvidia-ceo-2026-11-16/')
+   ('reuters', 'general', 'https://www.reuters.com/legal/transactional/nvidias-ai-financing-machine-may-survive-huang-with-less-risk-appetite-2026-11-16/')
+   ('reuters', 'general', 'https://www.reuters.com/legal/litigation/retailer-david-jones-owes-least-300-million-creditors-administrators-say-2026-11-17/')
+   ('nikkei', 'general', 'https://comemo.nikkei.com/n/nbe5b3ae2178d?hl=en')
+   ('asahi', 'general', 'https://www.asahi.com/ajw/articles/17056254')
+   ('asahi', 'general', 'https://www.asahi.com/ajw/articles/17056246')
+   ('scmp', 'general', 'https://www.scmp.com/week-asia/politics/article/3374671/royal-row-claims-malaysian-chief-minister-umno-hunts-successor')
+   ('scmp', 'general', 'https://www.scmp.com/news/china/science/article/3374569/china-team-produces-endless-energy-lotus-stems-water-evaporation-power?module=top_story&pgtype=section')
+   ('scmp', 'general', 'https://www.scmp.com/tech/article/3374639/us-tightens-ai-chip-export-curbs-close-chinas-overseas-data-centre-loophole?module=latest&pgtype=homepage')
+   ('scmp', 'general', 'https://www.scmp.com/news/china/science/article/3374591/40-chinese-spaceplanes-could-hit-any-target-earth-minutes-study')
+   ('nyt', 'general', 'https://www.nytimes.com/2026/11/16/us/politics/supreme-court-alito.html')
+   ('nyt', 'general', 'https://www.nytimes.com/2026/11/16/theater/the-fantasticks-review-broadway.html')
+   ('nyt', 'general', 'https://www.nytimes.com/2026/11/16/crosswords/daily-puzzle-2026-11-17.html')
+   ('nbc', 'general', 'https://www.nbcnews.com/politics/jd-vance/vance-says-no-daylight-trump-iran-war-rcna609681')
+   ('nbc', 'general', 'https://www.nbcnews.com/politics/elections/republican-james-comer-announces-bid-kentucky-governor-rcna609730')
+   ('nbc', 'general', 'https://www.nbcnews.com/news/us-news/lindsay-clancy-will-face-retrial-march-deaths-three-children-rcna609608')
+   ('wsj', 'business', 'https://www.wsj.com/pro/central-banking/rba-board-split-but-still-focused-on-upward-inflation-risks-0ff77586')
+   ('wsj', 'business', 'https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-16-2026/card/trump-held-up-to-83-million-in-nvidia-stock-before-price-dropped-48Y94LwIforpngbqUaoV')
+   ('wsj', 'business', 'https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-16-2026/card/exclusive-nine-democratic-senators-ask-cftc-not-to-interfere-with-state-bans-on-prediction-markets-YcXmDjzQSNQjudeZK3A7')
+   ('bloomberg', 'business', 'https://www.bloomberg.com/news/articles/2026-11-16/emerging-market-etfs-rise-for-2nd-week-in-982-mln-streak')
+   ('nikkei', 'business', 'https://www.nikkei.com/article/DGXZQOUA171PR0X11C26A1000000/')
+   ('asahi', 'business', 'https://www.asahi.com/ajw/articles/17056275')
+total 113 missing 23
+  [机械] build_headlines 结束 rc=0 12:01:47
+  [机械] missing(export) 开始 12:01:47
+MISSING_TOTAL=23
+BATCH_SIZE=23
+BATCH_FILE=missing_batch.json
+  [机械] missing(export) 结束 rc=0 12:01:47
+----- [阶段:collect] 机械采集结束 2026-11-17 12:01:47 -----
+===== 翻译第 1 批开始，剩余 23 条 2026-11-17 12:01:48 =====
+----- [阶段:translate#1] 会话启动 2026-11-17 12:01:48 -----
+本批任务完成，两个 python3 命令退出码均为 0。
+
+- **本批翻译条数**：23 条（覆盖 missing_batch.json 全部条目，`APPLIED=23 SKIPPED=0`）
+- **剩余 MISSING_TOTAL**：0（已无待译条目，`MISSING_TOTAL=0`，下一批为空）
+
+译文已写入 `translations.json` 并合并进 `zh_rss.py`。
+----- [阶段:translate#1] 会话结束 2026-11-17 12:03:03 rc=0 -----
+===== 翻译第 1 批结束，剩余 0 条 2026-11-17 12:03:03 =====
+翻译完成：无剩余 MISSING 2026-11-17 12:03:03
+----- [阶段:finalize] 机械校验+生成开始 2026-11-17 12:03:03 -----
+  [机械] verify(build+gen) 开始 12:03:03
+general 50 {'reuters': 11, 'asahi': 2, 'scmp': 3, 'wsj': 7, 'ft': 3, 'bloomberg': 8, 'nikkei': 3, 'yomiuri': 10, 'nyt': 1, 'cnn': 1, 'nbc': 1}
+business 50 {'wsj': 19, 'bloomberg': 6, 'asahi': 1, 'ft': 4, 'reuters': 11, 'nikkei': 3, 'yomiuri': 1, 'scmp': 1, 'nyt': 1, 'cnn': 1, 'nbc': 1, 'cnbc': 1}
+tech 13 {'ghtrend': 12, 'simonw': 1}
+total 113 missing 0
+written: ../dailynews/dailynews_20261117.html
+written: ../dailynews/index.html
+VERIFY=OK
+  [机械] verify(build+gen) 结束 rc=0 12:03:03
+----- [阶段:finalize] 机械校验+生成结束 2026-11-17 12:03:03 -----
+----- [阶段:summary] 会话启动 2026-11-17 12:03:03 -----
+采集日期 2026-11-17；综合 50 条、财经 50 条、科技 13 条；日报输出路径 `../dailynews/dailynews_20261117.html`。
+----- [阶段:summary] 会话结束 2026-11-17 12:03:21 rc=0 -----
+===== 流水线结束 2026-11-17 12:03:21 mode=noon =====
+===== 流水线开始 2026-11-18 07:00:01 mode=morning =====
+----- [阶段:collect] 机械采集开始 2026-11-18 07:00:01 -----
+  [机械] fetch_rss 开始 07:00:01
+wsj prev-day 12 general 4 business 8
+ft prev-day 7 general 2 business 5
+reuters prev-day 21 general 8 business 13
+bloomberg FETCH ERROR HTTP Error 429: Too Many Requests
+bloomberg prev-day 11 general 8 business 3
+nikkei FETCH ERROR HTTP Error 429: Too Many Requests
+nikkei FETCH ERROR HTTP Error 429: Too Many Requests
+nikkei prev-day 0 general 0 business 0
+asahi FETCH ERROR HTTP Error 429: Too Many Requests
+asahi FETCH ERROR HTTP Error 429: Too Many Requests
+asahi prev-day 0 general 0 business 0
+yomiuri FETCH ERROR HTTP Error 429: Too Many Requests
+yomiuri FETCH ERROR HTTP Error 429: Too Many Requests
+yomiuri prev-day 0 general 0 business 0
+scmp FETCH ERROR HTTP Error 429: Too Many Requests
+scmp FETCH ERROR HTTP Error 429: Too Many Requests
+scmp prev-day 0 general 0 business 0
+nyt FETCH ERROR HTTP Error 429: Too Many Requests
+nyt FETCH ERROR HTTP Error 429: Too Many Requests
+nyt prev-day 0 general 0 business 0
+cnn FETCH ERROR HTTP Error 429: Too Many Requests
+cnn FETCH ERROR HTTP Error 429: Too Many Requests
+cnn prev-day 0 general 0 business 0
+nbc FETCH ERROR HTTP Error 429: Too Many Requests
+nbc FETCH ERROR HTTP Error 429: Too Many Requests
+nbc prev-day 0 general 0 business 0
+total 51
+  [机械] fetch_rss 结束 rc=0 07:00:21
+  [机械] fetch_horizon 开始 07:00:21
+cnbc added 1
+simonw added 4
+vllm added 0
+ghtrend added 15
+semia added 0
+horizon total added 20 refresh False
+horizon fetch OK: 5/5 sources ok
+  [机械] fetch_horizon 结束 rc=0 07:00:25
+----- [阶段:theme] 会话启动 2026-11-18 07:00:25 -----
+选定 4 条主线：英伟达/黄仁勋回归（含 SEC 调查、财报）、对华芯片与数据中心限制、特朗普中期选举后复出、美国航空停飞/系统故障，并保留一组通用核心词。
+----- [阶段:theme] 会话结束 2026-11-18 07:00:54 rc=0 -----
+  [机械] set-theme 开始 07:00:54
+SET_THEME=78
+  [机械] set-theme 结束 rc=0 07:00:54
+  [机械] build_headlines 开始 07:00:54
+general 0 {}
+business 0 {}
+tech 9 {'ghtrend': 9}
+MISSING zh:
+   ('wsj', 'general', 'https://www.wsj.com/tech/jensen-huang-statement-nvidia-ceo-9dedca36')
+   ('wsj', 'general', 'https://www.wsj.com/world/trump-returns-to-world-stage-after-midterm-setback-65a1c88b')
+   ('wsj', 'general', 'https://www.wsj.com/politics/policy/trump-pick-for-government-watchdog-draws-objections-from-republicans-84e73e9d')
+   ('wsj', 'general', 'https://www.wsj.com/real-estate/luxury-homes/ken-griffin-740-park-ave-nyc-1e01ce6e')
+   ('ft', 'general', 'https://www.ft.com/content/3a8881b8-068c-4950-9238-4f8eb1efc870?syn-25a6b1a6=1')
+   ('ft', 'general', 'https://www.ft.com/content/e265542c-25d9-4a82-8cb7-e4a4b641cdda?syn-25a6b1a6=1')
+   ('reuters', 'general', 'https://www.reuters.com/world/us/duffy-says-no-root-cause-yet-found-router-failure-that-caused-ground-stop-2026-11-17/')
+   ('reuters', 'general', 'https://www.reuters.com/legal/government/us-push-50-billion-aviation-faces-opposition-2026-11-17/')
+   ('reuters', 'general', 'https://www.reuters.com/world/us/hearing-us-navy-chief-blasted-over-iran-war-its-toll-sailors-2026-11-17/')
+   ('reuters', 'general', 'https://www.reuters.com/legal/transactional/former-nvidia-ceo-jensen-huang-can-nominate-two-directors-company-board-filings-2026-11-17/')
+   ('reuters', 'general', 'https://www.reuters.com/legal/government/suspect-charged-with-attempted-murder-assault-somali-american-minnesota-2026-11-17/')
+   ('reuters', 'general', 'https://www.reuters.com/world/trumps-china-data-center-curb-advances-despite-amazon-google-meta-lobbying-2026-11-17/')
+   ('reuters', 'general', 'https://www.reuters.com/world/former-nvidia-ceo-huang-appear-before-us-congressional-committees-december-2026-11-17/')
+   ('reuters', 'general', 'https://www.reuters.com/world/middle-east/oman-iran-foreign-ministers-discuss-safeguarding-maritime-corridors-2026-11-17/')
+   ('bloomberg', 'general', 'https://www.bloomberg.com/news/articles/2026-11-17/huang-is-willing-to-return-as-nvidia-ceo-if-board-allows-it')
+   ('bloomberg', 'general', 'https://www.bloomberg.com/news/articles/2026-11-17/venezuela-lawmakers-back-26-6-billion-public-borrowing-bill')
+   ('bloomberg', 'general', 'https://www.bloomberg.com/news/articles/2026-11-17/nexstar-seeks-to-run-31-tegna-stations-pending-antitrust-trial')
+   ('bloomberg', 'general', 'https://www.bloomberg.com/news/articles/2026-11-17/white-house-nominates-laneve-as-army-chief-despite-gop-doubts')
+   ('bloomberg', 'general', 'https://www.bloomberg.com/news/articles/2026-11-17/nj-sues-us-for-stonewalling-probe-into-ice-detention-facility')
+   ('bloomberg', 'general', 'https://www.bloomberg.com/news/newsletters/2026-11-17/one-of-the-biggest-weeks-in-the-ai-industry-s-history')
+   ('bloomberg', 'general', 'https://www.bloomberg.com/news/articles/2026-11-17/read-jensen-huang-s-statement-offering-a-return-as-nvidia-ceo')
+   ('bloomberg', 'general', 'https://www.bloomberg.com/news/articles/2026-11-17/states-press-for-scrutiny-in-sale-of-chatbot-said-to-harm-kids')
+   ('wsj', 'business', 'https://www.wsj.com/finance/anthropic-plans-to-raise-ipo-price-after-strong-demand-1a6b0af1')
+   ('wsj', 'business', 'https://www.wsj.com/business/sec-is-probing-nvidia-amid-departure-of-ceo-jensen-huang-ee7643f8')
+   ('wsj', 'business', 'https://www.wsj.com/livecoverage/nvidia-earnings-stock-market-news-11-17-2026')
+   ('wsj', 'business', 'https://www.wsj.com/business/the-sec-is-investigating-nvidia-c59a9845')
+   ('wsj', 'business', 'https://www.wsj.com/politics/policy/kalshi-to-halt-bets-that-are-based-on-trumps-remarks-71bbc94b')
+   ('wsj', 'business', 'https://www.wsj.com/finance/stocks/its-hard-to-protect-your-nest-egg-from-nvidia-2e7419b7')
+   ('wsj', 'business', 'https://www.wsj.com/tech/ai/nvidia-nvda-3q-2027-earnings-report-stock-6e642303')
+   ('wsj', 'business', 'https://www.wsj.com/business/earnings/jd-com-profit-revenue-grow-as-it-seeks-food-delivery-overseas-expansion-9da42b17')
+   ('ft', 'business', 'https://www.ft.com/content/c9edda0a-b10b-4dd6-b598-1cdf98e4337b?syn-25a6b1a6=1')
+   ('ft', 'business', 'https://www.ft.com/content/dbde7a30-548c-4f9d-a4be-7898a0c24dcf?syn-25a6b1a6=1')
+   ('ft', 'business', 'https://www.ft.com/content/c7ef0eb8-c9c5-46ef-b65d-c0ceaf111717?syn-25a6b1a6=1')
+   ('ft', 'business', 'https://markets.ft.com/data/etfs/tearsheet/summary?s=ACPAE:SWX:EUR')
+   ('ft', 'business', 'https://markets.ft.com/data/announce/detail?dockey=600-202611170900BIZWIRE_USPRX____20261117_BW380781-1')
+   ('reuters', 'business', 'https://www.reuters.com/business/healthcare-pharmaceuticals/us-loses-measles-elimination-status-after-nearly-three-decades-2026-11-17/')
+   ('reuters', 'business', 'https://www.reuters.com/business/aerospace-defense/trump-shrugs-off-spate-us-outages-says-things-like-that-happen-2026-11-17/')
+   ('reuters', 'business', 'https://www.reuters.com/business/nvidias-insurance-protects-board-not-company-coffers-litigation-2026-11-17/')
+   ('reuters', 'business', 'https://www.reuters.com/business/nvidia-board-forms-committee-national-security-export-control-oversight-2026-11-17/')
+   ('reuters', 'business', 'https://www.reuters.com/business/us-business-inventories-increase-september-2026-11-17/')
+   ('reuters', 'business', 'https://www.reuters.com/business/us-bankruptcy-judge-approves-spirit-airlines-data-sale-google-2026-11-17/')
+   ('reuters', 'business', 'https://www.reuters.com/business/aerospace-defense/european-made-ruta-missiles-only-foreign-weapons-used-ukraines-crimean-bridge-2026-11-17/')
+   ('reuters', 'business', 'https://www.reuters.com/business/media-telecom/skydance-names-film-chiefs-paramount-warner-bros-labels-2026-11-17/')
+   ('reuters', 'business', 'https://www.reuters.com/business/retail-consumer/newprinces-to-buy-parts-mondelezs-french-business-through-uk-unit-princes-2026-11-17/')
+   ('reuters', 'business', 'https://www.reuters.com/business/finance/deutsche-bank-leaks-test-ceo-sewings-pledge-reform-2026-11-17/')
+   ('reuters', 'business', 'https://www.reuters.com/business/retail-consumer/nike-expects-5-billion-incremental-revenue-growth-2031-2026-11-17/')
+   ('reuters', 'business', 'https://www.reuters.com/business/collective-mining-invest-100-million-colombia-2027-with-more-hinging-permit-2026-11-17/')
+   ('reuters', 'business', 'https://www.reuters.com/lifestyle/grand-theft-auto-vi-heads-launch-amid-feverish-anticipation-2026-11-17/')
+   ('bloomberg', 'business', 'https://www.bloomberg.com/news/articles/2026-11-17/banks-pause-480-million-chip-loan-tied-to-china-s-bytedance')
+   ('bloomberg', 'business', 'https://www.bloomberg.com/news/articles/2026-11-17/gulf-oil-flow-at-risk-from-lack-of-empty-tankers-tracker-says')
+   ('bloomberg', 'business', 'https://www.bloomberg.com/professional/insights/financial-services/how-automation-is-reshaping-the-fixed-income-traders-role/')
+   ('cnbc', 'business', 'https://www.cnbc.com/2026/11/17/us-tech-firms-china-ties-political-pressure.html')
+   ('simonw', 'tech', 'https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/')
+   ('simonw', 'tech', 'https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/')
+   ('simonw', 'tech', 'https://simonwillison.net/2026/Nov/17/datasette-lite/')
+   ('simonw', 'tech', 'https://simonwillison.net/2026/Nov/17/go-proverbs/')
+   ('ghtrend', 'tech', 'https://github.com/getarcaneapp/arcane')
+   ('ghtrend', 'tech', 'https://github.com/DeanChensj/jiangshan-map')
+   ('ghtrend', 'tech', 'https://github.com/mvanhorn/last30days-skill')
+   ('ghtrend', 'tech', 'https://github.com/google-research/paper-orchestra')
+   ('ghtrend', 'tech', 'https://github.com/sveltejs/svelte')
+   ('ghtrend', 'tech', 'https://github.com/kajisho5/ffmpeg-skill')
+total 9 missing 62
+  [机械] build_headlines 结束 rc=0 07:00:54
+  [机械] missing(export) 开始 07:00:54
+MISSING_TOTAL=62
+BATCH_SIZE=40
+BATCH_FILE=missing_batch.json
+  [机械] missing(export) 结束 rc=0 07:00:54
+----- [阶段:collect] 机械采集结束 2026-11-18 07:00:54 -----
+===== 翻译第 1 批开始，剩余 62 条 2026-11-18 07:00:54 =====
+----- [阶段:translate#1] 会话启动 2026-11-18 07:00:54 -----
+完成。
+
+- **本批翻译条数**：40 条（覆盖 missing_batch.json 全部 40 条，无遗漏）
+- **apply 结果**：`APPLIED=40 SKIPPED=23`，退出码 0
+- **missing 结果**：`MISSING_TOTAL=22`、`BATCH_SIZE=22`，退出码 0
+
+剩余待译 22 条已导出到 `missing_batch.json`。
+----- [阶段:translate#1] 会话结束 2026-11-18 07:02:24 rc=0 -----
+===== 翻译第 1 批结束，剩余 22 条 2026-11-18 07:02:24 =====
+===== 翻译第 2 批开始，剩余 22 条 2026-11-18 07:02:24 =====
+----- [阶段:translate#2] 会话启动 2026-11-18 07:02:24 -----
+完成。
+
+- 本批翻译条数：**22**（`APPLIED=22 SKIPPED=0`）
+- 剩余 MISSING_TOTAL：**0**（`MISSING_TOTAL=0`，`BATCH_SIZE=0`）
+- 两条 `python3 -I` 命令退出码均为 0。
+
+全部 22 条已覆盖并合并进 `zh_rss.py`，已无待译条目。
+----- [阶段:translate#2] 会话结束 2026-11-18 07:03:31 rc=0 -----
+===== 翻译第 2 批结束，剩余 0 条 2026-11-18 07:03:31 =====
+翻译完成：无剩余 MISSING 2026-11-18 07:03:31
+----- [阶段:finalize] 机械校验+生成开始 2026-11-18 07:03:31 -----
+  [机械] verify(build+gen) 开始 07:03:31
+general 22 {'wsj': 4, 'ft': 2, 'reuters': 8, 'bloomberg': 8}
+business 30 {'wsj': 8, 'ft': 5, 'reuters': 13, 'bloomberg': 3, 'cnbc': 1}
+tech 19 {'simonw': 4, 'ghtrend': 15}
+total 71 missing 0
+written: ../dailynews/dailynews_20261118.html
+written: ../dailynews/index.html
+VERIFY=OK
+  [机械] verify(build+gen) 结束 rc=0 07:03:31
+----- [阶段:finalize] 机械校验+生成结束 2026-11-18 07:03:31 -----
+----- [阶段:summary] 会话启动 2026-11-18 07:03:31 -----
+采集日期 2026-11-18，综合 22 条、财经 30 条、科技 19 条，日报输出路径 `../dailynews/dailynews_20261118.html`。
+----- [阶段:summary] 会话结束 2026-11-18 07:03:46 rc=0 -----
+===== 流水线结束 2026-11-18 07:03:46 mode=morning =====
+===== 流水线开始 2026-11-18 12:00:01 mode=noon =====
+----- [阶段:collect] 机械采集开始 2026-11-18 12:00:01 -----
+  [机械] fetch_rss 开始 12:00:01
+wsj prev-day 15 general 9 business 6
+ft prev-day 9 general 4 business 5
+reuters prev-day 19 general 7 business 12
+bloomberg prev-day 18 general 9 business 9
+nikkei prev-day 22 general 4 business 18
+asahi prev-day 0 general 0 business 0
+yomiuri prev-day 18 general 10 business 8
+scmp prev-day 20 general 11 business 9
+nyt prev-day 20 general 12 business 8
+cnn prev-day 16 general 7 business 9
+nbc prev-day 12 general 5 business 7
+total 224
+  [机械] fetch_rss 结束 rc=0 12:00:53
+  [机械] fetch_horizon 开始 12:00:53
+cnbc added 0
+simonw added 0
+vllm added 0
+ghtrend added 0
+semia added 0
+horizon total added 0 refresh True
+horizon fetch OK: 5/5 sources ok
+  [机械] fetch_horizon 结束 rc=0 12:01:03
+----- [阶段:theme] 会话启动 2026-11-18 12:01:03 -----
+午间刷新已完成:选定 4 条主线——英伟达/黄仁勋去留与财报、特朗普亚洲行与 APEC(习近平/普京/深圳/四方机制)、科技大宕机与安全漏洞(NSA 网络/苹果/Java)、Anthropic 上市与 AI 产业周,并保留通用核心词组。
+----- [阶段:theme] 会话结束 2026-11-18 12:01:40 rc=0 -----
+  [机械] set-theme 开始 12:01:40
+SET_THEME=133
+  [机械] set-theme 结束 rc=0 12:01:40
+  [机械] build_headlines 开始 12:01:40
+general 22 {'ft': 2, 'wsj': 4, 'reuters': 8, 'bloomberg': 8}
+business 34 {'scmp': 2, 'yomiuri': 1, 'wsj': 8, 'ft': 5, 'reuters': 13, 'bloomberg': 4, 'cnbc': 1}
+tech 19 {'simonw': 4, 'ghtrend': 15}
+MISSING zh:
+   ('wsj', 'general', 'https://www.wsj.com/politics/policy/cascade-of-outages-triggers-conspiracy-theoriesand-finger-pointing-4fb3310f')
+   ('wsj', 'general', 'https://www.wsj.com/tech/ai/nvidias-interim-ceo-has-a-tough-challenge-keep-the-growth-leave-the-baggage-6ff55c85')
+   ('wsj', 'general', 'https://www.wsj.com/politics/policy/trumps-pick-to-lead-the-fda-is-in-jeopardy-f08a33bc')
+   ('wsj', 'general', 'https://www.wsj.com/politics/national-security/5-takeaways-from-navy-nominees-rocky-hearing-0ca74829')
+   ('wsj', 'general', 'https://www.wsj.com/politics/elections/democrat-mary-peltola-unseats-alaska-gop-sen-dan-sullivan-b6e6256b')
+   ('wsj', 'general', 'https://www.wsj.com/world/europe/patriot-missile-rayon-problem-3f39dc98')
+   ('wsj', 'general', 'https://www.wsj.com/tech/ai/the-seven-anthropic-founders-who-are-about-to-become-multibillionaires-443b133e')
+   ('wsj', 'general', 'https://www.wsj.com/video/how-the-worlds-biggest-brewer-is-rethinking-beer/CEA1EA38-50C0-4FE9-BCE2-DEB08831EE9A')
+   ('wsj', 'general', 'https://www.wsj.com/sports/f1-kids-racing-fd17a48a')
+   ('ft', 'general', 'https://www.ft.com/content/6ddaf2c0-7af7-4b12-90f0-ece4cd277220')
+   ('ft', 'general', 'https://www.ft.com/content/7d0ddcb9-5b4e-4146-b237-46c128eea419?syn-25a6b1a6=1')
+   ('ft', 'general', 'https://www.ft.com/content/250e02c2-3195-4c92-ba20-fb19a3f118d6?syn-25a6b1a6=1')
+   ('reuters', 'general', 'https://www.reuters.com/legal/litigation/trump-withdraws-heidi-overton-nominee-lead-food-drug-administration-sources-say-2026-11-18/')
+   ('reuters', 'general', 'https://www.reuters.com/legal/government/man-arrested-charges-threatening-blow-up-illinois-biofuels-plant-2026-11-18/')
+   ('reuters', 'general', 'https://www.reuters.com/video/watch/idRW779312112026RP1/')
+   ('reuters', 'general', 'https://www.reuters.com/technology/highly-classified-us-national-security-communications-network-is-down-cnn-2026-11-17/')
+   ('reuters', 'general', 'https://www.reuters.com/world/americas/rare-images-isolated-indigenous-group-brazil-highlight-threats-2026-11-17/')
+   ('reuters', 'general', 'https://www.reuters.com/video/watch/idRW902917112026RP1/')
+   ('reuters', 'general', 'https://www.reuters.com/legal/litigation/us-judge-extends-deadline-trump-deposition-bbc-defamation-case-2026-11-17/')
+   ('bloomberg', 'general', 'https://www.bloomberg.com/news/articles/2026-11-18/xi-warns-against-rampant-protectionism-ahead-of-trump-talks')
+   ('bloomberg', 'general', 'https://www.bloomberg.com/news/articles/2026-11-18/singapore-to-deploy-ai-to-fight-scams-boost-business-lending')
+   ('bloomberg', 'general', 'https://www.bloomberg.com/news/articles/2026-11-18/ambani-seeks-to-build-satellite-capacity-for-starlink-challenge')
+   ('bloomberg', 'general', 'https://www.bloomberg.com/news/articles/2026-11-18/iron-ore-likely-to-find-a-floor-near-80-chinese-analysts-say')
+   ('bloomberg', 'general', 'https://www.bloomberg.com/news/articles/2026-11-18/malaysia-seeks-details-from-anthropic-over-ai-influence-campaign')
+   ('bloomberg', 'general', 'https://www.bloomberg.com/news/articles/2026-11-18/south-korea-proposes-75-000-bounties-to-catch-ai-exam-cheats')
+   ('bloomberg', 'general', 'https://www.bloomberg.com/news/articles/2026-11-18/putin-pitches-russia-as-the-place-to-invest-during-xi-s-apec')
+   ('bloomberg', 'general', 'https://www.bloomberg.com/news/articles/2026-11-18/kbra-plans-first-japan-rating-in-2027-expands-tokyo-team')
+   ('bloomberg', 'general', 'https://www.bloomberg.com/news/articles/2026-11-18/boj-s-ueda-says-food-sales-tax-cut-likely-to-help-spur-growth')
+   ('nikkei', 'general', 'https://comemo.nikkei.com/n/nb6e629d1a85c?hl=en')
+   ('nikkei', 'general', 'https://asia.nikkei.com/spotlight/cybersecurity/breach-of-japan-s-fugaku-supercomputer-exposes-security-spending-gap')
+   ('nikkei', 'general', 'https://asia.nikkei.com/opinion/don-t-pin-nidec-s-scandal-on-its-founder-alone')
+   ('nikkei', 'general', 'https://asia.nikkei.com/politics/international-relations/indo-pacific/trump-meets-quad-leaders-says-4-nations-agree-on-critical-mineral-deals')
+   ('yomiuri', 'general', 'https://japannews.yomiuri.co.jp/news-services/ap/20261118-359488/')
+   ('yomiuri', 'general', 'https://japannews.yomiuri.co.jp/news-services/reuters/20261118-359456/')
+   ('yomiuri', 'general', 'https://japannews.yomiuri.co.jp/politics/defense-security/20261118-359390/')
+   ('yomiuri', 'general', 'https://japannews.yomiuri.co.jp/news-services/reuters/20261117-359450/')
+   ('yomiuri', 'general', 'https://japannews.yomiuri.co.jp/editorial/yomiuri-editorial/20261117-359314/')
+   ('yomiuri', 'general', 'https://japannews.yomiuri.co.jp/society/general-news/20261117-359443/')
+   ('yomiuri', 'general', 'https://japannews.yomiuri.co.jp/society/crime-courts/20261117-359346/')
+   ('yomiuri', 'general', 'https://japannews.yomiuri.co.jp/science-nature/environment/20261117-359326/')
+   ('yomiuri', 'general', 'https://japannews.yomiuri.co.jp/news-services/reuters/20261117-359324/')
+   ('yomiuri', 'general', 'https://japannews.yomiuri.co.jp/news-services/jiji-press/20261117-359388/')
+   ('scmp', 'general', 'https://www.scmp.com/news/world/united-states-canada/article/3374800/top-secret-us-security-communications-network-down-report-says')
+   ('scmp', 'general', 'https://www.scmp.com/news/world/united-states-canada/article/3374809/axe-wielding-irish-man-charged-destroying-us60-million-us-military-plane?module=top_story&pgtype=section')
+   ('scmp', 'general', 'https://www.scmp.com/week-asia/people/article/3374747/japans-takaichi-faces-icy-apec-summit-support-china-policy-slides')
+   ('scmp', 'general', 'https://www.scmp.com/news/us/diplomacy/article/3374804/us-navy-chief-urges-us-lawmakers-strengthen-shipbuilding-capacity-close-gap-china')
+   ('scmp', 'general', 'https://www.scmp.com/lifestyle/health-wellness/article/3374733/how-singaporean-53-reversed-type-2-diabetes-even-after-stopping-glp-1-jabs')
+   ('scmp', 'general', 'https://www.scmp.com/news/world/americas/article/3374818/isolated-group-emerges-brazils-amazon-historic-encounter')
+   ('scmp', 'general', 'https://www.scmp.com/week-asia/politics/article/3374814/philippine-forum-frank-aseans-limits-asking-cow-run-horse-race')
+   ('scmp', 'general', 'https://www.scmp.com/news/china/diplomacy/article/3374831/putin-gets-highest-level-airport-welcome-shenzhen-he-arrives-apec')
+   ('scmp', 'general', 'https://www.scmp.com/news/world/united-states-canada/article/3374805/nvidia-results-beat-expectations-ousted-ceo-huang-told-no-way-back')
+   ('scmp', 'general', 'https://www.scmp.com/news/world/united-states-canada/article/3374799/us-loses-measles-free-status-vaccinations-fall-cases-and-deaths-mount?module=top_story&pgtype=section')
+   ('scmp', 'general', 'https://www.scmp.com/news/china/diplomacy/article/3374825/heavy-metal-ev-hub-trumps-beast-and-new-air-force-one-touch-down-shenzhen')
+   ('nyt', 'general', 'https://www.nytimes.com/2026/11/17/us/politics/alaska-senate-sullivan-peltola.html')
+   ('nyt', 'general', 'https://www.nytimes.com/2026/11/17/us/politics/outages-flights-banks-tech.html')
+   ('nyt', 'general', 'https://www.nytimes.com/2026/11/17/us/baltimore-school-chips-gun-alert.html')
+   ('nyt', 'general', 'https://www.nytimes.com/2026/11/17/us/politics/ai-security-bug-java.html')
+   ('nyt', 'general', 'https://www.nytimes.com/2026/11/17/technology/apple-down-outage-issues.html')
+   ('nyt', 'general', 'https://www.nytimes.com/athletic/7790525/2026/11/17/erling-haaland-nations-league-northern-ireland-promotion/')
+   ('nyt', 'general', 'https://www.nytimes.com/athletic/live-blogs/college-football-playoff-rankings-live-updates-week-12-predictions-results/2Fbzvz0n4lpz/')
+   ('nyt', 'general', 'https://www.nytimes.com/athletic/7790546/2026/11/17/alex-rodriguez-mets-bid/')
+   ('nyt', 'general', 'https://www.nytimes.com/2026/11/17/style/annette-green-dead.html')
+   ('nyt', 'general', 'https://www.nytimes.com/2026/11/17/style/human-cambridge-word-year-2026.html')
+   ('nyt', 'general', 'https://www.nytimes.com/athletic/7789062/2026/11/17/racing-horse-dead-skip/')
+   ('nyt', 'general', 'https://www.nytimes.com/2026/11/17/world/asia/m.html')
+   ('cnn', 'general', 'https://www.cnn.com/2026/11/17/politics/live-news/trump-visit-china-philippines')
+   ('cnn', 'general', 'https://www.cnn.com/2026/11/17/politics/tech-outages-conspiracy-theories-trump')
+   ('cnn', 'general', 'https://www.cnn.com/2026/11/17/china/trump-us-china-tech-asia-summit-intl-hnk')
+   ('cnn', 'general', 'https://www.cnn.com/2026/11/17/science/inca-ice-mummies-sacrifice-andes')
+   ('cnn', 'general', 'https://www.cnn.com/2026/11/17/media/tech-outages-microsoft-faa-united-blackout-social-media')
+   ('cnn', 'general', 'https://www.cnn.com/2026/11/17/politics/video/nvidia-china-mike-pence-donald-trump-jensen-huang-kaitlan-collins-ai-si')
+   ('cnn', 'general', 'https://www.cnn.com/2026/11/17/politics/video/mike-pence-donald-trump-nvidia-stocks-corruption-midterms-kaitlan-collins-election')
+   ('nbc', 'general', 'https://www.nbcnews.com/politics/trump-administration/trump-administration-faces-right-wing-pushback-outages-response-rcna609855')
+   ('nbc', 'general', 'https://www.nbcnews.com/sports/olympics/running-pay-bills-only-fans-ultramarathon-camille-herron-sports-rcna607090')
+   ('nbc', 'general', 'https://www.nbcnews.com/politics/2026-election/mary-peltola-democrat-wins-alaska-senate-dan-sullivan-gop-rcna603307')
+   ('nbc', 'general', 'https://www.nbcnews.com/world/united-kingdom/anti-racism-protesters-disrupt-academic-nathan-cofnas-speech-oxford-co-rcna609931')
+   ('nbc', 'general', 'https://www.nbcnews.com/tech/tech-news/ai-toys-kids-walmart-target-pull-plush-cat-described-sexual-violence-rcna608588')
+   ('wsj', 'business', 'https://www.wsj.com/finance/stocks/how-everyday-investors-are-playing-the-nvidia-drama-2cb23012')
+   ('wsj', 'business', 'https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-risk-off-sentiment-d2acd03c')
+   ('ft', 'business', 'https://www.ft.com/content/ef5dab0d-7335-4dc6-9e44-254bdd9cdc06?syn-25a6b1a6=1')
+   ('ft', 'business', 'https://www.ft.com/content/9949ef98-c6e0-4891-bb3e-e8a0ecebfdee?syn-25a6b1a6=1')
+   ('ft', 'business', 'https://www.ft.com/content/52c034e5-ec65-4aa1-b693-77705c57ec23?syn-25a6b1a6=1')
+   ('reuters', 'business', 'https://www.reuters.com/business/world-at-work/troubled-australian-retailer-david-jones-cut-1500-jobs-union-says-2026-11-18/')
+   ('reuters', 'business', 'https://www.reuters.com/video/watch/idRW926318112026RP1/')
+   ('reuters', 'business', 'https://www.reuters.com/legal/litigation/huawei-says-us-put-sinister-spin-business-activities-failed-prove-charges-trial-2026-11-18/')
+   ('reuters', 'business', 'https://www.reuters.com/world/china/bhp-rio-tinto-executives-meet-china-leaders-iron-ore-pressure-builds-2026-11-18/')
+   ('bloomberg', 'business', 'https://www.bloomberg.com/news/articles/2026-11-18/quant-trader-graviton-expands-office-space-in-india-singapore')
+   ('bloomberg', 'business', 'https://www.bloomberg.com/news/articles/2026-11-18/cobalt-s-outlook-darkens-as-memory-chip-costs-hit-gadgets-demand')
+   ('bloomberg', 'business', 'https://www.bloomberg.com/news/articles/2026-11-18/japan-panel-said-to-warn-takaichi-that-market-trust-is-paramount')
+   ('bloomberg', 'business', 'https://www.bloomberg.com/news/articles/2026-11-17/us-thailand-reach-substantial-conclusion-of-trade-deal')
+   ('bloomberg', 'business', 'https://www.bloomberg.com/professional/insights/webinar/beyond-the-label-understanding-where-sustainable-bond-proceeds-go-and-what-they-achieve/')
+   ('bloomberg', 'business', 'https://www.bloomberg.com/professional/insights/webinar/extracting-transient-factors-from-cross-sectional-residuals/')
+   ('bloomberg', 'business', 'https://www.bloomberg.com/professional/insights/webinar/bnef-focus-data-centers-market-indicators-dc-financing-trends/')
+   ('nikkei', 'business', 'https://asia.nikkei.com/politics/international-relations/apec/xi-positions-china-as-defender-of-free-trade-at-apec-summit')
+   ('nikkei', 'business', 'https://asia.nikkei.com/business/finance/daiwa-to-bolster-china-investment-banking-as-it-buys-out-local-partners')
+   ('nikkei', 'business', 'https://asia.nikkei.com/business/education/south-korean-high-stakes-university-exam-haunted-by-specter-of-ai-cheating')
+   ('nikkei', 'business', 'https://asia.nikkei.com/economy/trade/japan-logs-trade-deficit-for-6th-straight-month-in-october')
+   ('nikkei', 'business', 'https://asia.nikkei.com/business/tech/semiconductors/samsung-chip-testing-supplier-micronics-japan-poised-to-ramp-up-capacity')
+   ('nikkei', 'business', 'https://asia.nikkei.com/business/agriculture/el-nino-lifts-crop-prices-in-domino-effect-across-india-southeast-asia')
+   ('nikkei', 'business', 'https://asia.nikkei.com/business/tech/semiconductors/jensen-huang-signals-interest-in-returning-if-nvidia-chooses')
+   ('nikkei', 'business', 'https://asia.nikkei.com/business/china-tech/eu-charges-temu-for-not-doing-enough-to-stop-illegal-product-sales')
+   ('nikkei', 'business', 'https://www.nikkei.com/article/DGXZRSP715423_Y6A111C2000000/')
+   ('nikkei', 'business', 'https://www.nikkei.com/article/DGXZQOCD0250C0S6A001C2000000/')
+   ('nikkei', 'business', 'https://www.nikkei.com/article/DGXZQOUA172P70X11C26A1000000/')
+   ('nikkei', 'business', 'https://www.nikkei.com/article/DGXZQODK174CB0X11C26A1000000/')
+   ('nikkei', 'business', 'https://www.nikkei.com/article/DGXZQOUF274NH0X20C26A8000000/')
+   ('nikkei', 'business', 'https://www.nikkei.com/article/DGXZQOFL181SKTY6A111C2000000/')
+   ('nikkei', 'business', 'https://www.nikkei.com/article/DGXZQOFL181L90Y6A111C2000000/')
+   ('nikkei', 'business', 'https://www.nikkei.com/article/DGXZQOCC1649O0W6A111C2000000/')
+   ('nikkei', 'business', 'https://www.nikkei.com/article/DGXZQOUB102TK0Q6A011C2000000/')
+   ('nikkei', 'business', 'https://www.nikkei.com/article/DGXZQOUA1777E0X11C26A1000000/')
+   ('yomiuri', 'business', 'https://japannews.yomiuri.co.jp/features/japan-focus/20261118-359489/')
+   ('yomiuri', 'business', 'https://japannews.yomiuri.co.jp/news-services/reuters/20261118-359461/')
+   ('yomiuri', 'business', 'https://www.yomiuri.co.jp/economy/20261118-GYT1T00111/')
+   ('yomiuri', 'business', 'https://www.yomiuri.co.jp/local/kansai/news/20261118-GYO1T00015/')
+   ('yomiuri', 'business', 'https://www.yomiuri.co.jp/economy/20261117-GYT1T00245/')
+   ('yomiuri', 'business', 'https://www.yomiuri.co.jp/sports/npb/20261116-GYT1T00366/')
+   ('yomiuri', 'business', 'https://www.yomiuri.co.jp/politics/20261117-GYT1T00399/')
+   ('scmp', 'business', 'https://www.scmp.com/presented/business/topics/ai-and-future-treasury/article/3374669/ai-powered-treasury-gains-ground-businesses-put-trust-and-governance-centre')
+   ('scmp', 'business', 'https://www.scmp.com/native/business/topics/building-legacy-together/article/3374181/luen-thais-third-generation-executive-continues-familys-hospitality-legacy')
+   ('scmp', 'business', 'https://www.scmp.com/economy/global-economy/article/3374816/chinas-xi-jinping-addresses-global-ceos-apec-summit-shenzhen')
+   ('scmp', 'business', 'https://www.scmp.com/news/people-culture/trending-china/article/3374760/free-meals-all-charitable-china-noodle-shop-spark-concerns-nearby-eateries')
+   ('scmp', 'business', 'https://www.scmp.com/business/companies/article/3374708/hong-kong-firms-count-supply-chains-and-ai-offset-rising-costs-hsbc-survey-finds')
+   ('scmp', 'business', 'https://www.scmp.com/economy/china-economy/article/3374781/can-xi-trump-talks-apec-turn-chinas-pledge-buy-200-boeing-jets-firm-orders?module=top_story&pgtype=subsection')
+   ('scmp', 'business', 'https://www.scmp.com/economy/china-economy/article/3374688/caution-grips-consumer-spending-chinas-jewellery-sales-tumble?module=top_story&pgtype=section')
+   ('nyt', 'business', 'https://www.nytimes.com/2026/11/17/business/disney-earnings-3billion-savings.html')
+   ('nyt', 'business', 'https://www.nytimes.com/2026/11/17/business/nvidia-earnings-jensen-huang.html')
+   ('nyt', 'business', 'https://www.nytimes.com/2026/11/17/business/elon-musk-texas-republicans.html')
+   ('nyt', 'business', 'https://www.nytimes.com/2026/11/17/business/southeast-asia-china-ai-chips.html')
+   ('nyt', 'business', 'https://www.nytimes.com/2026/11/17/business/trump-xi-meeting-tensions.html')
+   ('nyt', 'business', 'https://www.nytimes.com/2026/11/17/business/dealbook/kalshi-martha-stewart-ad.html')
+   ('nyt', 'business', 'https://www.nytimes.com/2026/11/17/technology/jensen-huang-nvidia-statement.html')
+   ('nyt', 'business', 'https://www.nytimes.com/2026/11/17/business/economy/megaspeed-investigation-trump-doj.html')
+   ('cnn', 'business', 'https://www.cnn.com/2026/11/17/politics/highly-classified-national-security-communications-network-goes-down')
+   ('cnn', 'business', 'https://www.cnn.com/2026/11/17/politics/video/ebof-rep-jason-crow')
+   ('cnn', 'business', 'https://www.cnn.com/2026/11/17/business/video/anthropic-sustainability-bid-vod-hrzn')
+   ('cnn', 'business', 'https://www.cnn.com/2026/11/17/business/data-center-job-training')
+   ('cnn', 'business', 'https://www.cnn.com/2026/11/17/tech/nvidia-earnings-jensen-huang-exit')
+   ('cnn', 'business', 'https://www.cnn.com/2026/11/17/economy/us-holiday-hiring-jobseeking-callout')
+   ('cnn', 'business', 'https://www.cnn.com/2026/11/17/business/jensen-huang-return-risk')
+   ('cnn', 'business', 'https://www.cnn.com/2026/11/17/tech/doj-investigation-alice-huang')
+   ('cnn', 'business', 'https://www.cnn.com/2026/11/17/travel/steamed-cheeseburgers-connecticut')
+   ('nbc', 'business', 'https://www.nbcnews.com/politics/trump-administration/live-blog/trump-xi-putin-summit-asia-trip-asean-live-updates-rcna609690')
+   ('nbc', 'business', 'https://www.nbcnews.com/business/business-news/live-blog/nvidia-stock-earnings-report-jensen-huang-rcna609804')
+   ('nbc', 'business', 'https://www.nbcnews.com/business/corporations/nvidia-post-jensen-huang-kress-earnings-rcna609782')
+   ('nbc', 'business', 'https://www.nbcnews.com/business/corporations/apple-outages-working-get-systems-back-online-rcna609861')
+   ('nbc', 'business', 'https://www.nbcnews.com/business/corporations/jensen-huang-agrees-house-interview-nvidias-chip-smuggling-rcna609803')
+   ('nbc', 'business', 'https://www.nbcnews.com/business/ceo-interviews/fedex-ceo-fuel-tariffs-consumers-rcna608343')
+   ('nbc', 'business', 'https://www.nbcnews.com/politics/national-security/classified-nsa-network-went-no-indication-was-attack-sources-say-rcna609859')
+total 75 missing 149
+  [机械] build_headlines 结束 rc=0 12:01:40
+  [机械] missing(export) 开始 12:01:40
+MISSING_TOTAL=149
+BATCH_SIZE=40
+BATCH_FILE=missing_batch.json
+  [机械] missing(export) 结束 rc=0 12:01:40
+----- [阶段:collect] 机械采集结束 2026-11-18 12:01:40 -----
+===== 翻译第 1 批开始，剩余 149 条 2026-11-18 12:01:40 =====
+----- [阶段:translate#1] 会话启动 2026-11-18 12:01:40 -----
+两条 python3 命令退出码均为 0，无失败。
+
+## 完成报告
+
+- **本批翻译条数**：40 条（全部写入 translations.json，apply 输出 `APPLIED=40 SKIPPED=0`，退出码 0）
+- **剩余 MISSING_TOTAL**：109 条（`missing` 命令输出，退出码 0；已导出下一批 40 条到 missing_batch.json）
+
+本会话仅完成本批翻译与合并，未采集、未生成日报。专有名词已保持前后一致（如 特朗普、英伟达、Anthropic、星链、黄仁勋、四方机制等）。
+----- [阶段:translate#1] 会话结束 2026-11-18 12:02:57 rc=0 -----
+===== 翻译第 1 批结束，剩余 109 条 2026-11-18 12:02:57 =====
+===== 翻译第 2 批开始，剩余 109 条 2026-11-18 12:02:57 =====
+----- [阶段:translate#2] 会话启动 2026-11-18 12:02:57 -----
+本批翻译完成，所有命令退出码均为 0。
+
+- 本批翻译条数：**40**（全部覆盖 `missing_batch.json`，无漏项、无多余项，格式校验通过）
+- 应用结果：`APPLIED=40 SKIPPED=0`（退出码 0）
+- 剩余 MISSING_TOTAL：**69**（下一批已导出，BATCH_SIZE=40）
+
+未采集、未生成日报，仅完成本批翻译与合并。
+----- [阶段:translate#2] 会话结束 2026-11-18 12:04:39 rc=0 -----
+===== 翻译第 2 批结束，剩余 69 条 2026-11-18 12:04:39 =====
+===== 翻译第 3 批开始，剩余 69 条 2026-11-18 12:04:39 =====
+----- [阶段:translate#3] 会话启动 2026-11-18 12:04:39 -----
+完成。
+
+- **本批翻译条数**：40（missing_batch.json 共 40 条，全部覆盖；apply 结果 `APPLIED=40 SKIPPED=0`）
+- **剩余 MISSING_TOTAL**：29（下一批已导出到 missing_batch.json，`MISSING_TOTAL=29`，`BATCH_SIZE=29`）
+
+两条 python3 命令退出码均为 0。
+----- [阶段:translate#3] 会话结束 2026-11-18 12:06:35 rc=0 -----
+===== 翻译第 3 批结束，剩余 29 条 2026-11-18 12:06:36 =====
+===== 翻译第 4 批开始，剩余 29 条 2026-11-18 12:06:36 =====
+----- [阶段:translate#4] 会话启动 2026-11-18 12:06:36 -----
+翻译完成。
+
+- **本批翻译条数：29 条**（已全部写入 `translations.json`，`apply` 输出 `APPLIED=29 SKIPPED=40`，退出码 0）
+- **剩余 MISSING_TOTAL：0**（`missing` 输出 `MISSING_TOTAL=0 / BATCH_SIZE=0`，已无待译项）
+- `zh_rss.py` 校验通过（T 字典 1835 条），所有 python3 命令退出码均为 0。
+----- [阶段:translate#4] 会话结束 2026-11-18 12:08:01 rc=0 -----
+===== 翻译第 4 批结束，剩余 0 条 2026-11-18 12:08:01 =====
+翻译完成：无剩余 MISSING 2026-11-18 12:08:01
+----- [阶段:finalize] 机械校验+生成开始 2026-11-18 12:08:01 -----
+  [机械] verify(build+gen) 开始 12:08:01
+general 50 {'wsj': 9, 'ft': 4, 'reuters': 13, 'bloomberg': 12, 'nikkei': 3, 'yomiuri': 5, 'scmp': 1, 'nyt': 1, 'cnn': 1, 'nbc': 1}
+business 50 {'wsj': 10, 'ft': 5, 'bloomberg': 11, 'reuters': 15, 'nikkei': 3, 'yomiuri': 1, 'scmp': 1, 'nyt': 1, 'cnn': 1, 'nbc': 1, 'cnbc': 1}
+tech 19 {'simonw': 4, 'ghtrend': 15}
+total 119 missing 0
+written: ../dailynews/dailynews_20261118.html
+written: ../dailynews/index.html
+VERIFY=OK
+  [机械] verify(build+gen) 结束 rc=0 12:08:01
+----- [阶段:finalize] 机械校验+生成结束 2026-11-18 12:08:01 -----
+----- [阶段:summary] 会话启动 2026-11-18 12:08:01 -----
+采集日期 2026-11-18，综合 50 条、财经 50 条、科技 19 条，日报输出路径为 `../dailynews/dailynews_20261118.html`。
+----- [阶段:summary] 会话结束 2026-11-18 12:08:17 rc=0 -----
+===== 流水线结束 2026-11-18 12:08:17 mode=noon =====
