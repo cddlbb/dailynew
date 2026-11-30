@@ -9,6 +9,12 @@
 #   ./daily_scheduler.sh stop      # 停止调度器（正在跑的任务会继续跑完）
 #   ./daily_scheduler.sh restart   # 重启
 #   ./daily_scheduler.sh run       # 前台运行（调试用；默认动作）
+#   ./daily_scheduler.sh commit    # 手动提交并推送当前日报
+#
+# 自动发布：
+#   - 日报任务成功结束后，自动 git add/commit/push dailyreport/ 下的 HTML；
+#   - 只提交 dailyreport/，不会提交 headlines.json、zh_*.py 等采集数据；
+#   - 推送失败会重试 3 次，失败信息写入 daily_scheduler.log。
 #
 # 也支持手动 nohup 启动：
 #   nohup ./daily_scheduler.sh run >> daily_scheduler.log 2>&1 &
@@ -29,6 +35,7 @@
 set -u
 
 BASE=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd) || exit 1
+ROOT=$(dirname "$BASE")
 SELF="$BASE/$(basename "${BASH_SOURCE[0]}")"
 JOB="$BASE/cron_daily_opencode.sh"
 LOG="$BASE/daily_scheduler.log"
@@ -36,6 +43,7 @@ PIDFILE="$BASE/daily_scheduler.pid"
 LOCKFILE="$BASE/daily_scheduler.lock"
 STATE="$BASE/daily_scheduler.state"
 CATCHUP="${CATCHUP:-1800}"   # 启动补跑窗口（秒），默认 30 分钟
+GIT_REMOTE="${GIT_REMOTE:-origin}"
 
 export TZ=Asia/Shanghai
 
@@ -100,6 +108,52 @@ run_job() {
   return $rc
 }
 
+# 只提交 dailyreport/ 下的日报 HTML，并推送到远端。
+commit_report() {
+  local mode="${1:-manual}" msg branch i
+  if [ ! -d "$ROOT/dailyreport" ]; then
+    log "自动提交跳过：日报目录不存在"
+    return 0
+  fi
+  if ! git -C "$ROOT" rev-parse --is-inside-work-tree >/dev/null 2>&1; then
+    log "自动提交跳过：$ROOT 不是 git 仓库"
+    return 1
+  fi
+
+  if ! git -C "$ROOT" add -A -- dailyreport >> "$LOG" 2>&1; then
+    log "自动提交失败：git add dailyreport"
+    return 1
+  fi
+  if git -C "$ROOT" diff --cached --quiet -- dailyreport; then
+    log "自动提交跳过：日报无变化"
+    return 0
+  fi
+
+  msg="日报: $(date '+%F') ${mode} 自动更新"
+  if ! git -C "$ROOT" commit -m "$msg" -- dailyreport >> "$LOG" 2>&1; then
+    log "自动提交失败：git commit（可能有其他 git 操作占用索引）"
+    return 1
+  fi
+  log "已提交：$msg"
+
+  branch=$(git -C "$ROOT" symbolic-ref --quiet --short HEAD 2>/dev/null) || branch=""
+  if [ -z "$branch" ]; then
+    log "自动推送跳过：当前不是正常分支（detached HEAD）"
+    return 1
+  fi
+
+  for i in 1 2 3; do
+    if GIT_TERMINAL_PROMPT=0 timeout 120 git -C "$ROOT" push "$GIT_REMOTE" "$branch" >> "$LOG" 2>&1; then
+      log "已推送：$msg -> $GIT_REMOTE/$branch"
+      return 0
+    fi
+    log "自动推送失败（第 $i/3 次）：$GIT_REMOTE/$branch"
+    [ "$i" -lt 3 ] && sleep 10
+  done
+  log "自动推送最终失败，提交保留在本地：$msg"
+  return 1
+}
+
 cleanup() {
   rm -f "$PIDFILE"
 }
@@ -133,7 +187,7 @@ run_loop() {
   log "调度器启动 pid=$$ 时区=$(date +%Z) 任务=$JOB"
   log "调度时间：每天 06:00 morning / 12:00 noon（Asia/Shanghai）"
 
-  local slot last next
+  local slot last next rc
   while :; do
     # 先处理补跑窗口（例如刚启动/休眠唤醒）
     if slot=$(current_slot "$(date +%s)"); then
@@ -141,7 +195,13 @@ run_loop() {
       if [ "$last" != "$slot" ]; then
         log "进入补跑窗口：$slot"
         run_job "${slot#* }"
+        rc=$?
         printf '%s\n' "$slot" > "$STATE"
+        if [ "$rc" -eq 0 ]; then
+          commit_report "${slot#* }"
+        else
+          log "任务失败 rc=$rc，跳过自动提交"
+        fi
         continue
       fi
     fi
@@ -235,9 +295,10 @@ case "${1:-run}" in
   stop) stop ;;
   status) status ;;
   restart) stop; start ;;
+  commit) commit_report "manual" ;;
   run) run_loop ;;
   *)
-    echo "用法：$0 {start|stop|status|restart|run}" >&2
+    echo "用法：$0 {start|stop|status|restart|commit|run}" >&2
     exit 2
     ;;
 esac
