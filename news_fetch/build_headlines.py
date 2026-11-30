@@ -2,8 +2,9 @@
 # -*- coding: utf-8 -*-
 """合并 zh_*.py 翻译与 DROP/MOVE 规则，生成 headlines.json。"""
 import json
+import os
 import sys
-sys.path.insert(0, "/home/newbbu/dailynew/news_fetch")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from zh_a import T as A
 from zh_b import T as B
 from zh_c import T as C

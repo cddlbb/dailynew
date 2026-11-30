@@ -1,13 +1,16 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""日报门户 Web 服务：只暴露 dailynews/ 目录，端口 30000，仅允许指定 IP，其余直接关闭 TCP 连接。"""
+"""日报门户 Web 服务：只暴露日报目录（$DAILYNEWS_DIR，默认 ../dailyreport），
+端口 30000，仅允许指定 IP，其余直接关闭 TCP 连接。"""
 import os
 import functools
 import http.server
 
 ALLOWED = {"192.168.220.123"}
 PORT = 30000
-DDIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "dailynews")
+DDIR = os.path.abspath(os.path.expanduser(
+    os.environ.get("DAILYNEWS_DIR")
+    or os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "dailyreport")))
 
 
 class Handler(http.server.SimpleHTTPRequestHandler):

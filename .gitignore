@@ -1,0 +1,5 @@
+# 调度器运行时文件
+/news_fetch/daily_scheduler.log
+/news_fetch/daily_scheduler.pid
+/news_fetch/daily_scheduler.lock
+/news_fetch/daily_scheduler.state

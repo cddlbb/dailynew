@@ -2,6 +2,14 @@
 # 日报采集 wrapper：OpenCode 版 system crontab 入口。
 #   morning = 07:00 晨间；noon = 12:00 午间刷新。
 #
+# 当前机器适配：
+#   - 项目目录由脚本位置自动推导，不再依赖 /home/newbbu
+#   - 执行器：opencode（优先 PATH，其次 $HOME/.opencode/bin/opencode）
+#   - 模型：amd/MiMo-V2.6-Flash（可用 DAILY_MODEL 覆盖）
+#   - 日报输出：<项目根>/dailyreport，即 /workspaces/dailynew/dailyreport
+#     （可用 DAILYNEWS_DIR 覆盖）
+#   - 日志：news_fetch/cron_daily_opencode.log
+#
 # 与 cron_daily_codebuddy.sh 完全同构（同样的三阶段短会话设计），仅把
 # 执行器从 codebuddy 换成 opencode run：
 #   codebuddy: -p -y --model X --add-dir D --allowedTools "A,B,C" -- "$PROMPT"
@@ -15,22 +23,62 @@
 #   2) translate : 每批 40 条一个短会话，apply->导出下批（shell 循环+无进展重试）
 #   3) finalize  : MISSING=0 守门 + verify + 一句话汇总
 
-MODE="$1"
-cd /home/newbbu/dailynew || exit 1
+MODE="${1:-morning}"
+
+# 以脚本所在目录为新闻库目录，cron 下无需关心调用路径。
+NF=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd) || exit 1
+ROOT_DIR=$(dirname "$NF")
 
 # crontab 环境很精简：显式补齐 HOME/PATH，保证 opencode(node) 与 python3 可用。
-export HOME=/home/newbbu
-export PATH=/home/newbbu/.nvm/versions/node/v26.5.1/bin:/home/newbbu/.local/bin:/usr/local/bin:/usr/bin:/bin:$PATH
+# HOME 优先沿用环境变量；缺失时回退到当前用户的 passwd 家目录。
+export HOME="${HOME:-$(getent passwd "$(id -u)" | cut -d: -f6)}"
+if [ -z "$HOME" ] || [ ! -d "$HOME" ]; then
+  echo "无法确定 HOME 目录" >&2
+  exit 1
+fi
+export PATH="$HOME/.opencode/bin:$HOME/nvm/current/bin:$HOME/.local/bin:/usr/local/bin:/usr/bin:/bin:/usr/local/sbin:/usr/sbin:$PATH"
 
-NF=/home/newbbu/dailynew/news_fetch
 LOG="$NF/cron_daily_opencode.log"
-OP=/home/newbbu/.nvm/versions/node/v26.5.1/bin/opencode
-MODEL="amd/MiMo-V2.6-Flash"                # 对应 codebuddy 的 hy4flash-free
-AGENT="build"                                # 非交互权限白名单来源
-MAX_BATCH=12   # 防御性上限：188 条约需 5 批，留足余量
+OP="${OPENCODE_BIN:-$(command -v opencode 2>/dev/null || true)}"
+[ -x "$OP" ] || OP="$HOME/.opencode/bin/opencode"
+PY="${PYTHON_BIN:-$(command -v python3 2>/dev/null || true)}"
+[ -x "$PY" ] || PY="$HOME/.python/current/bin/python3"
+[ -x "$PY" ] || PY=/usr/bin/python3
+MODEL="${DAILY_MODEL:-amd/MiMo-V2.6-Flash}"   # 对应 codebuddy 的 hy4flash-free
+AGENT="${DAILY_AGENT:-build}"                 # 非交互权限白名单来源
+NEWS_OUT="${DAILYNEWS_DIR:-$ROOT_DIR/dailyreport}"   # 日报 HTML 输出目录
+MAX_BATCH="${MAX_BATCH:-12}"                  # 防御性上限：188 条约需 5 批，留足余量
+
+if [ ! -x "$OP" ]; then
+  echo "找不到 opencode 可执行文件：$OP" >&2
+  exit 1
+fi
+if [ ! -x "$PY" ]; then
+  echo "找不到 python3 可执行文件：$PY" >&2
+  exit 1
+fi
+
+case "$MODE" in
+  morning)
+    LABEL="晨间"
+    THEME_HINT="识别 2-4 个当日主线主题（如 nvidia/黄仁勋、对华芯片管制、APEC 中美俄峰会、FAA 停飞、AI 泡沫等）"
+    ;;
+  noon)
+    LABEL="午间刷新"
+    THEME_HINT="识别 2-4 个当日主线主题（若与晨间相同则保持）；重点补入上午新出现的头条"
+    ;;
+  *)
+    echo "用法：$0 morning|noon" >&2
+    exit 2
+    ;;
+esac
+
+mkdir -p "$NEWS_OUT" || exit 1
+export DAILYNEWS_DIR="$NEWS_OUT"
 
 cd "$NF" || exit 1
 echo "===== 流水线开始 $(date '+%F %T') mode=$MODE =====" >> "$LOG"
+echo "  配置: NF=$NF OP=$OP PY=$PY MODEL=$MODEL OUT=$NEWS_OUT" >> "$LOG"
 
 # 单个短会话执行器：--archived 让脚本会话不污染 TUI 会话列表。
 run_session() {
@@ -49,7 +97,7 @@ run_session() {
 # 从 helper 输出里取 MISSING_TOTAL 的数字；失败/异常时回退 -1。
 missing_count() {
   local out n
-  out=$(python3 -I pipeline_helper.py missing-count 2>/dev/null)
+  out=$("$PY" -I pipeline_helper.py missing-count 2>/dev/null)
   n=$(echo "$out" | sed -n 's/^MISSING_TOTAL=//p')
   case "$n" in
     ''|*[!0-9]*) echo -1 ;;
@@ -61,19 +109,11 @@ missing_count() {
 run_py() {
   local label="$1"; shift
   echo "  [机械] $label 开始 $(date '+%T')" >> "$LOG"
-  python3 -I "$@" >> "$LOG" 2>&1
+  "$PY" -I "$@" >> "$LOG" 2>&1
   local rc=$?
   echo "  [机械] $label 结束 rc=$rc $(date '+%T')" >> "$LOG"
   return $rc
 }
-
-if [ "$MODE" = "morning" ]; then
-  LABEL="晨间"
-  THEME_HINT="识别 2-4 个当日主线主题（如 nvidia/黄仁勋、对华芯片管制、APEC 中美俄峰会、FAA 停飞、AI 泡沫等）"
-else
-  LABEL="午间刷新"
-  THEME_HINT="识别 2-4 个当日主线主题（若与晨间相同则保持）；重点补入上午新出现的头条"
-fi
 
 # ---------- 阶段 1：采集建库 ----------
 echo "----- [阶段:collect] 机械采集开始 $(date '+%F %T') -----" >> "$LOG"
@@ -82,10 +122,10 @@ if [ $? -ne 0 ]; then echo "fetch_rss 失败，停止 $(date '+%F %T')" >> "$LOG
 run_py "fetch_horizon" fetch_horizon.py
 if [ $? -ne 0 ]; then echo "fetch_horizon 失败，停止 $(date '+%F %T')" >> "$LOG"; exit 1; fi
 # 导出标题清单到文件，供主题识别会话读取（会话只做读清单+写关键词两步）
-python3 -I pipeline_helper.py theme-scan > theme_scan.txt 2>>"$LOG"
+"$PY" -I pipeline_helper.py theme-scan > theme_scan.txt 2>>"$LOG"
 if [ ! -s theme_scan.txt ]; then echo "theme-scan 无输出，停止 $(date '+%F %T')" >> "$LOG"; exit 1; fi
 
-THEME_PROMPT="【每日头条日报·${LABEL}·主题识别·极短会话】你只做两件事：读一个文件、写一个文件，不要运行任何 python3 命令、不要采集、不要翻译、不要生成日报。步骤：1. 用 Read 读取 /home/newbbu/dailynew/news_fetch/theme_scan.txt（当日标题清单+词频）；2. ${THEME_HINT}，把选定的关键词写入 /home/newbbu/dailynew/news_fetch/theme_words.txt，每行一组主题、逗号分隔（theme-scan 里的通用核心词也要保留一组）。完成后一句话报告选定主题。"
+THEME_PROMPT="【每日头条日报·${LABEL}·主题识别·极短会话】你只做两件事：读一个文件、写一个文件，不要运行任何 python3 命令、不要采集、不要翻译、不要生成日报。步骤：1. 用 Read 读取 ${NF}/theme_scan.txt（当日标题清单+词频）；2. ${THEME_HINT}，把选定的关键词写入 ${NF}/theme_words.txt，每行一组主题、逗号分隔（theme-scan 里的通用核心词也要保留一组）。完成后一句话报告选定主题。"
 
 run_session "theme" "$THEME_PROMPT"
 if [ ! -s theme_words.txt ]; then
@@ -102,7 +142,7 @@ if [ $? -ne 0 ]; then echo "missing 导出失败，停止 $(date '+%F %T')" >> "
 echo "----- [阶段:collect] 机械采集结束 $(date '+%F %T') -----" >> "$LOG"
 
 # ---------- 阶段 2：分批翻译（每批一个短会话） ----------
-TRANSLATE_PROMPT='【每日头条日报·阶段2/3 翻译一批】本会话只翻译当前这一批，不要采集、不要生成日报。步骤：1. cd /home/newbbu/dailynew/news_fetch；2. 用 Read 读取 missing_batch.json（JSON 数组，每项含 url/title/excerpt）；3. 把每一项的英文 title 与 excerpt 忠实译成简体中文（新闻标题风格、简洁、专有名词前后一致；title 译为中文标题，excerpt 译为中文摘要）；4. 把所有译文写入 translations.json，格式为 JSON 对象：key 是 url 原样字符串，value 是 [中文标题, 中文摘要] 两个字符串；必须覆盖 missing_batch.json 里的每一条，一条不能漏；5. 运行 python3 -I pipeline_helper.py apply translations.json 合并进 zh_rss.py，检查退出码为 0（不要运行 missing，导出下一批由外部脚本负责）。每运行一个 python3 命令后用 $? 检查退出码：仅非 0 才判失败、说明并停止。最后报告：本批翻译条数。'
+TRANSLATE_PROMPT="【每日头条日报·阶段2/3 翻译一批】本会话只翻译当前这一批，不要采集、不要生成日报。步骤：1. cd ${NF}；2. 用 Read 读取 missing_batch.json（JSON 数组，每项含 url/title/excerpt）；3. 把每一项的英文 title 与 excerpt 忠实译成简体中文（新闻标题风格、简洁、专有名词前后一致；title 译为中文标题，excerpt 译为中文摘要）；4. 把所有译文写入 translations.json，格式为 JSON 对象：key 是 url 原样字符串，value 是 [中文标题, 中文摘要] 两个字符串；必须覆盖 missing_batch.json 里的每一条，一条不能漏；5. 运行 python3 -I pipeline_helper.py apply translations.json 合并进 zh_rss.py，检查退出码为 0（不要运行 missing，导出下一批由外部脚本负责）。每运行一个 python3 命令后用 \$? 检查退出码：仅非 0 才判失败、说明并停止。最后报告：本批翻译条数。"
 
 batch=0
 while [ "$batch" -lt "$MAX_BATCH" ]; do
@@ -152,7 +192,7 @@ fi
 echo "----- [阶段:finalize] 机械校验+生成结束 $(date '+%F %T') -----" >> "$LOG"
 
 # 汇总报告：极短会话，只读 headlines.json 做一句话汇总，不运行 python3、不改数据
-FINALIZE_PROMPT='【每日头条日报·汇总】只读取、只报告，不要运行任何 python3 命令、不要改任何文件。用 Read 读取 /home/newbbu/dailynew/news_fetch/headlines.json，一句话报告：采集日期、综合/财经/科技各多少条、日报输出路径 ../dailynews/dailynews_YYYYMMDD.html。'
+FINALIZE_PROMPT="【每日头条日报·汇总】只读取、只报告，不要运行任何 python3 命令、不要改任何文件。用 Read 读取 ${NF}/headlines.json，一句话报告：采集日期、综合/财经/科技各多少条、日报输出路径 ${NEWS_OUT}/dailynews_YYYYMMDD.html。"
 run_session "summary" "$FINALIZE_PROMPT"
 
 echo "===== 流水线结束 $(date '+%F %T') mode=$MODE =====" >> "$LOG"

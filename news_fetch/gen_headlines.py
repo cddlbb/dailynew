@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""生成头条摘要 HTML。读取 headlines.json，输出 ../headlines.html。"""
+"""生成头条摘要 HTML。读取 headlines.json，输出到 $DAILYNEWS_DIR（默认 ../dailyreport）。"""
 import json
 import sys
 import os
@@ -21,9 +21,17 @@ def esc(s):
     return html.escape(str(s), quote=True)
 
 
+def report_dir():
+    """日报输出目录：优先 DAILYNEWS_DIR，默认项目根下的 dailyreport。"""
+    d = os.environ.get("DAILYNEWS_DIR") or os.path.join("..", "dailyreport")
+    d = os.path.abspath(os.path.expanduser(d))
+    os.makedirs(d, exist_ok=True)
+    return d
+
+
 def gen_portal():
     import re
-    ddir = os.path.join("..", "dailynews")
+    ddir = report_dir()
     files = []
     try:
         for fn in os.listdir(ddir):
@@ -96,7 +104,7 @@ def main():
         out_path = sys.argv[2]
     else:
         ymd = today.replace("-", "")
-        out_path = os.path.join("..", "dailynews", "dailynews_%s.html" % ymd)
+        out_path = os.path.join(report_dir(), "dailynews_%s.html" % ymd)
     cats = data.get("categories", {"general": "综合头条", "business": "财经头条"})
 
     blocks = []
