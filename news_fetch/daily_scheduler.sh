@@ -12,8 +12,9 @@
 #   ./daily_scheduler.sh commit    # 手动提交并推送当前日报
 #
 # 自动发布：
-#   - 日报任务成功结束后，自动 git add/commit/push dailyreport/ 下的 HTML；
-#   - 只提交 dailyreport/，不会提交 headlines.json、zh_*.py 等采集数据；
+#   - 日报任务成功结束后，自动 git add/commit/push dailyreport/ 下的日报 HTML
+#     以及项目根目录的 index.html（日报索引）；
+#   - 只提交这两处产物，不会提交 headlines.json、zh_*.py 等采集数据；
 #   - 推送失败会重试 3 次，失败信息写入 daily_scheduler.log。
 #
 # 也支持手动 nohup 启动：
@@ -22,7 +23,8 @@
 # 时间说明：
 #   - 固定使用 Asia/Shanghai（北京时间），不受系统 UTC 时区影响；
 #   - 06:00 执行 morning，12:00 执行 noon；
-#   - 启动时若距某个时间点不超过 30 分钟且该时段尚未执行，会补跑一次；
+#   - 启动时若距某个时间点不超过 12 小时且该时段尚未执行，会补跑一次
+#     （Codespace 重启常错过 06:00，窗口太小会直接跳过整天）；
 #   - 单实例运行（flock + PID 文件），不会重复启动；
 #   - 任务串行执行，上一轮没结束不会开始下一轮。
 #
@@ -42,7 +44,7 @@ LOG="$BASE/daily_scheduler.log"
 PIDFILE="$BASE/daily_scheduler.pid"
 LOCKFILE="$BASE/daily_scheduler.lock"
 STATE="$BASE/daily_scheduler.state"
-CATCHUP="${CATCHUP:-1800}"   # 启动补跑窗口（秒），默认 30 分钟
+CATCHUP="${CATCHUP:-43200}"  # 启动补跑窗口（秒），默认 12 小时；可用环境变量覆盖
 GIT_REMOTE="${GIT_REMOTE:-origin}"
 
 export TZ=Asia/Shanghai
@@ -68,10 +70,12 @@ next_slot_epoch() {
 }
 
 # 当前是否处于某个时段的补跑窗口内。输出 "YYYY-MM-DD morning|noon"。
+# 从最新的时段往前找：CATCHUP 调到 12 小时后两个窗口会重叠，
+# 必须优先补跑最近错过的时段，否则重启后总是卡在早上的 morning。
 current_slot() {
   local now="${1:-$(date +%s)}" today ts pair hm mode
   today=$(date -d "@$now" +%F)
-  for pair in "06:00:00 morning" "12:00:00 noon"; do
+  for pair in "12:00:00 noon" "06:00:00 morning"; do
     hm=${pair% *}
     mode=${pair#* }
     ts=$(date -d "$today $hm" +%s)
@@ -108,29 +112,31 @@ run_job() {
   return $rc
 }
 
-# 只提交 dailyreport/ 下的日报 HTML，并推送到远端。
+# 只提交日报 HTML（dailyreport/）与根目录索引 index.html，并推送到远端。
 commit_report() {
   local mode="${1:-manual}" msg branch i
+  local -a paths=("dailyreport")
   if [ ! -d "$ROOT/dailyreport" ]; then
     log "自动提交跳过：日报目录不存在"
     return 0
   fi
+  [ -f "$ROOT/index.html" ] && paths+=("index.html")
   if ! git -C "$ROOT" rev-parse --is-inside-work-tree >/dev/null 2>&1; then
     log "自动提交跳过：$ROOT 不是 git 仓库"
     return 1
   fi
 
-  if ! git -C "$ROOT" add -A -- dailyreport >> "$LOG" 2>&1; then
-    log "自动提交失败：git add dailyreport"
+  if ! git -C "$ROOT" add -A -- "${paths[@]}" >> "$LOG" 2>&1; then
+    log "自动提交失败：git add ${paths[*]}"
     return 1
   fi
-  if git -C "$ROOT" diff --cached --quiet -- dailyreport; then
+  if git -C "$ROOT" diff --cached --quiet -- "${paths[@]}"; then
     log "自动提交跳过：日报无变化"
     return 0
   fi
 
   msg="日报: $(date '+%F') ${mode} 自动更新"
-  if ! git -C "$ROOT" commit -m "$msg" -- dailyreport >> "$LOG" 2>&1; then
+  if ! git -C "$ROOT" commit -m "$msg" -- "${paths[@]}" >> "$LOG" 2>&1; then
     log "自动提交失败：git commit（可能有其他 git 操作占用索引）"
     return 1
   fi
@@ -185,7 +191,7 @@ run_loop() {
   trap 'log "收到停止信号，调度器退出（正在执行的任务会继续跑完）"; exit 0' TERM INT
 
   log "调度器启动 pid=$$ 时区=$(date +%Z) 任务=$JOB"
-  log "调度时间：每天 06:00 morning / 12:00 noon（Asia/Shanghai）"
+  log "调度时间：每天 06:00 morning / 12:00 noon（Asia/Shanghai），补跑窗口=${CATCHUP}s"
 
   local slot last next rc
   while :; do
@@ -278,6 +284,12 @@ status() {
   echo "时区：$(date +%Z)，当前：$(date '+%F %T')"
   if [ -f "$STATE" ]; then
     echo "最近执行：$(cat "$STATE")"
+  fi
+
+  local pending
+  if pending=$(current_slot "$(date +%s)") &&
+     [ "$(cat "$STATE" 2>/dev/null || true)" != "$pending" ]; then
+    echo "启动后将补跑：$pending"
   fi
 
   local next
