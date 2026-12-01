@@ -13,7 +13,7 @@ MEDIA_NAME = {
     "asahi": "朝日新闻 Asahi", "yomiuri": "读卖新闻 Yomiuri",
     "scmp": "南华早报 SCMP", "nyt": "纽约时报 NYT", "cnn": "CNN", "nbc": "NBC",
     "cnbc": "CNBC", "simonw": "Simon Willison", "vllm": "vLLM 博客",
-    "ghtrend": "GitHub Trending", "semia": "SemiAnalysis",
+    "ghtrend": "GitHub Trending", "semia": "SemiAnalysis", "theinfo": "The Information",
 }
 
 

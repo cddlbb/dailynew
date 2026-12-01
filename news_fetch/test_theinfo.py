@@ -5,6 +5,8 @@ import os
 import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from fetch_horizon import parse, FEEDS, HORIZON_MEDIA
+from build_headlines import MW
+from gen_headlines import MEDIA_NAME
 
 SAMPLE = """<?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
@@ -36,6 +38,9 @@ def main():
     entry = ("theinfo", "The Information", "https://www.theinformation.com/feed", "tech")
     assert entry in FEEDS, "FEEDS 缺 theinfo：%r" % (entry,)
     assert "theinfo" in HORIZON_MEDIA, "HORIZON_MEDIA 缺 theinfo"
+    # Review Focus 4: 媒体显示名可解析，不 KeyError
+    assert MW.get("theinfo") == 4, "MW['theinfo'] 应为 4"
+    assert MEDIA_NAME.get("theinfo") == "The Information", "MEDIA_NAME['theinfo'] 应为 The Information"
     print("test_theinfo OK")
 
 

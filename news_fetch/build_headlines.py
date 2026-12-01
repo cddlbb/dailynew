@@ -89,7 +89,7 @@ MOVE = {
 MW = {"bloomberg": 5, "ft": 5, "reuters": 5, "wsj": 5,
       "nyt": 4, "scmp": 4, "nikkei": 4, "asahi": 4, "yomiuri": 4,
       "cnn": 3, "nbc": 3, "cnbc": 3,
-      "simonw": 2, "vllm": 2, "ghtrend": 2, "semia": 2}
+      "simonw": 2, "vllm": 2, "ghtrend": 2, "semia": 2, "theinfo": 4}
 CATS = ("general", "business", "tech")
 # 当日主线（2026-11-17 采集 / 新闻日 2026-11-16）：
 #  ① 英伟达芯片丑闻与黄仁勋帅位之争、对华AI芯片出口管制（Bessent / Lutnick / 间谍 / loophole）
