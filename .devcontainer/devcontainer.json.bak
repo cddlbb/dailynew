@@ -1,0 +1,3 @@
+{
+  "postStartCommand": "bash ./.devcontainer/daily_scheduler.sh start"
+}
