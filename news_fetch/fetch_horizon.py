@@ -27,6 +27,7 @@ FEEDS = [
     ("vllm", "vLLM Blog", "https://vllm.ai/blog/rss.xml", "tech"),
     ("ghtrend", "GitHub Trending", "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml", "tech"),
     ("semia", "SemiAnalysis", "https://newsletter.semianalysis.com/feed", "tech"),
+    ("theinfo", "The Information", "https://www.theinformation.com/feed", "tech"),
 ]
 HORIZON_MEDIA = {m for m, _, _, _ in FEEDS}
 
