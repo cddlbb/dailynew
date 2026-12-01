@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""生成头条摘要 HTML。读取 headlines.json，输出到 $DAILYNEWS_DIR（默认 ../dailyreport）。"""
+"""生成头条摘要 HTML。读取 headlines.json，输出到 $DAILYNEWS_DIR（默认 ../dailyreport）；
+索引 index.html 固定输出到项目根目录（日报 HTML 目录不变）。"""
 import json
 import sys
 import os
 import html
 import datetime
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 
 MEDIA_NAME = {
     "wsj": "华尔街日报 WSJ", "ft": "金融时报 FT", "reuters": "路透社 Reuters",
@@ -45,6 +48,8 @@ def gen_portal():
     for i, ymd in enumerate(files):
         zh = "%d年%d月%d日" % (int(ymd[:4]), int(ymd[4:6]), int(ymd[6:]))
         href = "dailynews_%s.html" % ymd
+        # 索引在根目录、日报在 dailyreport/，链接按索引所在目录换算相对路径。
+        link = os.path.relpath(os.path.join(ddir, href), ROOT).replace(os.sep, "/")
         cnt = 0
         try:
             cnt = open(os.path.join(ddir, href), encoding="utf-8").read().count("<article")
@@ -53,7 +58,7 @@ def gen_portal():
         latest = '<span class="new">最新</span>' if i == 0 else ""
         cls = ' class="latest"' if i == 0 else ""
         cards.append('<li><a%s href="%s"><span class="date">%s</span>%s<span class="n">%d 条</span></a></li>'
-                     % (cls, href, zh, latest, cnt))
+                     % (cls, link, zh, latest, cnt))
     body = '<ul class="list">\n%s\n</ul>' % "\n".join(cards) if cards else '<p class="empty">暂无日报</p>'
     now = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
     doc = '''<!DOCTYPE html>
@@ -90,7 +95,7 @@ footer { text-align:center; font-size:12px; color:var(--muted); padding:20px; }
 <footer>索引生成时间：%s</footer>
 </body>
 </html>''' % (body, now)
-    out = os.path.join(ddir, "index.html")
+    out = os.path.join(ROOT, "index.html")
     with open(out, "w", encoding="utf-8") as f:
         f.write(doc)
     print("written:", out)
