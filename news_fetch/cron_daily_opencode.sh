@@ -44,7 +44,7 @@ OP="${OPENCODE_BIN:-$(command -v opencode 2>/dev/null || true)}"
 PY="${PYTHON_BIN:-$(command -v python3 2>/dev/null || true)}"
 [ -x "$PY" ] || PY="$HOME/.python/current/bin/python3"
 [ -x "$PY" ] || PY=/usr/bin/python3
-MODEL="${DAILY_MODEL:-amd/MiMo-V2.6-Flash}"   # 对应 codebuddy 的 hy4flash-free
+MODEL="${DAILY_MODEL:-opencode/big-pickle}"   # opencode v2.4.3 可用模型（`opencode models`）；可用 DAILY_MODEL 覆盖
 AGENT="${DAILY_AGENT:-build}"                 # 非交互权限白名单来源
 NEWS_OUT="${DAILYNEWS_DIR:-$ROOT_DIR/dailyreport}"   # 日报 HTML 输出目录
 MAX_BATCH="${MAX_BATCH:-12}"                  # 防御性上限：188 条约需 5 批，留足余量
@@ -187,6 +187,16 @@ fi
 run_py "verify(build+gen)" pipeline_helper.py verify
 if [ $? -ne 0 ]; then
   echo "verify 失败，停止 $(date '+%F %T')" >> "$LOG"
+  exit 1
+fi
+# 明确要求：日报 HTML 已生成，且项目根目录 index.html（日报索引）已生成/更新，
+# 二者都齐备后才允许进入自动 commit + push。
+if ! ls "$NEWS_OUT"/dailynews_*.html >/dev/null 2>&1; then
+  echo "未生成任何 dailynews_*.html 日报，停止 $(date '+%F %T')" >> "$LOG"
+  exit 1
+fi
+if [ ! -s "$ROOT_DIR/index.html" ]; then
+  echo "项目根目录 index.html 未生成或为空，停止 $(date '+%F %T')" >> "$LOG"
   exit 1
 fi
 echo "----- [阶段:finalize] 机械校验+生成结束 $(date '+%F %T') -----" >> "$LOG"

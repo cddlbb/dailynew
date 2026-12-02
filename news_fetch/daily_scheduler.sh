@@ -45,6 +45,7 @@ PIDFILE="$BASE/daily_scheduler.pid"
 LOCKFILE="$BASE/daily_scheduler.lock"
 STATE="$BASE/daily_scheduler.state"
 CATCHUP="${CATCHUP:-43200}"  # 启动补跑窗口（秒），默认 12 小时；可用环境变量覆盖
+RETRY_DELAY="${RETRY_DELAY:-300}"  # 任务失败后的重试退避（秒），避免忙等死循环；可用环境变量覆盖
 GIT_REMOTE="${GIT_REMOTE:-origin}"
 
 export TZ=Asia/Shanghai
@@ -115,12 +116,17 @@ run_job() {
 # 只提交日报 HTML（dailyreport/）与根目录索引 index.html，并推送到远端。
 commit_report() {
   local mode="${1:-manual}" msg branch i
-  local -a paths=("dailyreport")
+  # 要求：日报目录 dailyreport/ 与项目根目录 index.html（日报索引）
+  # 都已更新后，必须一起 commit 并 push；只提交这两处产物。
+  local -a paths=("dailyreport" "index.html")
   if [ ! -d "$ROOT/dailyreport" ]; then
     log "自动提交跳过：日报目录不存在"
     return 0
   fi
-  [ -f "$ROOT/index.html" ] && paths+=("index.html")
+  if [ ! -f "$ROOT/index.html" ]; then
+    log "自动提交跳过：项目根目录 index.html 不存在"
+    return 1
+  fi
   if ! git -C "$ROOT" rev-parse --is-inside-work-tree >/dev/null 2>&1; then
     log "自动提交跳过：$ROOT 不是 git 仓库"
     return 1
@@ -202,11 +208,15 @@ run_loop() {
         log "进入补跑窗口：$slot"
         run_job "${slot#* }"
         rc=$?
-        printf '%s\n' "$slot" > "$STATE"
         if [ "$rc" -eq 0 ]; then
+          # 只有任务成功才把该时段记为已执行
+          printf '%s\n' "$slot" > "$STATE"
           commit_report "${slot#* }"
         else
-          log "任务失败 rc=$rc，跳过自动提交"
+          # 失败不写状态，保留原值以便补跑窗口内重试；
+          # 但要退避 RETRY_DELAY 再重试，避免 continue 造成忙等死循环
+          log "任务失败 rc=$rc，跳过自动提交，保留原状态 ${RETRY_DELAY}s 后重试"
+          wait_until $(( $(date +%s) + RETRY_DELAY ))
         fi
         continue
       fi

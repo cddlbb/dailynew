@@ -44,24 +44,38 @@ def gen_portal():
     except OSError:
         pass
     files.sort(reverse=True)
-    cards = []
-    for i, ymd in enumerate(files):
-        zh = "%d年%d月%d日" % (int(ymd[:4]), int(ymd[4:6]), int(ymd[6:]))
-        href = "dailynews_%s.html" % ymd
-        # 索引在根目录、日报在 dailyreport/，链接按索引所在目录换算相对路径。
-        link = os.path.relpath(os.path.join(ddir, href), ROOT).replace(os.sep, "/")
-        cnt = 0
-        try:
-            cnt = open(os.path.join(ddir, href), encoding="utf-8").read().count("<article")
-        except OSError:
-            pass
-        latest = '<span class="new">最新</span>' if i == 0 else ""
-        cls = ' class="latest"' if i == 0 else ""
-        cards.append('<li><a%s href="%s"><span class="date">%s</span>%s<span class="n">%d 条</span></a></li>'
-                     % (cls, link, zh, latest, cnt))
-    body = '<ul class="list">\n%s\n</ul>' % "\n".join(cards) if cards else '<p class="empty">暂无日报</p>'
     now = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
-    doc = '''<!DOCTYPE html>
+    def render(link_base):
+        cards = []
+        for i, ymd in enumerate(files):
+            zh = "%d年%d月%d日" % (int(ymd[:4]), int(ymd[4:6]), int(ymd[6:]))
+            href = "dailynews_%s.html" % ymd
+            # 链接按索引所在目录换算相对路径（根索引→dailyreport/...，内层索引→dailynews_...）。
+            link = os.path.relpath(os.path.join(ddir, href), link_base).replace(os.sep, "/")
+            cnt = 0
+            try:
+                cnt = open(os.path.join(ddir, href), encoding="utf-8").read().count("<article")
+            except OSError:
+                pass
+            latest = '<span class="new">最新</span>' if i == 0 else ""
+            cls = ' class="latest"' if i == 0 else ""
+            cards.append('<li><a%s href="%s"><span class="date">%s</span>%s<span class="n">%d 条</span></a></li>'
+                         % (cls, link, zh, latest, cnt))
+        body = '<ul class="list">\n%s\n</ul>' % "\n".join(cards) if cards else '<p class="empty">暂无日报</p>'
+        return _portal_doc(body, now)
+    out = os.path.join(ROOT, "index.html")
+    with open(out, "w", encoding="utf-8") as f:
+        f.write(render(ROOT))
+    print("written:", out)
+    inner = os.path.join(ddir, "index.html")
+    if os.path.abspath(inner) != os.path.abspath(out):
+        with open(inner, "w", encoding="utf-8") as f:
+            f.write(render(ddir))
+        print("written:", inner)
+
+
+def _portal_doc(body, now):
+    return '''<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
@@ -95,10 +109,6 @@ footer { text-align:center; font-size:12px; color:var(--muted); padding:20px; }
 <footer>索引生成时间：%s</footer>
 </body>
 </html>''' % (body, now)
-    out = os.path.join(ROOT, "index.html")
-    with open(out, "w", encoding="utf-8") as f:
-        f.write(doc)
-    print("written:", out)
 
 
 def main():

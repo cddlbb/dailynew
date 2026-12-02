@@ -208,11 +208,11 @@ def cmd_verify():
     r1 = subprocess.run([sys.executable, "-I", "build_headlines.py"])
     if r1.returncode != 0:
         print("VERIFY=FAILED stage=build")
-        return
+        sys.exit(1)
     r2 = subprocess.run([sys.executable, "-I", "gen_headlines.py"])
     if r2.returncode != 0:
         print("VERIFY=FAILED stage=gen")
-        return
+        sys.exit(1)
     print("VERIFY=OK")
 
 
