@@ -36,6 +36,10 @@
 
 set -u
 
+# 默认 LLM（mimo）：传给任务 cron_daily_opencode.sh 使用的模型；
+# 仍可用环境变量 DAILY_MODEL 覆盖。
+export DAILY_MODEL="${DAILY_MODEL:-opencode/mimo-v2.6-flash-free}"
+
 BASE=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd) || exit 1
 ROOT=$(dirname "$BASE")
 SELF="$BASE/$(basename "${BASH_SOURCE[0]}")"

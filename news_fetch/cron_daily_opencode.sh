@@ -5,7 +5,7 @@
 # 当前机器适配：
 #   - 项目目录由脚本位置自动推导，不再依赖 /home/newbbu
 #   - 执行器：opencode（优先 PATH，其次 $HOME/.opencode/bin/opencode）
-#   - 模型：amd/MiMo-V2.6-Flash（可用 DAILY_MODEL 覆盖）
+#   - 模型：mimo（opencode/mimo-v2.6-flash-free，可用 DAILY_MODEL 覆盖）
 #   - 日报输出：<项目根>/dailyreport，即 /workspaces/dailynew/dailyreport
 #     （可用 DAILYNEWS_DIR 覆盖）
 #   - 日志：news_fetch/cron_daily_opencode.log
@@ -44,7 +44,7 @@ OP="${OPENCODE_BIN:-$(command -v opencode 2>/dev/null || true)}"
 PY="${PYTHON_BIN:-$(command -v python3 2>/dev/null || true)}"
 [ -x "$PY" ] || PY="$HOME/.python/current/bin/python3"
 [ -x "$PY" ] || PY=/usr/bin/python3
-MODEL="${DAILY_MODEL:-opencode/big-pickle}"   # opencode v2.4.3 可用模型（`opencode models`）；可用 DAILY_MODEL 覆盖
+MODEL="${DAILY_MODEL:-opencode/mimo-v2.6-flash-free}"   # 默认 LLM：mimo（opencode/mimo-v2.6-flash-free，`opencode models` 可查）；可用 DAILY_MODEL 覆盖
 AGENT="${DAILY_AGENT:-build}"                 # 非交互权限白名单来源
 NEWS_OUT="${DAILYNEWS_DIR:-$ROOT_DIR/dailyreport}"   # 日报 HTML 输出目录
 MAX_BATCH="${MAX_BATCH:-12}"                  # 防御性上限：188 条约需 5 批，留足余量
