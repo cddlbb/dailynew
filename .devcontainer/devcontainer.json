@@ -1,30 +1,29 @@
-{
-  "name": "AI Coding Agents",
+me": "AI Coding Agents",
   "image": "mcr.microsoft.com/devcontainers/universal:6-noble",
 
-  "features": {
-    "ghcr.io/dirien/devcontainer-features/opencode:0": {},
-    "ghcr.io/anthropics/devcontainer-features/claude-code:1.0": {}
-  },
+    "features": {
+	        "ghcr.io/dirien/devcontainer-features/opencode:0": {},
+		    "ghcr.io/anthropics/devcontainer-features/claude-code:1.0": {}
+		      },
 
-  "containerEnv": {
-    "CLAUDE_CONFIG_DIR": "/home/codespace/.claude"
-  },
+		        "containerEnv": {
+				    "CLAUDE_CONFIG_DIR": "/home/codespace/.claude"
+				      },
 
-  "remoteEnv": {
-    "PATH": "${containerEnv:PATH}:/home/codespace/.local/bin:/home/codespace/.omp/bin"
-  },
+				        "remoteEnv": {
+						    "PATH": "${containerEnv:PATH}:/home/codespace/.local/bin:/home/codespace/.omp/bin"
+						      },
 
-  "mounts": [
-    "source=ai-agent-opencode-config,target=/home/codespace/.config/opencode,type=volume",
-    "source=ai-agent-opencode-share,target=/home/codespace/.local/share/opencode,type=volume",
-    "source=ai-agent-claude,target=/home/codespace/.claude,type=volume",
-    "source=ai-agent-omp,target=/home/codespace/.omp,type=volume",
-    "source=ai-agent-omp-config,target=/home/codespace/.config/omp,type=volume"
-  ],
+						        "mounts": [
+								    "source=ai-agent-opencode-config,target=/home/codespace/.config/opencode,type=volume",
+								        "source=ai-agent-opencode-share,target=/home/codespace/.local/share/opencode,type=volume",
+									    "source=ai-agent-claude,target=/home/codespace/.claude,type=volume",
+									        "source=ai-agent-omp,target=/home/codespace/.omp,type=volume",
+										    "source=ai-agent-omp-config,target=/home/codespace/.config/omp,type=volume"
+										      ],
 
-  "postCreateCommand": "sudo chown -R codespace:codespace /home/codespace/.config/opencode /home/codespace/.local/share/opencode /home/codespace/.claude /home/codespace/.omp /home/codespace/.config/omp && curl -fsSL https://omp.sh/install | sh",
+										        "postCreateCommand": "sudo chown -R codespace:codespace /home/codespace/.config/opencode /home/codespace/.local/share/opencode /home/codespace/.claude /home/codespace/.omp /home/codespace/.config/omp && curl -fsSL https://omp.sh/install | sh",
 
-  "postStartCommand": "bash ./.devcontainer/daily_scheduler.sh start"
-}
+											  "postStartCommand": "bash ./.devcontainer/daily_scheduler.sh start; bash ./.devcontainer/tailscale-start.sh"
+											  }
 
